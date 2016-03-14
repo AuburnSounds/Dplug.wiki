@@ -36,7 +36,7 @@ In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that sh
 
 ## Keep UIElement positions minimal
 
-It is best to keep the _position rectangle of widgets to a minimum. Else their onDraw() method might get called for nothing. It is especially expensive for top-level widgets that don't respect `dirtyRects`.
+It is best to keep the `_position` rectangle of widgets to a minimum. Else their `onDraw()` method might get called for nothing. It is especially expensive for top-level widgets that don't respect `dirtyRects`.
 **Widgets with no overlap in _position get drawn in parallel.**
 
 
