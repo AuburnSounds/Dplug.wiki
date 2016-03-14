@@ -4,9 +4,6 @@
 Here is how I think you can make the most of it without scratching your head too much.
 Though rendering helps a lot, cheating the system is often necessary to get your point across.
 
-**Keep in mind this PBR system is completely bypassable by putting 0 in the Physical channel.**
-You can also use the 9 existing channels in other ways by making a Compositor subclass, however builtin widgets were written with the default one in mind.
-
 
 ## The 9 channels you'll have to fill
 
@@ -27,6 +24,9 @@ In the depth map:
 
 You always get these three kind of maps at once, but not all widgets need to modify them all.
 For example, a widget could be a slope that only affects depth. A text label will only write to the diffuse map, etc.
+
+**Keep in mind this PBR system is completely bypassable by putting 0 in the Physical channel.**
+You can also use the 9 existing channels in other ways by making a Compositor subclass, however builtin widgets were written with the default one in mind.
 
 
 ## Respecting `dirtyRects`
