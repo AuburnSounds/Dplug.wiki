@@ -20,7 +20,7 @@ Here is a simple text about making the most out of it.
 - (optional) Manual shadows for knobs look good and are quick to make. Add them in the diffuse.
 - (optional) You probably have widgets that need real-time update. To avoid processing too much pixels and display much faster, use 0 in the physical channel and put rendered UI in the diffuse map to precalculate whole areas. This need to be builtin in dplug, but isn't currently. **When an area is precomputed, lighting conditions can't change!**, so learn to do this quickly.
 
-### Part 2
+### Part 3
 - tweak the skybox. This is the point where you might want to fine-tune roughness and metalness of your materials.
 - fine-tune lighting conditions. This is the point where you want to cover the full range from black to white, since in OSX 32-bit the curves don't work.
 - correct colours with Lift-Gamma-Gain curves.
