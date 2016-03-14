@@ -1,9 +1,15 @@
 The dplug system is complex and filling all channels can seem overwhelming at first.
-Here is a simple text about making the most out of it.
+Here is how I think you can make the most of it without scratching your head too much.
 
 
+## Respecting `dirtyRects`
 
+In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn into. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, _position.height)`. **However, you can get away with it if your widget is always at top-level (eg: parameters hints).** If widget A must be drawn on top of widget B, then widget B must respect `dirtyRects`.
 
+## About the parameters
+- Diffuse RGB is where all the interesting stuff happens. **It is the most direct way to give a color to something**
+- Material map can be filled with much less thought. At first you can leave it entirely uniform and it's OK
+- Depth is very powerful, but depth maps resources are 8-bits while the runtime depth map is 16-bit. For precise slopes, you can use runtime functions to draw them.
 
 ## Steps for making a new UI (takes about 3 intensive weeks)
 
