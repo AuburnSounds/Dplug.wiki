@@ -15,8 +15,8 @@ Here is a simple text about making the most out of it.
 - **Keep all widgets, lighting and skybox relatively grey at this point.** The first goal will be to look good in grey.
 
 ### Part 2
-- segregate areas of the UI by using a diffuse background, depth background and (early) material background.
-- spend days putting a "paint" layer with text and stuff on the diffuse background. It is very advisable to keep a multi-layer save of the diffuse background which will be very complex at the end. Add colour in this step. Iterate a lot!
+- Segregate areas of the UI by using a diffuse background, depth background and (early) material background.
+- Spend days putting a "paint" layer with text and stuff on the diffuse background. It is very advisable to keep a multi-layer save of the diffuse background which will be very complex at the end. Add colour in this step. Iterate a lot!
 - (optional) Manual shadows for knobs look good and are quick to make. Add them in the diffuse.
 - (optional) You probably have widgets that need real-time update. To avoid processing too much pixels and display much faster, use 0 in the physical channel and put rendered UI in the diffuse map to precalculate whole areas. This need to be builtin in dplug, but isn't currently. **When an area is precomputed, lighting conditions can't change!**, so learn to do this quickly.
 
