@@ -1,4 +1,4 @@
-The dplug system is complex and filling G-buffer can seem overwhelming at first.
+The dplug system is complex and filling all channels can seem overwhelming at first.
 Here is a simple text about making the most out of it.
 
 
@@ -11,7 +11,7 @@ Here is a simple text about making the most out of it.
 - use a default depth (~15000), neutral material ( RGBA(128, 128, 128, 255) ), default emissive (0), default physical (255) and a grey diffuse around white (but not full white). Put a default skymap.
 - scale all lights by around 1.25f right there to avoid designing a relatively dark UI for the days to come. This will be solved in dplug soon but right now the scaling encourages darkness.
 - keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit light**, it is doable but creates problem with transparent widgets.
-- put stock widgets a bit randomly
+- put stock widgets a bit randomly. **You can move them around with right-click in debug mode and resize them with CTRL + right-click.** Have helper functions to shape all widgets at once.
 - **Keep all widgets, lighting and skybox relatively grey at this point.** The first goal will be to look good in grey.
 
 ### Part 2
