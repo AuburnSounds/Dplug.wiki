@@ -8,7 +8,7 @@ In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that sh
 
 ## About the parameters
 - Diffuse RGB is where all the interesting stuff happens. **It is the most direct way to give a color to something**
-- Material map can be filled with much less thought. At first you can leave it entirely uniform and it's OK
+- Material map can be filled with much less thought. At first you can leave it entirely uniform _and it's OK_.
 - Depth is very powerful, but depth maps resources are 8-bits while the runtime depth map is 16-bit. For precise slopes, you can use runtime functions to draw them.
 
 ## Steps for making a new UI (takes about 3 intensive weeks)
