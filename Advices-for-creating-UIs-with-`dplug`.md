@@ -1,10 +1,32 @@
 `dplug` implements a relatively complex "PBR" rendering for its UI that takes some time to get used too. Filling 9 channels instead of 3/4 can seem overwhelming at first.
 
+
 Here is how I think you can make the most of it without scratching your head too much.
 Though rendering helps a lot, cheating the system is often necessary to get your point across.
 
 **Keep in mind this PBR system is completely bypassable by putting 0 in the Physical channel.**
 You can also use the 9 existing channels in other ways by making a Compositor subclass, however builtin widgets were written with the default one in mind.
+
+
+## The 9 channels you'll have to fill
+
+This is akin to a "G-buffer" in 3D rendering, except software and you don't have drawing primitive that write to more than one map.
+
+In the diffuse map:
+- RGB are the red, green and blue albedo
+- A is not opacity but Emissive
+
+In the material map:
+- R is Roughness (0 => rough / 255 => soft)
+- G is Metalness (0 => dielectric / 255 => metal)
+- B is Specular (0 => not shiny at all / 255 => shiny)
+- A is Physical (0 => just put diffuse RGB as is / 255 => the rest of the material map is used)
+
+In the depth map:
+- the only channel is depth (0 => lowest / 65535 => highest)
+
+You always get these three kind of maps at once, but not all widgets need to modify them all.
+For example, a widget could be a slope that only affects depth. A text label will only write to the diffuse map, etc.
 
 
 ## Respecting `dirtyRects`
