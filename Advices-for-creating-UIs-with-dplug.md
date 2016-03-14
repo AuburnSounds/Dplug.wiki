@@ -52,6 +52,7 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 - (recommended) Scale all lights by around 1.25f right there to avoid designing a relatively dark UI for the days to come. This will be solved in dplug soon but right now the scaling encourages darkness.
 - Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
 - Put stock widgets a bit randomly. **You can move them around with right-click in debug mode and resize them with CTRL + right-click.** Have helper functions to shape all widgets at once.
+- Put the background in image resources (PNG and non-progressive JPEG supported). Making them reloadable at runtime will save you hours down the road.
 - **Keep all widgets, lighting and skybox relatively grey at this point.** The first goal will be to look good in grey.
 
 ### Part 2
