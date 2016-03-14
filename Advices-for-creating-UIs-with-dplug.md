@@ -65,5 +65,5 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 - Fine-tune lighting conditions. This is the point where you want to cover the full range from black to white, since in OSX 32-bit the curves don't work. You may feel the need to tweak the Specular channel.
 - Correct colours with Lift-Gamma-Gain curves.
 
-At this point it should look quite right.
+At this point it should look quite right. There might be better ways to do UIs, it's only what works for me!
 
