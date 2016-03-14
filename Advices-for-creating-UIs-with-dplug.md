@@ -1,6 +1,11 @@
-The dplug system is complex and filling all channels can seem overwhelming at first.
+`dplug` implements a relatively complex "PBR" rendering for its UI that takes some time to get used too. Filling 9 channels instead of 3/4 can seem overwhelming at first.
+
 Here is how I think you can make the most of it without scratching your head too much.
 Though rendering helps a lot, cheating the system is often necessary to get your point across.
+
+**Keep in mind this PBR system is completely bypassable by putting 0 in the Physical channel.**
+You can also use the 9 existing channels in other ways by making a Compositor subclass, however builtin widgets were written with the default one in mind.
+
 
 ## Respecting `dirtyRects`
 
