@@ -9,14 +9,21 @@ You can also use the 9 existing channels in other ways by making a Compositor su
 
 ## Respecting `dirtyRects`
 
-In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn into. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, _position.height)`. **However, you can get away with it if your widget is always at top-level (eg: parameters hints).** If widget A must be drawn on top of widget B, then widget B must respect `dirtyRects`.
+In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn into. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, position.height)` though that is possible. **However, you can get away with it if your widget is always at top-level (eg: parameters hints).** If widget A must be drawn on top of widget B, then widget B must respect `dirtyRects`.
+
+
+## Keep UIElement positions minimal
+
+It is best to keep the _position rectangle of widgets to a minimum. Else their onDraw() method might get called for nothing. It is especially expensive for top-level widgets that don't respect `dirtyRects`.
+**Widgets with no overlap in _position get drawn in parallel.**
+
 
 ## About the parameters
 - Diffuse RGB is where all the interesting stuff happens. **It is the most direct way to give a color to something**
 - Material map can be filled with much less thought. At first you can leave it entirely uniform _and it's OK_.
 - Depth is very powerful, but depth maps resources are 8-bits while the runtime depth map is 16-bit. For precise slopes, you can use runtime functions to draw them. Currently depth-induced shadows are quite short so there is no big sense of actual depth though, so you want to complete with manual shadows.
 
-## Steps for making a new UI (takes about 3 intensive weeks)
+## Steps for making a new UI
 
 ### Part 1
 - Use a plain rectangle with default depth (~15000), neutral material ( for example `RGBA(128, 128, 128, 255)` ), default emissive (0), default physical (255) and a grey diffuse around white (but probably not full white). Put a default skymap.
