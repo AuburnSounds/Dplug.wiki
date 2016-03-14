@@ -10,8 +10,8 @@ Though rendering helps a lot, cheating the system is often necessary to get your
 This is akin to a "G-buffer" in 3D rendering, except software and you don't have drawing primitive that write to more than one map.
 
 In the diffuse map:
-- RGB are the red, green and blue albedo
-- A is not opacity but Emissive
+- RGB are the red, green and blue albedo aka "base color"
+- A is not opacity but Emissive. When A != 0 this pixel emits light to neighbours coloured with its albedo
 
 In the material map:
 - R is Roughness (0 => rough / 255 => soft)
