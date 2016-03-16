@@ -33,6 +33,8 @@ You can also use the 9 existing channels in other ways by making a Compositor su
 
 In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn into. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, position.height)` though that is possible. **However, you can get away with it if your widget is always at top-level (eg: parameters hints).** If widget A must be drawn on top of widget B, then widget B must respect `dirtyRects`.
 
+Widgets are drawn from lower z-order to highest z-order. Its safe to use the current content of the buffers for eg. transparency provided the `dirtyRects` rule is respected by the stack of widgets on top of each-other.
+
 
 ## Keep UIElement positions minimal
 
