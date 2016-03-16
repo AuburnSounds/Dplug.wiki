@@ -7,7 +7,7 @@ Though rendering helps a lot, cheating the system is often necessary to get your
 
 ## The 9 channels you'll have to fill
 
-This is akin to a "G-buffer" in 3D rendering, except software and you don't have drawing primitive that write to more than one map.
+The three images you get are akin to a "G-buffer" in 3D rendering, except in software and you don't have drawing primitive that write to more than one map.
 
 In the diffuse map:
 - RGB are the red, green and blue albedo aka "base color"
@@ -41,9 +41,9 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 
 
 ## About the parameters
-- Diffuse RGB is where all the interesting stuff happens. **It is the most direct way to give a color to something**
+- Diffuse RGB is where all the interesting stuff happens. **It is the most direct way to give a color to something**. It is very rare to need to use the darkest tones.
 - Material map can be filled with much less thought. At first you can leave it entirely uniform _and it's OK_.
-- Depth is very powerful, but depth maps resources are 8-bits while the runtime depth map is 16-bit. For precise slopes, you can use runtime functions to draw them. Currently depth-induced shadows are quite short so there is no big sense of actual depth though, so you want to complete with manual shadows.
+- Depth is very powerful, but depth maps resources are 8-bits while the runtime depth map is 16-bit. For precise slopes, you can use runtime functions to draw them. Currently depth-induced shadows are quite short so there is no big sense of actual depth though, so you might want to complete with manual shadows in the diffuse map.
 
 ## Steps for making a new UI
 
