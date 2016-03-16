@@ -7,10 +7,10 @@ Though rendering helps a lot, cheating the system is often necessary to get your
 
 ## The 9 channels you'll have to fill
 
-The three images you get are akin to a "G-buffer" in 3D rendering, except in software and you don't have drawing primitive that write to more than one map.
+(An analogy for 3D developers: the three images you get are akin to a "G-buffer" in 3D rendering, except in software and you don't have drawing primitives that write to more than one map.)
 
 In the diffuse map:
-- RGB are the red, green and blue albedo aka "base color"
+- R, G and B are the red, green and blue albedo aka "base color"
 - A is not opacity but Emissive. When A != 0 this pixel emits light to neighbours coloured with its albedo
 
 In the material map:
