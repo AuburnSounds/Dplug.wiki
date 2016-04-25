@@ -26,6 +26,8 @@ You always get these three kind of maps at once, but not all widgets need to mod
 For example, a widget could be a slope that only affects depth. A text label will only write to the diffuse map, etc.
 
 **Keep in mind this PBR system is completely bypassable by putting 0 in the Physical channel.**
+In this case the diffuse map will give the final color (color correction will still be active though).
+This is a principal ingredient to have fast rendering for meters and widgets updated at full speed.
 You can also use the 9 existing channels in other ways by making a Compositor subclass, however builtin widgets were written with the default one in mind.
 
 
