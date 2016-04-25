@@ -1,0 +1,1 @@
+See: https://github.com/p0nce/dplug/blob/master/window/dplug/window/cocoawindow.d
