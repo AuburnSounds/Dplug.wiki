@@ -10,8 +10,8 @@ It is recommended to make a copy of this folder and rename it.
 Inside the folder you will find a few directories and files. Here is a breakdown of the ones you need to know and what they are used for.
 
 - distort.d (contains the main source code for the plugin)
-- dub.json (configuration file for dub to build the project)
-- plugin.json (contains the pluginInfo that is parsed during compilation)
+- dub.json (configuration file for dub)
+- plugin.json (contains `pluginInfo` that is parsed during compilation)
 - gfx (directory which contains images used for the gui)
 - fonts (directory to place font files in)
 
