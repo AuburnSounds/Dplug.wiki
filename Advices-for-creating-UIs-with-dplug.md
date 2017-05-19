@@ -53,8 +53,7 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 
 ### Part 1
 - Use a plain rectangle with default depth (~15000), neutral material ( for example `RGBA(128, 128, 128, 255)` ), default emissive (0), default physical (255) and a grey diffuse around white (but probably not full white). Put a default skymap.
-- (recommended) Scale all lights by around 1.25f right there to avoid designing a relatively dark UI for the days to come. This will be solved in dplug soon but right now the scaling encourages darkness.
-- Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
+- Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit a bit of light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
 - Put stock widgets a bit randomly. **You can move them around with right-click in debug mode and resize them with CTRL + right-click.** Have helper functions to shape all widgets at once.
 - Put the background in image resources (PNG and non-progressive JPEG supported). Making them reloadable at runtime will save you hours down the road.
 - **Keep all widgets, lighting and skybox relatively grey at this point.** The first goal will be to look good in grey.
@@ -67,8 +66,8 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 
 ### Part 3
 - Tweak the skybox. This is the point where you might want to fine-tune roughness and metalness of your materials.
-- Fine-tune lighting conditions. This is the point where you want to cover the full range from black to white, since in OSX 32-bit the curves don't work. You may feel the need to tweak the Specular channel.
+- Fine-tune lighting conditions. You may feel the need to tweak the Specular channel.
 - Correct colours with Lift-Gamma-Gain curves.
 
-At this point it should look quite right. There might be better ways to do UIs, it's only what works for me!
+At this point it should look alright. There might be better ways to do UIs, it's only what works for me!
 
