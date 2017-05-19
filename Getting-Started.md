@@ -24,11 +24,29 @@ To build the plugin you will need dub and either dmd or ldc installed on your sy
 - [dmd](https://dlang.org/download.html#dmd)
 - [ldc](https://github.com/ldc-developers/ldc/releases)
 
-Open a terminal in the same directory as `distort.d` and type `dmd --compiler=dmd` or `dub --compiler=ldc2`
+Note that both dmd and ldc come with their copy of the dub utility. You should be able to use either one.
+ 
+Open a terminal in the same directory as `distort.d` and type `dub --compiler=dmd` or `dub --compiler=ldc2`
 
 If the build is successful, it will generate a new file called distort.dll in the current directory.
 
 ### Mac OSX
 
 Building on OSX is slightly more complicated since it requires the use of the included `release` tool.
+Indeed, the generated `.dylib` binary need an application bundle for most hosts except Reaper.
 
+Open a terminal in the `tools/release` directory and type `dub` to build it for the default compiler.
+
+To put it in your PATH:
+
+```shell
+sudo ln -s /my/path/to/dplug/tools/release/release /usr/local/bin/release
+```
+
+Then to build the distort example, go into the `examples/distort` directory.
+Type release --help to get the details of available parameters.
+
+`release` is also useful for:
+  - building Universal Binaries
+  - building a plugin in all bitness
+  - building a plugin in different versions ("configurations" as defined by `dub.json`)
