@@ -3,4 +3,4 @@ If you want to build your first plugin using Dplug:
 - [Getting Started](Getting-Started)
 
 If you want to make a PBR UI for your plugin:
-- [Advices for creating PBR UIs]()
+- [Advices for creating PBR UIs](Advices-for-creating-UIs-with-dplug)
