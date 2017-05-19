@@ -50,3 +50,5 @@ Type release --help to get the details of available parameters.
   - building Universal Binaries
   - building a plugin in all bitness
   - building a plugin in different versions ("configurations" as defined by `dub.json`)
+
+So it's also useful for Windows builds.
