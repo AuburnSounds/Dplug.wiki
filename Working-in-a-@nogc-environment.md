@@ -28,8 +28,8 @@ foo.destroyFree();
 
 ```
 
-### Standard Library
+## Standard Library
 One disadvantage to using @nogc is that it makes much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc` then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
 
-### CTFE
+## CTFE
 An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use functions that aren't @nogc, the new keyword, dynamic arrays, etc.
