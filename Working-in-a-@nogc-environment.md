@@ -5,7 +5,7 @@ Probably the largest hurdle to cross when learning dplug is getting used to work
 ### Classes
 Since there is no runtime the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
 
-Once you are finished using the class, you may deallocate it using `void destroyFree(T)(T p) if (is(T == class))`
+Once you are finished using the class, you may deallocate it using `void destroyFree(T)(T p)`
 
 _**Example:**_
 ```D
