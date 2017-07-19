@@ -5,8 +5,10 @@ Probably the largest hurdle to cross when learning dplug is getting used to work
 ### Classes
 Since there is no runtime the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
 
+Once you are finished using the class, you may deallocate it using `void destroyFree(T)(T p) if (is(T == class))`
+
 _**Example:**_
-```
+```D
 class Foo
 {
 public:
@@ -20,4 +22,8 @@ private:
 
 /++ create a new object of type foo and pass 3 to it's constructor +/
 Foo foo = mallocNew!(3);
-///
+
+/++ Done using the class so the memory can be freed +/
+foo.destroyFree();
+
+```
