@@ -4,13 +4,6 @@ Dplug does not use the `-betterC` switch but instead let the runtime disabled. T
 This allows to get back most features of the language, except for heap closures. **No runtime enabled implies no GC.**
 
 ## Allocating Memory
-
-### Aligned memory
-
-Dplug generally uses `malloc` throughout, however some construct use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
-
-Don't mix and match memory allocated with `malloc` and memory allocated with `alignedMalloc`.
-
 ### Slices
 
 Slices can be allocated using `malloc`/`free`, and the functions `mallocSlice`, `mallocSliceNoInit`, and `freeSlice` provides are wrappers to do just that.
@@ -34,6 +27,12 @@ myAudioBuf.reallocBuffer(frames, 16); // takes optional alignment (default = 1)
 // later
 myAudioBuf.reallocBuffer(0, 16);      // must repeat alignment
 ```
+
+### Aligned memory
+
+Dplug generally uses `malloc` throughout, however some construct use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
+
+Don't mix and match memory allocated with `malloc` and memory allocated with `alignedMalloc`: some additional bytes are used.
 
 ## Getting back Classes
 
