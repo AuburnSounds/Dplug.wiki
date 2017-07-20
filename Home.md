@@ -1,1 +1,1 @@
-Welcome to the dplug wiki!
+Welcome to the Dplug wiki!
