@@ -94,6 +94,6 @@ Note that template functions have their attributes inferred most of the time: ht
 ## CTFE
 An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use every feature using the GC: `new`, heap closures, array literals, GC slices, etc.
 
-Another exception is host application (using dplug:host), will have the runtime enabled.
+Another exception is host application (using `dplug:host`), will have the runtime enabled.
 
 In general, `nothrow @nogc` code can be used both by regular code using the runtime and `nothrow @nogc` code.
