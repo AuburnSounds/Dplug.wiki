@@ -1,4 +1,4 @@
-`dplug` implements a relatively complex "PBR" rendering for its UI that takes some time to get used too. Filling 9 channels instead of 3 or 4 can seem overwhelming at first.
+`Dplug` implements a relatively complex "PBR" rendering for its UI that takes some time to get used too. Filling 9 channels instead of 3 or 4 can seem overwhelming at first.
 
 
 Here is how I think you can make the most of it without scratching your head too much.
