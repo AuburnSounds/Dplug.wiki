@@ -13,7 +13,27 @@ Don't mix and match memory allocated with `malloc` and memory allocated with `al
 
 ### Slices
 
-Slices can be allocated using `malloc`, with `mallocSlice`, `mallocSliceNoInit`, and `freeSlice`.
+Slices can be allocated using `malloc`/`free`, and the functions `mallocSlice`, `mallocSliceNoInit`, and `freeSlice` provides are wrappers to do just that.
+
+_**Example:**_
+```d
+float[] myBuf = mallocSliceNoInit(128);
+
+// later
+freeSlice(myBuf);
+```
+
+
+Another handy way to allocate audio buffer is to use `reallocBuffer`. This function also takes an alignment.
+
+_**Example:**_
+```d
+float[] myAudioBuf;
+myAudioBuf.reallocBuffer(frames, 16); // takes optional alignment (default = 1)
+
+// later
+myAudioBuf.reallocBuffer(0, 16);      // must repeat alignment
+```
 
 ### Classes
 Since there is no runtime enabled (hence no GC) the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
