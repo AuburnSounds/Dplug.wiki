@@ -3,7 +3,7 @@ The first step is to make a local copy of the repository
 
 `git clone https://github.com/AuburnSounds/dplug`
 
-Open dplug and navigate to `examples/distort`
+Open the dplug/ directory and navigate to `examples/distort`
 
 It is recommended to make a copy of this folder and rename it.
 
@@ -24,15 +24,15 @@ To build the plugin you will need dub and either dmd or ldc installed on your sy
 - [dmd](https://dlang.org/download.html#dmd)
 - [ldc](https://github.com/ldc-developers/ldc/releases)
 
-Note that both dmd and ldc come with their copy of the dub utility. You should be able to use either one.
+Note that both dmd and ldc come with their copy of the `dub` utility. You should be able to use either one.
  
 Open a terminal in the same directory as `distort.d` and type `dub --compiler=dmd` or `dub --compiler=ldc2`
 
 If the build is successful, it will generate a new file called distort.dll in the current directory.
 
-### Mac OSX
+### macOS
 
-Building on OSX is slightly more complicated since it requires the use of the included `release` tool.
+Building on macOS is slightly more complicated since it requires the use of the included `release` tool.
 Indeed, the generated `.dylib` binary need an application bundle for most hosts except Reaper.
 
 Open a terminal in the `tools/release` directory and type `dub` to build it for the default compiler.
