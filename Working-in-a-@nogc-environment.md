@@ -1,6 +1,19 @@
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
 
+Dplug does not use the `-betterC` switch but instead let the runtime disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less").
+This allows to get back most features of the language, except for heap closures. **No runtime enabled implies no GC.**
+
 ## Allocating Memory
+
+### Aligned memory
+
+Dplug generally uses `malloc` throughout, however some construct use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
+
+Don't mix and match memory allocated with `malloc` and memory allocated with `alignedMalloc`.
+
+### Slices
+
+Slices can be allocated using `malloc`, with `mallocSlice`, `mallocSliceNoInit`, and `freeSlice`.
 
 ### Classes
 Since there is no runtime enabled (hence no GC) the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
@@ -20,10 +33,10 @@ private:
     int f;
 }
 
-/++ create a new object of type foo and pass 3 to it's constructor +/
+// Create a new object of type foo and pass 3 to its constructor.
 Foo foo = mallocNew!Foo(3);
 
-/++ Done using the class so the memory can be freed +/
+// Done using the class so the memory can be freed.
 foo.destroyFree();
 
 ```
