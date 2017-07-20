@@ -35,7 +35,8 @@ myAudioBuf.reallocBuffer(frames, 16); // takes optional alignment (default = 1)
 myAudioBuf.reallocBuffer(0, 16);      // must repeat alignment
 ```
 
-### Classes
+## Getting back Classes
+
 Since there is no runtime enabled (hence no GC) the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
 
 Once you are finished using the class, you may deallocate it using `void destroyFree(T)(T p)`
@@ -61,11 +62,38 @@ foo.destroyFree();
 
 ```
 
+
+## Getting back Array Literals
+
+See: https://p0nce.github.io/d-idioms/#@nogc-Array-Literals:-Breaking-the-Limits
+
+## Getting back Exceptions
+
+If you need exception in runtime-free D, use the following construct:
+
+_**Example:**_
+```d
+try
+{
+    if (error)
+        throw mallocEmplace!Exception("An error message without format() call");
+}
+catch(Exception e)
+{
+    // do something with e
+    e.destroyFree();
+}
+```
+
 ## Standard Library
+
 One disadvantage to using @nogc is that it makes much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc` then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
 
+Note that template functions have their attributes inferred most of the time: https://p0nce.github.io/d-idioms/#Automatic-attribute-inference-for-function-templates
+
+
 ## CTFE
-An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use functions that aren't @nogc, the new keyword, dynamic arrays, etc.
+An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use every feature using the GC: `new`, heap closures, array literals, GC slices, etc.
 
 Another exception is host application (using dplug:host), will have the runtime enabled.
 
