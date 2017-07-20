@@ -4,7 +4,7 @@ If you want to build your first plugin using Dplug:
 - [Getting Started](Getting-Started)
 
 If you need to get comfortable using D without its runtime:
-- []
+- [Working in a @nogc environment](Working-in-a-@nogc-environment)
 
 If you want to make a PBR UI for your plugin:
 - [Advices for creating PBR UIs](Advices-for-creating-UIs-with-dplug)
