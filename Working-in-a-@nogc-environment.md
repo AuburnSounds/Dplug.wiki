@@ -84,6 +84,10 @@ catch(Exception e)
 }
 ```
 
+## Features you shall avoid
+
+Thread-Local Storage (TLS) and global constructors/destructors can't be used without the D runtime.
+
 ## Standard Library
 
 One disadvantage to using @nogc is that it makes much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc` then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
