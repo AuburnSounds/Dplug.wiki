@@ -86,7 +86,22 @@ catch(Exception e)
 
 ## Features you shall avoid
 
-Thread-Local Storage (TLS) and global constructors/destructors can't be used without the D runtime.
+- Thread-Local Storage (TLS) can't be used without the D runtime
+- Global constructors/destructors (`static this` and `static ~this`)
+
+_**Example:**_
+```d
+// At top-level
+module mymodule;
+
+int myTLSvar; // NO, can't have TLS variables
+
+
+shared static this() // NO, can't have static constructors
+{
+    doSomething();
+}
+```
 
 ## Standard Library
 
