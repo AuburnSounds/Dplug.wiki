@@ -3,8 +3,9 @@ Probably the largest hurdle to cross when learning Dplug is getting used to work
 Dplug does not use the `-betterC` switch but instead let the runtime disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less").
 This allows to get back most features of the language, except for:
 
-- heap closures. 
-- 
+- Heap closures
+- Module constructors and destructors: `static this()`, `static ~this()` `shared static this()` and `shared static ~this()`
+- TLS variables
 
 **No runtime enabled implies no GC**, however the GC is still here: if a GC allocation happen, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
 
