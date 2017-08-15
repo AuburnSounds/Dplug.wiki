@@ -11,7 +11,7 @@ This allows to get back most features of the language, except for:
 ## Allocating Memory
 ### Slices
 
-Slices can be allocated using `malloc`/`free`, and the functions `mallocSlice`, `mallocSliceNoInit`, and `freeSlice` provides are wrappers to do just that.
+Slices can be allocated using `malloc`/`free`, and the functions `mallocSlice`, `mallocSliceNoInit`, and `freeSlice` provide wrappers to do just that.
 
 _**Example:**_
 ```d
