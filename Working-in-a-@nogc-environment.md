@@ -1,7 +1,12 @@
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
 
 Dplug does not use the `-betterC` switch but instead let the runtime disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less").
-This allows to get back most features of the language, except for heap closures. **No runtime enabled implies no GC.**
+This allows to get back most features of the language, except for:
+
+- heap closures. 
+- 
+
+**No runtime enabled implies no GC**, however the GC is still here: if a GC allocation happen, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
 
 ## Allocating Memory
 ### Slices
