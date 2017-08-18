@@ -52,3 +52,11 @@ Type release --help to get the details of available parameters.
   - building a plugin in different versions ("configurations" as defined by `dub.json`)
 
 So it's also useful for Windows builds.
+
+### Linux
+Building on Linux is similar to windows.  It is recommended to use dub and ldc2 since there seems to be a bug when using DMD currently.
+
+To build the distort example, go into the `examples/distort` directory and open a new terminal.
+Type `dub` into the terminal and the example should build correctly.
+
+The result is a file called libdistort.so
