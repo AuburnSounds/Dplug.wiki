@@ -1,5 +1,8 @@
 Welcome to the Dplug wiki! Do not hesitate to ask for more information in the bugtracker if you feel something is missing.
 
+If you want to read the Release Notes and have instructions for upgrading:
+- [Release-notes](Release-notes)
+
 If you want to build your first plugin using Dplug:
 - [Getting Started](Getting-Started)
 
