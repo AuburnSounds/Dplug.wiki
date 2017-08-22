@@ -1,12 +1,13 @@
 ### Release notes
 
-- v5.x.y (not released yet)
-  * Linux VST support
-  * no more need for module.def (need LDC >= 1.1 on Windows)
-  * plugin.json now parsed at compile-time
+- v5.x.y (22 Aug 2017)
+  * Linux VST support (64-bit) with X11 windowing.
+  * No more need for module.def (need LDC >= 1.1 on Windows).
+  * `plugin.json` now optionally parsed at compile-time (recommended).
+  * PBR widgets seggregated in the new `dplug:pbr-widgets` subpackage.
 
 - v4.x.y (2nd Nov 2016)
-  * macOS Sierra support fixed.
+  * macOS Sierra support fixed (also works in macOS High Sierra).
   * To allow that, the D runtime is now linked with but disabled. No GC, no TLS, no global ctor/dtor.
 
 - v3.x.y (9th May 2016):
