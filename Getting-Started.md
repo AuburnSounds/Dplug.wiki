@@ -9,7 +9,8 @@ It is recommended to make a copy of this folder and rename it.
 
 Inside the folder you will find a few directories and files. Here is a breakdown of the ones you need to know and what they are used for.
 
-- distort.d (contains the main source code for the plugin)
+- main.d (contains the non-gui code for the plugin, such as audio processing, parameters, etc)
+- gui.d (contains all of the UI code)
 - dub.json (configuration file for dub)
 - plugin.json (contains `pluginInfo` that is parsed during compilation)
 - gfx (directory which contains images used for the gui)
