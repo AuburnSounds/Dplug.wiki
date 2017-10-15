@@ -52,7 +52,7 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 ## Steps for making a new UI
 
 
-### Part 1
+### Part 1
 
 - Use a plain rectangle with default depth (~15000), neutral material ( for example `RGBA(128, 128, 128, 255)` ), default emissive (0), default physical (255) and a grey diffuse around white (but probably not full white). Put a default skymap.
 - Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit a bit of light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
