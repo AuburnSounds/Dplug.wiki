@@ -1,6 +1,6 @@
 Welcome to the Dplug wiki! Do not hesitate to ask for more information in the bugtracker if you feel something is missing.
 
-You can browse DDoc documentation with the following command from your Dplug root directory:
+**You can generate browseable documentation** with the following command from your Dplug root directory:
 ```
     $ dub -b ddox --combined
 ```
