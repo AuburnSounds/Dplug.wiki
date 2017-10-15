@@ -51,20 +51,26 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Else their
 
 ## Steps for making a new UI
 
+
 ### Part 1
+
 - Use a plain rectangle with default depth (~15000), neutral material ( for example `RGBA(128, 128, 128, 255)` ), default emissive (0), default physical (255) and a grey diffuse around white (but probably not full white). Put a default skymap.
 - Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit a bit of light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
 - Put stock widgets a bit randomly. **You can move them around with right-click in debug mode and resize them with CTRL + right-click.** Have helper functions to shape all widgets at once.
 - Put the background in image resources (PNG and non-progressive JPEG supported). Making them reloadable at runtime will save you hours down the road.
 - **Keep all widgets, lighting and skybox relatively grey at this point.** The first goal will be to look good in grey.
 
+
 ### Part 2
+
 - Segregate areas of the UI by using a diffuse background, depth background and (early) material background.
 - Spend days putting a "paint" layer with text and stuff on the diffuse background. It is very advisable to keep a multi-layer save of the diffuse background which will be very complex at the end. Add colour in this step. Iterate a lot!
 - (optional) Manual shadows for knobs look good and are quick to make. Add them in the diffuse.
 - (optional) You probably have widgets that need real-time update. To avoid processing too much pixels and display much faster, use 0 in the physical channel and put rendered UI in the diffuse map to precalculate whole areas. This need to be builtin in dplug, but isn't currently. **When an area is precomputed, lighting conditions can't change!**, so learn to do this quickly.
 
+
 ### Part 3
+
 - Tweak the skybox. This is the point where you might want to fine-tune roughness and metalness of your materials.
 - Fine-tune lighting conditions. You may feel the need to tweak the Specular channel.
 - Correct colours with Lift-Gamma-Gain curves.
