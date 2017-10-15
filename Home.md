@@ -1,5 +1,10 @@
 Welcome to the Dplug wiki! Do not hesitate to ask for more information in the bugtracker if you feel something is missing.
 
+You can browse DDoc documentation with the following command from your Dplug root directory:
+```
+    $ dub -b ddox --combined
+```
+
 If you want to read the Release Notes and have instructions for upgrading:
 - [Release-notes](Release-notes)
 
