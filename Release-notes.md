@@ -1,7 +1,7 @@
 ### Release notes
 
 - v6.x.y (???)
-  * AAX support (private access, contact us to know details).
+  * AAX Native support for Windows and macOS support (private access, contact us to know details).
   * Minimum required version for Mac OS X is now version 10.8 or later.
 
 - v5.x.y (22 Aug 2017)
