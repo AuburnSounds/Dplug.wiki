@@ -1,5 +1,9 @@
 ### Release notes
 
+- v6.x.y (???)
+  * AAX support (private access, contact us to know details).
+  * Minimum required version for Mac OS X is now version 10.8 or later.
+
 - v5.x.y (22 Aug 2017)
   * Linux VST support (64-bit) with X11 windowing.
   * No more need for module.def (need LDC >= 1.1 on Windows).
