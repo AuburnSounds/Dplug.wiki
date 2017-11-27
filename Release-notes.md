@@ -2,6 +2,7 @@
 
 - v6.x.y (???)
   * AAX Native support for Windows and macOS (private access, contact us to know details).
+  * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
   * Minimum required version for Mac OS X is now version 10.8 or later.
 
 - v5.x.y (22 Aug 2017)
