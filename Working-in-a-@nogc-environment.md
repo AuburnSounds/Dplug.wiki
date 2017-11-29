@@ -1,13 +1,13 @@
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
 
-Dplug does not use the `-betterC` switch but instead let the runtime disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less").
-This allows to get back most features of the language, except for:
+Dplug does not use the `-betterC` switch, but instead lets the runtime be disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less").
+This allows us to get back most features of the language, except for:
 
 - Heap closures
 - Module constructors and destructors: `static this()`, `static ~this()` `shared static this()` and `shared static ~this()`
 - TLS variables
 
-**No runtime enabled implies no GC**, however the GC is still here: if a GC allocation happen, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
+**No runtime enabled implies no GC**, however the GC is still here: if a GC allocation happens, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
 
 ## Allocating Memory
 ### Slices
@@ -36,13 +36,13 @@ myAudioBuf.reallocBuffer(0, 16);      // must repeat alignment
 
 ### Aligned memory
 
-Dplug generally uses `malloc` throughout, however some construct use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
+Dplug generally uses `malloc` throughout, however some constructs use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
 
 Don't mix and match memory allocated with `malloc` and memory allocated with `alignedMalloc`: some additional bytes are used.
 
 ## Getting back Classes
 
-Since there is no runtime enabled (hence no GC) the keyword `new` cannot be used to allocate memory for classes.  Instead classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
+Since there is no runtime enabled (hence no GC) the keyword `new` cannot be used to allocate memory for classes.  Instead, classes must be allocated using `auto mallocNew(T, Args...)(Args args)`.
 
 Once you are finished using the class, you may deallocate it using `void destroyFree(T)(T p)`
 
@@ -74,7 +74,7 @@ See: https://p0nce.github.io/d-idioms/#@nogc-Array-Literals:-Breaking-the-Limits
 
 ## Getting back Exceptions
 
-If you need exception in runtime-free D, use the following construct:
+If you need an exception in runtime-free D, use the following construct:
 
 _**Example:**_
 ```d
@@ -90,7 +90,7 @@ catch(Exception e)
 }
 ```
 
-## Features you shall avoid
+## Features you should6 avoid
 
 - Thread-Local Storage (TLS) can't be used without the D runtime
 - Global constructors/destructors (`static this` and `static ~this`)
@@ -111,7 +111,7 @@ shared static this() // NO, can't have static constructors
 
 ## Standard Library
 
-One disadvantage to using @nogc is that it makes much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc` then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
+One disadvantage of using @nogc is that much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc`, then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
 
 Note that template functions have their attributes inferred most of the time: https://p0nce.github.io/d-idioms/#Automatic-attribute-inference-for-function-templates
 
@@ -119,6 +119,6 @@ Note that template functions have their attributes inferred most of the time: ht
 ## CTFE
 An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use every feature using the GC: `new`, heap closures, array literals, GC slices, etc.
 
-Another exception is host application (using `dplug:host`), will have the runtime enabled.
+Another exception is host applications - using `dplug:host` - will have the runtime enabled.
 
 In general, `nothrow @nogc` code can be used both by regular code using the runtime and `nothrow @nogc` code.
