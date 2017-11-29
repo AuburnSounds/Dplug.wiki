@@ -1,26 +1,28 @@
 ### Clone The Repository
-The first step is to make a local copy of the repository
+First, make a local copy of the `dplug` repository
 
-`git clone https://github.com/AuburnSounds/dplug`
+```shell
+git clone https://github.com/AuburnSounds/dplug
+```
 
-Open the dplug/ directory and navigate to `examples/distort`
+Open the `dplug/` directory and navigate to `examples/distort`
 
 It is recommended to make a copy of this folder and rename it.
 
-Inside the folder you will find a few directories and files. Here is a breakdown of the ones you need to know and what they are used for.
+Inside the folder, you will find several directories and files. Below is a breakdown of important items and what they are used for.
 
-- main.d (contains the non-gui code for the plugin, such as audio processing, parameters, etc)
-- gui.d (contains all of the UI code)
-- dub.json (configuration file for dub)
-- plugin.json (contains `pluginInfo` that is parsed during compilation)
-- gfx (directory which contains images used for the gui)
-- fonts (directory to place font files in)
+- `main.d` (contains the non-gui code for the plugin, such as audio processing, parameters, etc.)
+- `gui.d` (contains all of the UI code)
+- `dub.json` (configuration file for dub)
+- `plugin.json` (contains `pluginInfo` that is parsed during compilation)
+- `gfx` (directory which contains images used for the gui)
+- `fonts` (directory to place font files in)
 
 ## Building
 
 ### Windows
 
-To build the plugin you will need dub and either dmd or ldc installed on your system.
+To build the plugin you will need dub along with either dmd or ldc installed on your system.
 - [Dub](https://code.dlang.org/download)
 - [dmd](https://dlang.org/download.html#dmd)
 - [ldc](https://github.com/ldc-developers/ldc/releases)
@@ -33,10 +35,10 @@ If the build is successful, it will generate a new file called distort.dll in th
 
 ### macOS
 
-Building on macOS is slightly more complicated since it requires the use of the included `release` tool.
-Indeed, the generated `.dylib` binary need an application bundle for most hosts except Reaper.
+Building on macOS is slightly more complicated as it requires the use of the included `release` tool.
+Indeed, the generated `.dylib` binary needs an application bundle for most hosts except Reaper.
 
-Open a terminal in the `tools/release` directory and type `dub` to build it for the default compiler.
+Open a terminal in the `tools/release` directory and type `dub` to build it with the default compiler.
 
 To put it in your PATH:
 
@@ -44,8 +46,8 @@ To put it in your PATH:
 sudo ln -s /my/path/to/dplug/tools/release/release /usr/local/bin/release
 ```
 
-Then to build the distort example, go into the `examples/distort` directory.
-Type release --help to get the details of available parameters.
+To build the distort example, navigate to the `examples/distort` directory.
+Type `release --help` to print the details of available parameters.
 
 `release` is also useful for:
   - building Universal Binaries
@@ -57,7 +59,7 @@ So it's also useful for Windows builds.
 ### Linux
 Building on Linux is similar to windows.  It is recommended to use dub and ldc2 since there seems to be a bug when using DMD currently.
 
-To build the distort example, go into the `examples/distort` directory and open a new terminal.
-Type `dub` into the terminal and the example should build correctly.
+To build the distort example, navigate to the `examples/distort` directory and open a new terminal.
+Type `dub` into the terminal, and the example should build.
 
-The result is a file called libdistort.so
+The result is a file called `libdistort.so`
