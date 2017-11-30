@@ -121,7 +121,7 @@ shared static this() // NO, can't have static constructors
 
 ## Standard Library
 
-One disadvantage of using @nogc is that much of the standard library off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc`, then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
+One disadvantage of using @nogc is that much of the standard library is off limits.  If you are unsure of what you can and can't use, you can check the documentation here [Phobos Documentation](https://dlang.org/phobos/), if the function is `nothrow @nogc`, then it can be used.  Most of the `core` modules can be used, and everything in `core.stdc` is `nothrow @nogc`.
 
 Note that template functions have their attributes inferred most of the time: https://p0nce.github.io/d-idioms/#Automatic-attribute-inference-for-function-templates
 
