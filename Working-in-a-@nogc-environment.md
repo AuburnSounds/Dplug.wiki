@@ -34,6 +34,15 @@ myAudioBuf.reallocBuffer(frames, 16); // takes optional alignment (default = 1)
 myAudioBuf.reallocBuffer(0, 16);      // must repeat alignment
 ```
 
+### @nogc Data Structures
+
+- Dynamic array: You'll find a `Vec!T` in `dplug.core.alignedbuffer`.
+
+- Map: You'll find a `Map!T` b-tree based map in `dplug.core.map`.
+
+- Set: You'll find a `Set!T` dynamic set in `dplug.core.map`.
+
+
 ### Aligned memory
 
 Dplug generally uses `malloc` throughout, however some constructs use `alignedMalloc`, `alignedRealloc` and `alignedFree`.
