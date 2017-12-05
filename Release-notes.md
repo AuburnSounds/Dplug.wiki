@@ -5,6 +5,7 @@
   * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
      The key `CFBundleIdentifierPrefix` is now mandatory.
   * Minimum required version for Mac OS X is now version 10.8 or later.
+  * The `release` tool has been renamed to `dplug-build`. For the architacture switch, it now only accepts `-a x86` and `-a x86_64` to match what DUB does.
 
 - v5.x.y (22 Aug 2017)
   * Linux VST support (64-bit) with X11 windowing.
