@@ -16,3 +16,6 @@ If you need to get comfortable using D without its runtime:
 
 If you want to make a PBR UI for your plugin:
 - [Advices for creating PBR UIs](Advices-for-creating-UIs-with-dplug)
+
+A list of supported hosts:
+- [Host Support](Host-Support)
