@@ -9,8 +9,8 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Bitwig Studio 1+
 - Cockos REAPER 4+
 - Image-Line FL Studio 12+
-- MOTU Digital Performer
-- PreSonus Studio One
+- MOTU Digital Performer 9.5+
+- PreSonus Studio One 3+
 - Steinberg Cubase 8+
 - Synapse Audio Orion 8.6+
 - Vienna Ensemble Pro 6+
