@@ -27,7 +27,7 @@ To build the plugin you will need DUB, and either dmd or ldc installed on your s
 - [dmd](https://dlang.org/download.html#dmd)
 - [ldc](https://github.com/ldc-developers/ldc/releases)
 
-Note that both dmd and ldc come with their copy of the `dub` utility. You should be able to use either one.
+Note that both dmd and ldc come with their own copy of the `dub` utility. You should be able to use either one.
  
 Open a terminal in the same directory as `distort.d` and type `dub --compiler=dmd` or `dub --compiler=ldc2`
 
