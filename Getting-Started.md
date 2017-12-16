@@ -38,24 +38,28 @@ If the build is successful, it will generate a new file called distort.dll in th
 Building on macOS is slightly more complicated as it requires the use of the included `dplug-build` tool.
 Indeed, the generated `.dylib` binary needs an application bundle in order to work.
 
-Open a terminal in the `tools/dplub-build` directory and type `dub` to build it with the default compiler.
+Open a terminal in the `tools/dplug-build` directory and type `dub build` to build it with the default compiler.
 
 To put it in your PATH:
 
 ```shell
-sudo ln -s /my/path/to/dplug/tools/dplub-build/dplub-build /usr/local/bin/dplub-build
+sudo ln -s /my/path/to/dplug/tools/dplug-build/dplug-build /usr/local/bin/dplug-build
 ```
 
-To build the distort example, navigate to the `examples/distort` directory.
-Type `dplub-build --help` to print the details of available parameters.
+To build the distort example, navigate to the `examples/distort` directory and type `dplug-build`.
+`dplug-build` uses LDC as the default compiler, but you can use `dplug-build --compiler dmd` if you prefer to use DMD.
 
-`dplub-build` is also useful for:
+Type `dplug-build --help` to print the details of available parameters.
+
+`dplug-build` is useful (instead of `dub`) whenever your are:
   - building Universal Binaries
-  - building a plug-in in all bitness
+  - building a plug-in in several bitness
+  - building an AAX plug-in
+  - building for macOS
   - building a plug-in in different versions ("configurations" as defined by `dub.json`)
-  - making AAX plug-ins
 
-So it's also useful for builds under any supported OS.
+The only case where you don't need `dplug-build` to build a plug-in is when you're building a VST under Windows or Linux with a single configuration, for a single bitness.
+
 
 ### Linux
 Building on Linux is similar to Windows.
