@@ -67,6 +67,6 @@ The only case where you don't need `dplug-build` to build a plug-in is when you'
 Building on Linux is similar to Windows.
 
 To build the distort example, navigate to the `examples/distort` directory and open a new terminal.
-Type `dub` into the terminal, and the example should build.
+Type `dub -c VST` into the terminal, and the example should build.
 
-The result is a file called `libdistort.so`.
+The result is a file called `libdistort.so`, which is a VST plug-in.
