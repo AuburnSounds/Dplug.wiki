@@ -62,6 +62,8 @@ The only case where you don't need `dplug-build` to build a plug-in is when you'
 
 
 ### Linux
+
+**For Linux it is recommended to use the LDC compiler.**
 Building on Linux is similar to Windows.
 
 To build the distort example, navigate to the `examples/distort` directory and open a new terminal.
