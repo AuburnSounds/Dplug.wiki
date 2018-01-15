@@ -4,7 +4,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Acoustica Mixcraft 8
 - Adobe Audition CC
 - Apple Logic Pro X
-- Apple GarageBand 10.0.3
+- Apple GarageBand 10.0.3 (not the latest GarageBand though)
 - Ardour 5.11.4
 - Audacity
 - Avid Protools 12.8.2
