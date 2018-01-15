@@ -15,9 +15,7 @@
   * No more need for module.def (need LDC >= 1.1 on Windows).
   * `plugin.json` now optionally parsed at compile-time (recommended).
   * PBR widgets seggregated in the new `dplug:pbr-widgets` subpackage.
-_  Known bugs:_
-   _- no MIDI input in Cubase and Bitwig_
-   _- X11 window backend rarely works._
+  _Known bugs: no MIDI input in Cubase and Bitwig, X11 window backend rarely works. Using v6 recommended._
 
 - v4.x.y (2nd Nov 2016)
   * macOS Sierra support fixed (also works in macOS High Sierra).
