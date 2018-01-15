@@ -16,6 +16,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - MOTU Digital Performer 9.5+
 - PreSonus Studio One 3+
 - Renoise 3.1.0
+- SoundBridge 1.07 (x86_64; x86 untested)
 - Steinberg Cubase 8+
 - Synapse Audio Orion 8.6+
 - Vienna Ensemble Pro 6+
