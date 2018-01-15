@@ -7,6 +7,8 @@
   * Minimum required Mac OS X version is now 10.8 or later. 
   * Minimum required LDC version is now 1.2 or later.
   * The `release` tool has been renamed to `dplug-build`. For the architecture switch (`-a`), it now only accepts `-a x86` and `-a x86_64` to match what DUB does. `-a x32`, `-a x64` and `-a x86-64` are now disallowed options. 
+  * Much improved Linux stability, with many fixes to `x11window.d`.
+  * New: list of compatible hosts in the Wiki.
 
 - v5.x.y (22 Aug 2017)
   * Linux VST support (64-bit) with X11 windowing.
