@@ -20,5 +20,5 @@ If you want to make a PBR UI for your plugin:
 A list of supported hosts:
 - [Host Support](Host-Support)
 
-A list of future change to the library:
+A list of future changes to the library:
 - [Roadmap](Roadmap)
