@@ -9,26 +9,30 @@ Note that none of these issues will be worked on before mid-year 2018 (product r
  
 Issue #127  https://github.com/AuburnSounds/Dplug/issues/127
 
-Note: Will be breaking every UI widgets with regards to invalidation, and sometimes redraw.
-      Has the potential to decrease CPU usage of UI by about half.
+_Note: Will be breaking every UI widgets with regards to invalidation, and sometimes redraw._
+_Has the potential to decrease CPU usage of UI by about half._
 
 - Ability to enable the runtime in choosen sections.
 
 Issue #203 https://github.com/AuburnSounds/Dplug/issues/203
-Note: will stop the insularity of Dplug.
+
+_Note: will stop the insularity of Dplug._
 
 - Licences gathering for binary distributions
 
 Issue #251 https://github.com/AuburnSounds/Dplug/issues/251
-Note: this makes releasing plugins more practical.
+
+_Note: this makes releasing plugins more practical._
 
 - AUv3 plugin client 
 
 Issue #233 https://github.com/AuburnSounds/Dplug/issues/233
 (or VST3 support depending on what Cubase 10 do)
-Note: theoretically this enables being on the Mac AppStore.
+
+_Note: theoretically this enables being on the Mac AppStore._
 
 - previous item requires using the Audio Component API:
 
 Issue #104 https://github.com/AuburnSounds/Dplug/issues/104
-Note: solves a warning in macOS.
+
+_Note: solves a warning in macOS._
