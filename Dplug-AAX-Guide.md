@@ -25,7 +25,10 @@ Checkout the `dplug-aax` repositery somewhere near your private plugins checkout
 Add a `dplug-aax` path-based dependency in your plugin's `dub.json`
 
 ```json
-        "dplug-aax": { "path": "../dplug-aax" },
+    "dependencies":
+    {
+        "dplug-aax": { "path": "../dplug-aax" }
+    }
 ```
 
 ## Step 4. AAX Configuration
