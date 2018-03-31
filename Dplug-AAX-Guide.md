@@ -10,7 +10,9 @@ _First consider if you really want to do it. AAX is designed for established plu
 
 **You can't ever release AAX plug-ins without Avid's approval.**
 
-In order to get access to the `dplug-aax` package (AAX plugin client for Dplug), you'll have to prove you had access to the AAX SDK and accepted its license. Send one header file to contact@auburnsounds.com to prove it.
+`dplug-aax` is the AAX plug-in client for Dplug. It's basically a D translation of AAXLibrary.
+
+In order to get access to the `dplug-aax` package, you'll have to prove you had access to the AAX SDK and accepted its license. Send one header file to contact@auburnsounds.com to prove it.
 Then you'll get a non-transferable, world-wide, non-exclusive access to `dplug-aax`. Your email is processed manually.
 
 **This certainly doesn't mean Avid will allow you to release AAX plug-ins, only that you are able to access the AAX plugin client for Dplug.**
