@@ -3,7 +3,7 @@ How to make AAX plug-ins with Dplug?
 
 _This write-up describes the steps required to release an AAX plug-in using Dplug._
 
-_First consider if you really want to do it. If customers aren't breathing under your neck, perhaps you should decide against doing AAX._
+_First consider if you really want to do it. AAX is designed for established plug-in makers. If customers aren't breathing under your neck already, perhaps it won't be a fruitful move._
 
 
 ## Step 1. Getting access to `dplug-aax`
