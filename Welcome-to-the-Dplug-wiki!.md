@@ -1,0 +1,25 @@
+**You can find browseable documentation at:** http://dplug.dpldocs.info/dplug.html
+
+A list of future changes to the library:
+- [Roadmap](Roadmap)
+
+
+If you want to build your first plugin using Dplug:
+- [Getting Started](Getting-Started)
+
+If you want to read the Release Notes and have instructions for upgrading:
+- [Release-notes](Release-notes)
+
+A list of supported hosts:
+- [Host Support](Host-Support)
+
+If you need to get comfortable using D without its runtime:
+- [Working in a @nogc environment](Working-in-a-@nogc-environment)
+
+If you want to make a PBR UI for your plugin:
+- [Advices for creating PBR UIs](Advices-for-creating-UIs-with-dplug)
+
+If you want to know what it means to make AAX plug-ins with Dplug:
+- [Dplug AAX Guide](Dplug-AAX-Guide)
+
+_ Do not hesitate to ask for more information in the bugtracker if you feel something is missing._
