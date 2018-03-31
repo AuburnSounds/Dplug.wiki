@@ -1,7 +1,7 @@
 ### Release notes
 
 - v6.x.y (5 Dec 2017)
-  * AAX Native support for Windows and macOS (private access, **contact us to know details**).
+  * AAX Native support for Windows and macOS, 32-bit and 64-bit.
   * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
      The key `CFBundleIdentifierPrefix` is now mandatory.
   * Minimum required Mac OS X version is now 10.8 or later. 
