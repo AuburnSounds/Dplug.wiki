@@ -22,4 +22,4 @@ If you want to make a PBR UI for your plugin:
 If you want to know what it means to make AAX plug-ins with Dplug:
 - [Dplug AAX Guide](Dplug-AAX-Guide)
 
-_ Do not hesitate to ask for more information in the bugtracker if you feel something is missing._
+_Ask for more information in the bugtracker if you feel something is missing._
