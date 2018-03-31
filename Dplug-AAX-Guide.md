@@ -1,26 +1,33 @@
-Dplug AAX client
-================
+How to make AAX plug-ins with Dplug?
+====================================
 
 This write-up describes the steps required to release an AAX plug-in using Dplug.
 _First consider if you really want to do it. If customers aren't breathing under your neck, perhaps you should reconsider doing AAX._
 
-# Getting access to `dplug-aax`
+## Step 1. Getting access to `dplug-aax`
 
-**IMPORTANT: You can't release AAX plug-ins without Avid's approval.**
+**You can't ever release AAX plug-ins without Avid's approval.**
 
 In order to get access to the `dplug-aax` package (AAX plugin client for Dplug), you'll have to prove you had access to the AAX SDK and accepted its license. Send one header file to contact@auburnsounds.com prove it.
 Then you'll get a non-transferable, world-wide, non-exclusive access to `dplug-aax`. Your email is processed manually.
+**This doesn't mean Avid will allow you to release AAX plug-ins.**
+
+## Step 2. Checkout
+
+Checkout the `dplug-aax` repositery somewhere near your private plugins checkout.
 
 
-- checkout the `dplug-aax` repositery somewhere near your private plugins checkout
+## Step 3. Modifying `dub.json`
 
-- add a `dplug-aax` path-based dependency in your plugin's `dub.json`
+Add a `dplug-aax` path-based dependency in your plugin's `dub.json`
 
 ```json
         "dplug-aax": { "path": "../dplug-aax" },
 ```
 
-- add a configuration with a name starting with `AAX` in your plugin project
+## Step 4. AAX Configuration
+
+Add a configuration with a name starting with `AAX` in your plugin project
 
 ```json
 
@@ -32,9 +39,13 @@ Then you'll get a non-transferable, world-wide, non-exclusive access to `dplug-a
         },
 ```
 
-You can find `module-aax.lst` in the given example in `dplug-aax`.
+You can find `module-aax.lst` in the given example in the `dplug-aax` repositery.
 
-- add the AAX entry points in your main source file
+
+
+## Step 5. AAX Entry points
+
+Add the AAX entry points in your main source file:
 
 ```d
     version(AAX)
@@ -44,15 +55,18 @@ You can find `module-aax.lst` in the given example in `dplug-aax`.
     }
 ```
 
-- build with the right configuration
+## Step 6. Building with `dplug-build`
 
+Build with the right configuration:
 
 ```
-$ dub -c AAX
+$ dplug-build -c AAX
 ```
 
-- PACE signing: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
-  `sign-tool` should be in your PATH so that `dplug-build` finds it.
+## Step 7. Code Signing
+
+- **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
+  `sign-tool` should be in your PATH environment variable, so that `dplug-build` finds it.
   Create a `pace.json` like in the included `msencode` example to have working signing.
   This require you to fill up product and "wrap configurations" in the PACE Central website.
 
@@ -60,7 +74,7 @@ $ dub -c AAX
 
 - Important: To release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
 
-# Unsupported features
+## Appendix A. Unsupported features
 
 - AAX page tables
 - sidechain inputs
@@ -69,8 +83,7 @@ $ dub -c AAX
 - "preview" parameter
 - offline detection
 
-
-# Practical one-button debugging of AAX with VisualD
+## Appendix B. Practical one-button debugging of AAX with VisualD
 
 1. Generate a AAX bundle layout with `dplug-build -a x86_64`
 2. Generate a VisualD project for 64-bit
@@ -80,7 +93,7 @@ $ dub -c AAX
 6. To be able to see the msencode example plug-in in Protools, you need to create a **stereo** track.
 
 
-## More difficult: debugging in Protools with the Visual Studio debugger
+## Appendix C. More difficult: debugging in Protools with the Visual Studio debugger
 
 1. Have your iLok ready and filled with a Protools license from devauth@avid.com
 2. Build the plug-in in AAX and copy it to the Protools Plug-Ins folder.
@@ -89,12 +102,23 @@ $ dub -c AAX
 5. (optional) Use the options "PauseDuringLaunchToAttachDebugger" in a file named "DigiOptionsFile.txt" next to the main executable
 
 
-## How do I install my .p12 certificate on Windows?
+## Appendix D. About preset extraction
 
-You don't have to to release AAX. Just make it available from the `pace.json`.
+- **Important** in order to extract AAX presets from binary, `dplug-build` should be built as a 64-bit program.
+
+```
+        $ cd /path/to/Dplug/tools/dplug-build; dub -a x86_64
+```
 
 
-## How do I install my .p12 certificate on Mac?
+## FAQ
+
+### How do I install my .p12 certificate on Windows?
+
+You don't have to in order to release AAX. Just make it available from the `pace.json`.
+
+
+### How do I install my .p12 certificate on Mac?
 
 Using:
 `$ open /Applications/Utilities/Keychain\ Access.app`
@@ -103,11 +127,5 @@ You'll be able to install your "identity", which is useful to release AAX (it's 
 For testing AAX in real conditions though, you might want to remove it temporarily.
 
 
-# Note about preset extraction
 
-- **Important** in order to extract AAX presets from binary, `dplug-build` should be built as a 64-bit program.
-
-```
-        $ cd /path/to/Dplug/tools/dplug-build; dub -a x86_64
-```
 
