@@ -74,14 +74,19 @@ You should be able to run the result using a Pro Tools Developer version (at thi
 
 ## Step 7. Code Signing
 
+AAX plug-ins must be codesigned to run in the regular Pro Tools.
+
 - **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
-  `sign-tool` should be in your PATH environment variable, so that `dplug-build` finds it.
-  Create a `pace.json` like in the included `msencode` example to have working signing.
+  `signtool` should be in your PATH environment variable, so that `dplug-build` finds it.
+ 
+- Create a `pace.json` like in the included `msencode` example to have working signing.
   This require you to fill up product and "wrap configurations" in the PACE Central website.
+  
+- Fills the `pace.json` keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins.
 
 - Because getting certified is long, on Windows you can create a self-signed certificate with the SSL.com manager software.
 
-- Important: To release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
+- Important: Again, to release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
 
 _This step is largely outside the domain of Dplug._
 
