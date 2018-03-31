@@ -69,6 +69,9 @@ Build with the right configuration:
 $ dplug-build -c AAX
 ```
 
+You should be able to run the result using a Pro Tools Developer version (at this point you need a working iLok with such a licence).
+
+
 ## Step 7. Code Signing
 
 - **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
@@ -79,6 +82,9 @@ $ dplug-build -c AAX
 - Because getting certified is long, on Windows you can create a self-signed certificate with the SSL.com manager software.
 
 - Important: To release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
+
+_This step is largely outside the domain of Dplug._
+
 
 ## Appendix A. Unsupported features
 
