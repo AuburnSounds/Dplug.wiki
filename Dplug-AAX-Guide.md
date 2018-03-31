@@ -69,12 +69,12 @@ Build with the right configuration:
 $ dplug-build -c AAX
 ```
 
-You should be able to run the result using a Pro Tools Developer version (at this point you need a working iLok with such a licence).
+You should be able to run the result using a Pro Tools® Developer version (at this point you need a working iLok with such a licence).
 
 
 ## Step 7. Code Signing
 
-AAX plug-ins must be codesigned to run in the regular Pro Tools.
+AAX plug-ins must be codesigned to run in the regular Pro Tools®.
 
 - **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
   `signtool` should be in your PATH environment variable, so that `dplug-build` finds it.
@@ -112,7 +112,7 @@ _This step is largely outside the domain of Dplug._
 
 ## Appendix C. More difficult: debugging in Protools with the Visual Studio debugger
 
-1. Have your iLok ready and filled with a Protools license from devauth@avid.com
+1. Have your iLok ready and filled with a Pro Tools® license from Avid.
 2. Build the plug-in in AAX and copy it to the Protools Plug-Ins folder.
 3. Eventually remove any other plugins or use a custom folder, since some have debugger checks
 4. You must attach to the Protools executable, not launch it from VS. Use "Attach to process" in the Visual Studio menu.
@@ -121,12 +121,13 @@ _This step is largely outside the domain of Dplug._
 
 ## Appendix D. About preset extraction
 
-- **Important** in order to extract AAX presets from binary, `dplug-build` should be built as a 64-bit program.
+- **Important** in order to extract AAX presets from binary, `dplug-build` should be built as a 64-bit program. Else the plug-in won't have presets.
 
 ```
         $ cd /path/to/Dplug/tools/dplug-build; dub -a x86_64
 ```
 
+Supported Pro Tools® versions: 11 or superior.
 
 ## FAQ
 
