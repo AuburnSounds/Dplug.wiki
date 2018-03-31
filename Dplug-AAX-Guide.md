@@ -110,7 +110,7 @@ _This step is largely outside the domain of Dplug._
 6. To be able to see the msencode example plug-in in Protools, you need to create a **stereo** track.
 
 
-## Appendix C. More difficult: debugging in Protools with the Visual Studio debugger
+## Appendix C. More difficult: debugging in Pro Tools® with the Visual Studio debugger
 
 1. Have your iLok ready and filled with a Pro Tools® license from Avid.
 2. Build the plug-in in AAX and copy it to the Protools Plug-Ins folder.
