@@ -17,7 +17,7 @@ If you need to get comfortable using D without its runtime:
 - [Working in a @nogc environment](Working-in-a-@nogc-environment)
 
 If you want to make a PBR UI for your plugin:
-- [Advices for creating PBR UIs](Advices-for-creating-UIs-with-dplug)
+- [Making a PBR UI](Making-a-PBR-UI)
 
 If you want to know what it means to make AAX plug-ins with Dplug:
 - [Dplug AAX Guide](Dplug-AAX-Guide)
