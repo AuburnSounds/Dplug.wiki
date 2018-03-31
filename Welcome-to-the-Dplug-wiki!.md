@@ -1,4 +1,4 @@
-**You can find browseable documentation at:** http://dplug.dpldocs.info/dplug.html
+**NEW! Online documentation at:** http://dplug.dpldocs.info/dplug.html
 
 A list of future changes to the library:
 - [Roadmap](Roadmap)
