@@ -1,16 +1,19 @@
 How to make AAX plug-ins with Dplug?
 ====================================
 
-This write-up describes the steps required to release an AAX plug-in using Dplug.
-_First consider if you really want to do it. If customers aren't breathing under your neck, perhaps you should reconsider doing AAX._
+_This write-up describes the steps required to release an AAX plug-in using Dplug._
+
+_First consider if you really want to do it. If customers aren't breathing under your neck, perhaps you should decide against doing AAX._
+
 
 ## Step 1. Getting access to `dplug-aax`
 
 **You can't ever release AAX plug-ins without Avid's approval.**
 
-In order to get access to the `dplug-aax` package (AAX plugin client for Dplug), you'll have to prove you had access to the AAX SDK and accepted its license. Send one header file to contact@auburnsounds.com prove it.
+In order to get access to the `dplug-aax` package (AAX plugin client for Dplug), you'll have to prove you had access to the AAX SDK and accepted its license. Send one header file to contact@auburnsounds.com to prove it.
 Then you'll get a non-transferable, world-wide, non-exclusive access to `dplug-aax`. Your email is processed manually.
-**This doesn't mean Avid will allow you to release AAX plug-ins.**
+
+**This certainly doesn't mean Avid will allow you to release AAX plug-ins, only that you are able to access the AAX plugin client for Dplug.**
 
 ## Step 2. Checkout
 
