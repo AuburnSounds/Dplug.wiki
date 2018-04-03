@@ -1,3 +1,6 @@
+_(There are plans to enable the runtime back in choosen sections. See: #203)_
+
+
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
 
 Dplug does not use the `-betterC` switch, but instead lets the runtime be disabled. The term "runtime-free D" has been coined (as opposed to "runtime-less" that would be `-betterC`).
