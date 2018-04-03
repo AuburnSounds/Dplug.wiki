@@ -100,7 +100,7 @@ catch(Exception e)
 }
 ```
 
-## Features you should6 avoid
+## Features you should avoid
 
 - Thread-Local Storage (TLS) can't be used without the D runtime
 - Global constructors/destructors (`static this` and `static ~this`)
