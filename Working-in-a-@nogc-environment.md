@@ -8,7 +8,7 @@ This allows us to get back most features of the language, except for:
 - TLS variables
 - Built-in associative arrays (replace them with `dplug.core.map`)
 
-**No runtime enabled implies no GC**, however the GC's code is still here: if a GC allocation happens, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
+**No runtime enabled implies no GC**, however the GC's _code_ is still here: if a GC allocation happens, the program will either crash or spinlock endlessly. `@nogc` effectively helps prevent that.
 
 ## Allocating Memory
 ### Slices
