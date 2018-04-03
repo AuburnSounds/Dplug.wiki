@@ -1,4 +1,4 @@
-_(There are plans to enable the runtime back in choosen sections. See: #203)_
+_(There are plans to enable the runtime back in choosen sections. See: https://github.com/AuburnSounds/Dplug/issues/203)_
 
 
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
