@@ -1,5 +1,3 @@
-_Note: There are plans to enable the runtime back in choosen sections. See: https://github.com/AuburnSounds/Dplug/issues/203_
-
 
 Probably the largest hurdle to cross when learning Dplug is getting used to working without the runtime enabled.  It may be confusing or even a little frustrating at first, but once you learn a few key tricks, it's a breeze.  Here are some important things to remember when writing Plug-ins with Dplug.
 
@@ -137,3 +135,5 @@ Quite ironically, compile-time code don't have the restrictions discussed in thi
 Another exception is host applications - using `dplug:host` - will have the runtime enabled.
 
 In general, `nothrow @nogc` code can be used both by regular code using the runtime and `nothrow @nogc` code.
+
+_Note: There are plans to enable the runtime back in choosen sections. See: https://github.com/AuburnSounds/Dplug/issues/203_
