@@ -4,6 +4,7 @@
   * AAX Native support for Windows and macOS, 32-bit and 64-bit.
   * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
      The key `CFBundleIdentifierPrefix` is now mandatory.
+  * `plugin.json` now has a JSON Schema. Use eg. VSCode to have auto-completion on it.
   * Minimum required Mac OS X version is now 10.8 or later. 
   * Minimum required LDC version is now 1.2 or later.
   * The `release` tool has been renamed to `dplug-build`. For the architecture switch (`-a`), it now only accepts `-a x86` and `-a x86_64` to match what DUB does. `-a x32`, `-a x64` and `-a x86-64` are now disallowed options. 
