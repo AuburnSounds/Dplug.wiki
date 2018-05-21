@@ -1,5 +1,5 @@
 This is the current state of Dplug's priorities as seen by Auburn Sounds.
-If you want to influence the content of the roadmap please complain by email or Discord.
+**If you want to influence the content of the roadmap please complain by email or Discord.**
 
 Note that none of these issues will be worked on before mid-year 2018 (product roadmap has priority).
 
