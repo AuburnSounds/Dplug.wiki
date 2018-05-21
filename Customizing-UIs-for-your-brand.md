@@ -1,0 +1,13 @@
+How would you avoid using DPlug UI system? 
+You can bypass or customize it in several ways.
+
+* **Option 0:** The most radical solution is not to use `dplug:gui` at all. If you implement `IGraphics`, you can do anything you want with eg: other window libraries, OpenGL, etc... No one has done it yet but it should be possible.
+
+* If you commit to use `dplug:gui`, then you also get `UIElement` and its restrictions.
+
+  * **Option 1:** You can use PBR with `dplug:pbr-widgets`.
+    Be sure to customize lighting in your `PBRCompositor`, or curves to get a distinctive look. However you will be limited by the `PBRCompositor` implementation.
+
+  * **Option 2:** Make your own `PBRCompositor`. You will get a specific look with your own lighting methods. But you will be stucked with the 9 channels and current mip-mapping.
+
+  * **Option 3:** Bypass the compositor with Physical=0 and use `dplug:flat-widgets`. You may have any RGBA resource and blit it.
