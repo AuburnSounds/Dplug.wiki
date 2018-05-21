@@ -1,7 +1,7 @@
 This is the current state of Dplug's priorities as seen by Auburn Sounds.
 **If you want to influence the content of the roadmap please complain by email or Discord.**
 
-Note that none of these issues will be worked on before mid-year 2018 (product roadmap has priority).
+Note that none of these issues will be worked on before mid-year 2018 (product roadmap has priority). There is no firm guarantee every listed item will get worked on.
 
 # 2018
 
@@ -27,7 +27,6 @@ _Note: this makes releasing plugins more practical._
 - AUv3 plugin client 
 
 Issue #233 https://github.com/AuburnSounds/Dplug/issues/233
-(or VST3 support depending on what Cubase 10 do)
 
 _Note: theoretically this enables being on the Mac AppStore._
 
