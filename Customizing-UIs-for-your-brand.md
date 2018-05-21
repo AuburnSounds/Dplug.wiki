@@ -1,4 +1,4 @@
-How would you avoid using DPlug UI system? 
+How would you avoid using DPlug default UI system? 
 You can bypass or customize it in several ways.
 
 * **Option 0:** The most radical solution is not to use `dplug:gui` at all. If you implement `IGraphics`, you can do anything you want with eg: other window libraries, OpenGL, etc... No one has done it yet but it should be possible.
