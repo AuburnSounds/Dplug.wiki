@@ -5,6 +5,8 @@
     Point a `VST2_SDK` environment variable to the corresponding `VST2_SDK` directory in the VST SDK.
     This requirement trickles down to building `dplug:host` and related tools.
 
+    _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
+
 - v6.x.y (5 Dec 2017)
   * AAX Native support for Windows and macOS, 32-bit and 64-bit.
   * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
