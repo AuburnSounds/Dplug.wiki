@@ -1,5 +1,10 @@
 ### Release notes
 
+- v7.x.y (5 Jul 2018)
+  * **BREAKING** VST2 plugin building now depends on the VST SDK being present on the system.
+    Point a `VST2_SDK` environment variable to the corresponding `VST2_SDK` directory in the VST SDK.
+    This requirement trickles down to building `dplug:host` and related tools.
+
 - v6.x.y (5 Dec 2017)
   * AAX Native support for Windows and macOS, 32-bit and 64-bit.
   * `plugin.json` needs an additional `category` key. See the accepted values in `dplug.client.daw`.
