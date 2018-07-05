@@ -18,6 +18,18 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 - `gfx` (images used by the gui)
 - `fonts` (font used by the gui)
 
+## Getting the VST SDK
+
+In order to build VST2 plug-ins with Dplug, you need to setup the VST SDK on your machine.
+https://www.steinberg.net/en/company/developers.html
+
+Point a `VST2_SDK` environment variable to the coresponding VST2_SDK directory in the SDK.
+
+_Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
+
+**If you were to distribute VST2 plug-ins, be aware that you need an agreement with Steinberg.**
+
+
 ## Building
 
 ### Windows
