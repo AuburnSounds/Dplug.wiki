@@ -45,9 +45,9 @@ Open a terminal in the same directory as `distort.d` and type `dub --compiler=dm
 
 If the build is successful, it will generate a new file called distort.dll in the current directory.
 
-### macOS
+### macOS and Linux
 
-Building on macOS is slightly more complicated as it requires the use of the included `dplug-build` tool.
+Building on macOS and Linux is slightly more complicated as it requires the use of the included `dplug-build` tool.
 Indeed, the generated `.dylib` binary needs an application bundle in order to work.
 
 Open a terminal in the `tools/dplug-build` directory and type `dub build` to build it with the default compiler.
@@ -64,20 +64,11 @@ To build the distort example, navigate to the `examples/distort` directory and t
 Type `dplug-build --help` to print the details of available parameters.
 
 `dplug-build` is useful (instead of `dub`) whenever your are:
-  - building Universal Binaries
+  - building macOS Universal Binaries
   - building a plug-in in several bitness
-  - building an AAX plug-in
-  - building for macOS
+  - building an AAX or AU plug-in which need a special packaging
+  - building for every OS in the same way
   - building a plug-in in different versions ("configurations" as defined by `dub.json`)
 
-The only case where you don't need `dplug-build` to build a plug-in is when you're building a VST under Windows or Linux with a single configuration, for a single bitness.
+The only case that doesn't require `dplug-build` to build a plug-in is when you're building a VST under Windows (or Linux) with a single configuration, for a single bitness.
 
-
-### Linux
-
-Building on Linux is similar to Windows.
-
-To build the distort example, navigate to the `examples/distort` directory and open a new terminal.
-Type `dub -c VST` into the terminal, and the example should build.
-
-The result is a file called `libdistort.so`, which is a VST plug-in.
