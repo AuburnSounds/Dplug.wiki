@@ -8,7 +8,7 @@
 
     _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
 
-  * **BREAKING** Removed deprecated `dplug.core.alignedbuffer`, was renamed to `dplug.core.vec`
+  * **BREAKING** Removed deprecated modules `dplug.core.alignedbuffer`, `dplug.pbrwidgets.panel`, `dplug.dsp.envelope`
 
 - v6.x.y (5 Dec 2017)
   * AAX Native support for Windows and macOS, 32-bit and 64-bit.
