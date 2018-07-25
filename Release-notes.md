@@ -1,7 +1,7 @@
 ### Release notes
 
 - v7.x.y (5 Jul 2018)
-  * **BREAKING** Dropping compatibility of old compiler, new requirement: LDC >= 1.8 and DMD >= 2.078 
+  * **BREAKING** Dropping compatibility of old compilers. New requirements: LDC >= 1.8 and DMD >= 2.078 
   * **BREAKING** VST2 plugin building now depends on the VST SDK being present on the system.
     Point a `VST2_SDK` environment variable to the corresponding `VST2_SDK` directory in the VST SDK.
     This requirement trickles down to building `dplug:host` and related tools.
