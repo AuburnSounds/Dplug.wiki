@@ -8,6 +8,8 @@
 
     _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
 
+   **In order to distribute VST2 plug-ins, you MUST sign an agreement with Steinberg.**
+
   * **BREAKING** Removed deprecated modules `dplug.core.alignedbuffer`, `dplug.pbrwidgets.panel`, `dplug.dsp.envelope` and all symbols marked `deprecated` in v6. This shouldn't break anything if your plug-in was building without warning in v6.
 
 - v6.x.y (5 Dec 2017)
