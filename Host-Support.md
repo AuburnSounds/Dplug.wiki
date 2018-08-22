@@ -13,6 +13,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Cockos REAPER 4+
 - Image-Line FL Studio 12+
 - MOTU Digital Performer 9.5+
+- Open Broadcaster Software
 - PreSonus Studio One 3+
 - Renoise 3.1.0
 - Sony ACID Pro 7.0e
