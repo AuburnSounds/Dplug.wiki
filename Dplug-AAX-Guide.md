@@ -132,7 +132,7 @@ _This step is largely outside the domain of Dplug._
 
 Supported Pro Tools® versions: 11 or superior.
 
-_You can make 32-bit AAX plug-ins for Pro Tools® 10 however it is still untested._
+_You can make 32-bit AAX plug-ins for Pro Tools® 10, (with a 32-bit `dplug-build` for presets) however it is still untested._
 
 ## FAQ
 
