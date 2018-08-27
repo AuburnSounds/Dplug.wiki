@@ -132,6 +132,8 @@ _This step is largely outside the domain of Dplug._
 
 Supported Pro Tools® versions: 11 or superior.
 
+_You can make 32-bit AAX plug-ins for Pro Tools® 10 however it is still untested._
+
 ## FAQ
 
 ### How do I install my .p12 certificate on Windows?
