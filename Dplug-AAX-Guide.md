@@ -85,7 +85,7 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
   This require you to fill up product and "wrap configurations" in the PACE Central website.
   PACE Central is only accessible when cliking on a button in your iLok Licence Manager UI.
   
-- Fills the `pace.json` keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins.
+- Fills the `pace.json` keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins. `dplug-build` will assist you making this file.
 
 - Because getting certified is long, on Windows you can create a self-signed certificate with the SSL.com manager software.
 
