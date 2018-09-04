@@ -146,7 +146,7 @@ You don't have to in order to release AAX. Just make it available from the `pace
 Using:
 `$ open /Applications/Utilities/Keychain\ Access.app`
 
-You'll be able to install your "identity", which is useful to release AAX (it's a filed in `pace.json` specially for Mac).
+You'll be able to install your "identity", which is useful to release AAX (it's a field in `pace.json` specially for Mac).
 For testing AAX in real conditions though, you might want to remove it temporarily.
 
 
