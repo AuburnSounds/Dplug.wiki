@@ -72,3 +72,23 @@ Type `dplug-build --help` to print the details of available parameters.
 
 The only case that doesn't require `dplug-build` to build a plug-in is when you're building a VST under Windows (or Linux) with a single configuration, for a single bitness.
 
+
+## Debugging
+
+### With Visual Studio on Windows
+
+You can use Visual Studio + the VisualD extension to have working debugging on Windows.
+Generate a `.sln` solution file with  `dub generate visuald` or `dub generate -a x86_64 visuald` for 32-bit or 64-bit plugins respectively.
+Launch a host program from there, you'll be attached.
+
+
+
+### Break this glass if you can't debug on Windows
+
+When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort of `printf` replacement, and launch `dbgview.exe` as an Administrator. This enables a barebones print-based debugging.
+
+### Break this glass if you can't debug on macOS
+
+LLDB usually saves the day.
+`lldb -- /Applications/MyHost.app` will launch a LLDB session from the command-line.
+At startup, the file `.lldbinit` is taken as an input command list, this can improve scriptability.
