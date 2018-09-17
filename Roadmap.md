@@ -12,17 +12,6 @@ Issue #127  https://github.com/AuburnSounds/Dplug/issues/127
 _Note: Will be breaking every UI widgets with regards to invalidation, and sometimes redraw._
 _Has the potential to decrease CPU usage of UI by about half._
 
-- Ability to enable the runtime in choosen sections.
-
-Issue #203 https://github.com/AuburnSounds/Dplug/issues/203
-
-_Note: will stop the insularity of Dplug._
-
-- Licences gathering for binary distributions
-
-Issue #251 https://github.com/AuburnSounds/Dplug/issues/251
-
-_Note: this makes releasing plugins more practical._
 
 - AUv3 plugin client 
 
