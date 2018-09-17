@@ -6,8 +6,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Apple Logic Pro X
 - Ardour 5.11.4
 - Audacity
-- Avid Protools 12.8.2
-- Avid Protools 11.3.2
+- Avid Protools 11+
 - Bitwig Studio 1+
 - Carla 1.9.7
 - Cockos REAPER 4+
