@@ -1,4 +1,4 @@
-# Binary redistribution licensing requirements
+# What to include in a binary redistribution?
 
 * When redistributing a plug-in that implemements AUv2, you must reproduce the following text in your binary redistribution (user manual or licence text file):
 
