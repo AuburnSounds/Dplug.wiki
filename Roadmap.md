@@ -5,6 +5,11 @@ Note that none of these issues will be worked on before mid-year 2018 (product r
 
 # 2018
 
+- DMG installer for Mac
+
+Issue #192 https://github.com/AuburnSounds/Dplug/issues/192
+This is the top-requested feature from plug-in users.
+
 - Performance of UI 
  
 Issue #127  https://github.com/AuburnSounds/Dplug/issues/127
