@@ -59,4 +59,20 @@ Almost all windowing backends approximately do this:
 - the UI tree (of which it's the root)
 - and the generic plugin client
 
+This unfortunate mission gave birth to the `IWindowListener`.
+
+- `GUIGraphics.recomputeDirtyAreas()` is implemented like this:
+   1. Pulls all rectangles from the Dirty List (synchronized) into a _elemsToDraw`
+   2. Make them disjointed again, **(there seem to be a bug there)**
+   3. Create another list of the same rectangles `_areasToRender` but with a margin to account for PBR layer affecting the final layer
+
+- `GUIGraphics.getDirtyRectangle()` is implemented like this:
+   1. Return the union of every rectangles in `_areasToRender`
+
+- `GUIGraphics.onDraw()` is implemented like this:
+   1. calls `onDraw` on every (even partially) dirty `UIElement` and whatever is below or above it, in order.
+      This is where widgets get rendered. Widgets are stable-sorted by z-order before so that the calls are in the right order. If the positions are disjointed, this step may happen in parallel. After this step, the PBR buffers are now updated.
+   2. 
+
+
 As such it coordinates dirtiness.
