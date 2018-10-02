@@ -46,7 +46,7 @@ Almost all windowing backends approximately do this:
            tell the OS this window needs redrawing
 
    on OS redraw: // Important: such as to decorrelate actual redraw from dirtiness, in case of CPU overload
-       call GUIGraphics.onDraw() on the union of dorty rectangles
+       call GUIGraphics.onDraw() on the union of dirty rectangles from one recomputeDirtyAreas() call
 ```
       
 
