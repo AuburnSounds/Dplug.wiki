@@ -71,7 +71,8 @@ This unfortunate mission gave birth to the `IWindowListener`.
 - `GUIGraphics.onDraw()` is implemented like this:
    1. calls `onDraw` on every (even partially) dirty `UIElement` and whatever is below or above it, in order.
       This is where widgets get rendered. Widgets are stable-sorted by z-order before so that the calls are in the right order. If the positions are disjointed, this step may happen in parallel. After this step, the PBR buffers are now updated.
-   2. 
+   2. Mipmaps are updated in disjointed(`_areasToRender`)
+
 
 
 As such it coordinates dirtiness.
