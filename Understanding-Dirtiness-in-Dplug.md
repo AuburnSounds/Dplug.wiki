@@ -22,7 +22,7 @@ class UIContext
 }
 ```
 
-The Dirty List contains a list of **disjointed** rectangles whose areas have been updated in the diffuse, material or depth map. It signals that such areas should be recompute by the PBR compositor and updated on the screen.
+The Dirty List contains a list of **disjointed** rectangles whose areas have been updated in the diffuse, material or depth map. It signals that such areas should be `onDraw` and then recomputed by the PBR compositor and then updated on the screen.
 
 
 # The `IWindow` interface
