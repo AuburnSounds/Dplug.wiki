@@ -25,6 +25,32 @@ class UIContext
 The Dirty List contains a list of **disjointed** rectangles whose areas have been updated in the diffuse, material or depth map. It signals that such areas should be recompute by the PBR compositor and updated on the screen.
 
 
+# The `IWindow` interface
+
+At the other end, the window actively (through a timer) pulls "dirtiness" information by calling those related callbacks in `GUIGraphics`.
+
+```d
+    void onDraw(WindowPixelFormat pf);
+    void recomputeDirtyAreas();
+    box2i getDirtyRectangle();
+```
+
+Almost all windowing backends approximately do this:
+
+```py
+   on timer:
+       call onAnimate on widgets
+       GUIGraphics.recomputeDirtyAreas()
+       rect <- GUIGraphics.getDirtyRectangle()
+       if rect is not empty:
+           tell the OS this window needs redrawing
+
+   on OS redraw:
+       call GUIGraphics.onDraw() on the union of dorty rectangles
+```
+      
+
+
 
 # The `GUIGraphics` object
 
