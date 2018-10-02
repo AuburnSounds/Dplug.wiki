@@ -22,6 +22,6 @@ If you want to know what it means to make AAX plug-ins with Dplug:
 - [Dplug AAX Guide](Dplug-AAX-Guide)
 
 Internals: How is dirtiness handled?
-- [Understanding-Dirtiness-in-Dplug]
+- [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug)
 
 _Ask for more information in the bugtracker if you feel something is missing._
