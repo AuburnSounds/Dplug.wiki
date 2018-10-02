@@ -5,7 +5,7 @@ Here is a WIP document about how dirtness works in Dplug as of v7.
 
 In Dplug the UI is made of several `UIElement` organized in a tree.
 
-Upon parameter changes and animation, UIElement get invalidated (possibly partially) with `UIElement.setDirty` or `UIElement.setDirtyWhole`. This starts a chain reaction that ultimately lead to them being `onDraw`. However the details are very tricky.
+Upon parameter changes and animation, some `UIElement` get invalidated (possibly partially) through `UIElement.setDirty` or `UIElement.setDirtyWhole`. This starts a chain reaction that ultimately lead to them being redrawn with `onDraw`. However the details are super tricky.
 
 A rectangle based on the window origin is stored in a synchronized manner in a "Dirty List" which is global for the UI (and as such, held by `UIContext`).
 
