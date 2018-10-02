@@ -1,1 +1,1 @@
-Here is a WIP document about how dirtness works in Dplug.
+Here is a WIP document about how dirtness works in Dplug as of v7.
