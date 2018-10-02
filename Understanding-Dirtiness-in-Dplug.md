@@ -21,3 +21,16 @@ class UIContext
 ...
 }
 ```
+
+The Dirty List contains a list of **disjointed** rectangles whose areas have been updated in the diffuse, material or depth map. It signals that such areas should be recompute by the PBR compositor and updated on the screen.
+
+
+
+# The `GUIGraphics` object
+
+`GUIGraphics` is an ugly god object which is at the uncomfortable trisection of:
+- the `IWindow`, abstract window interface
+- the UI tree (of which it's the root)
+- and the generic plugin client
+
+As such it coordinates dirtiness.
