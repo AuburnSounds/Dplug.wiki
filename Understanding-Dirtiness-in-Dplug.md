@@ -76,5 +76,4 @@ This unfortunate mission gave birth to the `IWindowListener`.
    4. `_areasToUpdateNonOverlapping` is made empty
 
 
-
-As such it coordinates dirtiness.
+As complicated as it sounds, there is some essential complexity in this task that perhaps warrant all this.
