@@ -1,0 +1,1 @@
+Here is a WIP document about how dirtness works in Dplug.
