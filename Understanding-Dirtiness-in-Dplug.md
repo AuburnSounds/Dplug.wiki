@@ -41,9 +41,9 @@ Almost all windowing backends approximately do this:
    on timer:
        call onAnimate on widgets
        GUIGraphics.recomputeDirtyAreas()
-       rect <- GUIGraphics.getDirtyRectangle()
-       if rect is not empty:
-           tell the OS this window needs redrawing
+       rect R <- GUIGraphics.getDirtyRectangle()
+       if R is not empty:
+           tell the OS this window needs a graphical update in R
 
    on OS redraw: // Important: such as to decorrelate actual redraw from dirtiness, in case of CPU overload
        call GUIGraphics.onDraw() on the union of dirty rectangles from one recomputeDirtyAreas() call
