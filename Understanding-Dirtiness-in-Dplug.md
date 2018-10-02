@@ -37,7 +37,7 @@ At the other end, the window actively (through a timer) pulls "dirtiness" inform
 
 Almost all windowing backends approximately do this:
 
-```py
+```
    on timer:
        call onAnimate on widgets
        GUIGraphics.recomputeDirtyAreas()
@@ -45,7 +45,7 @@ Almost all windowing backends approximately do this:
        if rect is not empty:
            tell the OS this window needs redrawing
 
-   on OS redraw:
+   on OS redraw: // Important: such as to decorrelate actual redraw from dirtiness, in case of CPU overload
        call GUIGraphics.onDraw() on the union of dorty rectangles
 ```
       
