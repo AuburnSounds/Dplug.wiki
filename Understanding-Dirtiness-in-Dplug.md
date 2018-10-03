@@ -45,8 +45,9 @@ Almost all windowing backends approximately do this:
        if R is not empty:
            tell the OS this window needs a graphical update in R
 
-   on OS redraw: // Important: such as to decorrelate actual redraw from dirtiness, in case of CPU overload
+   on OS redraw(rect R): // Important: such as to decorrelate actual redraw from dirtiness, in case of CPU overload
        call GUIGraphics.onDraw() on the union of dirty rectangles from one recomputeDirtyAreas() call
+       update region R of the screen
 ```
       
 
