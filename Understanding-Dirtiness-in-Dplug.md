@@ -78,3 +78,17 @@ This unfortunate mission gave birth to the `IWindowListener`.
 
 
 As complicated as it sounds, there is some essential complexity in this task that perhaps warrant all this. It can probably be simplified.
+
+
+# Suggested proposal
+
+The goal is to implement #127.
+
+We would have a way for an UIElement to update only a top layer working on composited RGBA instead of PBR layers. 
+That composited RGBA buffer would be held at the `GUIGraphics` level.
+Essentially we would need open methods to implement this propertly (UIElement + one layer) but well.
+
+
+## Notes
+
+**Is there a way for `GUIGraphics` not to know about PBR?** Doesn't look like so.
