@@ -1,4 +1,4 @@
-Here is a WIP document about how dirtness and graphics work in Dplug as of v7.
+Here is a WIP document about how dirtiness and graphics work in Dplug as of v7.
 
 
 # The Dirty List
