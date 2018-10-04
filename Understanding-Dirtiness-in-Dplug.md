@@ -82,10 +82,6 @@ As complicated as it sounds, there is some essential complexity in this task tha
 
 # Suggested proposal for implementing #127
 
-We would have a way for an UIElement to update only a top layer working on composited RGBA instead of PBR layers. 
-That composited RGBA buffer would be held at the `GUIGraphics` level.
-Essentially we would need open methods to implement this propertly (UIElement + one layer) but well.
-
 ## Two layers
 - **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
 - Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)`
