@@ -72,7 +72,7 @@ This unfortunate mission gave birth to the `IWindowListener`.
 - `GUIGraphics.onDraw()` is implemented like this:
    1. calls `onDraw` on every (even partially) dirty `UIElement` and whatever is below or above it, in order.
       This is where widgets get rendered. Widgets are stable-sorted by z-order before so that the calls are in the right order. If the positions are disjointed, this step may happen in parallel. After this step, the PBR buffers are now updated.
-   2. Mipmaps are updated in disjointed(`_areasToRender`)
+   2. Mipmaps are updated in disjointed(`_areasToRender`). The 2 different mipmaps are computed in parallel.
    3. the PBR Compositor is called, which is potentially the most expensive part
    4. `_areasToUpdateNonOverlapping` is made empty
 
@@ -88,12 +88,24 @@ We would have a way for an UIElement to update only a top layer working on compo
 That composited RGBA buffer would be held at the `GUIGraphics` level.
 Essentially we would need open methods to implement this propertly (UIElement + one layer) but well.
 
-**Change #1:**
-- There are two "layers", PBR (material before compositing) and Raw (composited/rendered) layer.
+**Changes**
+- **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
 - Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)`
-- Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw`.
+- Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw` (names TBD).
   `onDrawPBR` should be called on areas dirtied with `layerPBR`
   `onDrawRaw` should be called on areas dirtied with either, extended in the case of PBR
+
+Because compositing is expensive, `onDrawPBR` is called with a list of rectangles to update.
+Same for `onDrawRaw`?
+
+- `GUIGraphics.onDraw()` is now implemented like this:
+   1. calls `onDrawPBR` on every (even partially) dirty(layerPBR) `UIElement` and whatever is below or above it, in z-order.
+   2. Mipmaps are updated in the corresponding disjointed set of rectangles.
+   3. the PBR Compositor is called, on these rectangles.
+   4. At this point a RGBA buffer _rawComposited exists, with non color-corrected pixel data.
+   5. For every are which is dirty(layerRaw), this buffer is copied to a _finalComposited
+   6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order.
+   7. Color-correction and R/B swap can be handled by special top-level UIElements.
 
 
 ## Notes
