@@ -86,7 +86,7 @@ We would have a way for an UIElement to update only a top layer working on compo
 That composited RGBA buffer would be held at the `GUIGraphics` level.
 Essentially we would need open methods to implement this propertly (UIElement + one layer) but well.
 
-**Changes**
+## Two layers
 - **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
 - Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)`
 - Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw` (names TBD).
@@ -95,6 +95,26 @@ Essentially we would need open methods to implement this propertly (UIElement + 
 
 Because compositing is expensive, `onDrawPBR` is called with a list of rectangles to update.
 Same for `onDrawRaw`?
+
+## The new dirty lists
+
+class UIContext
+{
+...  
+    DirtyRectList dirtyListPBR; // rectangles for which the widgets report having changed at the PBR level
+    DirtyRectList dirtyListRaw; // rectangles for which the widgets report having changed at the Raw level
+...
+}
+
+## The new `GUIGraphics` implementation
+
+- `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
+   1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
+   2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually.
+   3. Create another `_areasToRedisplay` which is Union(Margin(`_areasToUpdatePBR`), `_areasToUpdateRaw`).
+
+- `GUIGraphics.getDirtyRectangle()` is now implemented like this:
+   1. Return the union of every rectangles in `_areasToRedisplay` (new name of `_areasToRender`)
 
 - `GUIGraphics.onDraw()` is now implemented like this:
    1. calls `onDrawPBR` on every (even partially) dirty(layerPBR) `UIElement` and whatever is below or above it, in z-order.
