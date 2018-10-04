@@ -84,8 +84,8 @@ As complicated as it sounds, there is some essential complexity in this task tha
 
 ## Two layers
 - **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
-- Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)`
-- Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw` (names TBD).
+- Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)` (for compatiblity the default argument is `layerPBR`)
+- Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw` (for compatiblity `onDrawPBR` is still called `onDraw` for a while).
   `onDrawPBR` should be called on areas dirtied with `layerPBR`
   `onDrawRaw` should be called on areas dirtied with either, extended in the case of PBR
 
