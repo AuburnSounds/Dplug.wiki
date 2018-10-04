@@ -104,7 +104,7 @@ class UIContext
 ```
 ## The new `GUIGraphics` implementation
 
-- `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
+- [ ] `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
    1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
    2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually. **Note that there is race between the two lists (in the case of a widget drawing on both layers, rectangles pulled might not correspond), but it can't lead to adverse conditions.**
    3. Create `_areasToRender` which follows the forumula: 
@@ -112,10 +112,10 @@ class UIContext
      _areasToRender<- Union(Margin(_areasToUpdatePBR), _areasToUpdateRaw)
 ```
 
-- `GUIGraphics.getDirtyRectangle()` is now implemented like this:
+- [ ] `GUIGraphics.getDirtyRectangle()` is now implemented like this:
    1. Return the union of every rectangles in `_areasToRender`
 
-- `GUIGraphics.onDraw()` is now implemented like this:
+- [ ] `GUIGraphics.onDraw()` is now implemented like this:
    1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR` **(BREAKING unless we call this "onDraw" for a while)**
    2. Mipmaps are updated in the corresponding disjointed set of rectangles, with the proper margin etc.
    3. the PBR Compositor is called, on those rectangles in `_areasToUpdatePBR`.
@@ -128,6 +128,6 @@ class UIContext
 - Update every UI element to use the right `onDrawxxx` call
 
 **More performance potential:**
-- if not too disruptive, move color correction to the PBR system. This would save a lot of time. **(BREAKING)**
-- let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`.
-- Later: remove the Physical channel which is now useless
+- [ ] if not too disruptive, move color correction to the PBR system. This would save a lot of time. **(BREAKING)**
+- [ ] let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`.
+- [ ] Later: remove the Physical channel which is now useless
