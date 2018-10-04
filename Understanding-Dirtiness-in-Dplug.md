@@ -116,17 +116,18 @@ class UIContext
    1. Return the union of every rectangles in `_areasToRender`
 
 - `GUIGraphics.onDraw()` is now implemented like this:
-   1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR`
-   2. Mipmaps are updated in the corresponding disjointed set of rectangles.
-   3. the PBR Compositor is called, on these rectangles.
-   4. At this point a RGBA buffer _rawComposited exists, with non color-corrected pixel data.
+   1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR` **(BREAKING unless we call this "onDraw" for a while)**
+   2. Mipmaps are updated in the corresponding disjointed set of rectangles, with the proper margin etc.
+   3. the PBR Compositor is called, on those rectangles in `_areasToUpdatePBR`.
+   4. At this point a RGBA buffer `_rawComposited` exists, with rendered, non-corrected, pixel data.
    5. For every rect in `_areasToRender`, this buffer is copied to another `_finalComposited` buffer which is also the output buffer
-   6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToRender`.
-   7. Color-correction and R/B swap can be handled by special top-level UIElements.
-      R/B swap could be implemented by 
+   6. calls `onDrawRaw` on _finalComposited for every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToRender`. 
+   7. Apply Color-correction and R/B swap, can be handled by special top-level UIElements. **(BREAKING)**
+      R/B swap could not be implemented by a widget (that may be an abstraction-leak from windowing)
 
 - Update every UI element to use the right `onDrawxxx` call
 
-- if not too disruptive, move color correction to the PBR system. This would save a lot of time.
-
+**More performance potential:**
+- if not too disruptive, move color correction to the PBR system. This would save a lot of time. **(BREAKING)**
+- let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`.
 - Later: remove the Physical channel which is now useless
