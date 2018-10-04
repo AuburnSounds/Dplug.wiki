@@ -124,14 +124,11 @@ class UIContext
    2. Mipmaps are updated in the corresponding disjointed set of rectangles.
    3. the PBR Compositor is called, on these rectangles.
    4. At this point a RGBA buffer _rawComposited exists, with non color-corrected pixel data.
+   5. For every rect in `_areasToRender`, this buffer is copied to another `_finalComposited` buffer which is also the output buffer
+   6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToRender`.
+   7. Color-correction and R/B swap can be handled by special top-level UIElements.
+      R/B swap could be implemented by 
 
-And the draw overlays on the final buffer. 
-These steps only apply to the rectangles in disjointed `_areasToRender`:
-    5. For every are which is dirty(layerRaw), this buffer is copied to a _finalComposited
-    6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToRender`.
-    7. Color-correction and R/B swap can be handled by special top-level UIElements.
+- Update every UI element to use the right `onDrawxxx` call
 
-
-## Notes
-
-**Is there a way for `GUIGraphics` not to know about PBR?** Doesn't look like so.
+- if not too disruptive, move color correction to the PBR system. This would save a lot of time.
