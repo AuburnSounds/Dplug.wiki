@@ -1,5 +1,5 @@
 Here is a WIP document about how dirtiness and graphics work in Dplug as of v7.
-And how Issue #127 will be implemented.
+And how Issue #127 will be implemented. This is actually the most complicated topic in Dplug.
 
 # The Dirty List
 
