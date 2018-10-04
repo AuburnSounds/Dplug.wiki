@@ -97,7 +97,7 @@ Because compositing is expensive, `onDrawPBR` is called with a list of rectangle
 Same for `onDrawRaw`?
 
 ## The new dirty lists
-
+```
 class UIContext
 {
 ...  
@@ -105,7 +105,7 @@ class UIContext
     DirtyRectList dirtyListRaw; // rectangles for which the widgets report having changed at the Raw level
 ...
 }
-
+```
 ## The new `GUIGraphics` implementation
 
 - `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
