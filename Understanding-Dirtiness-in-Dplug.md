@@ -126,6 +126,7 @@ class UIContext
       R/B swap could not be implemented by a widget (that may be an abstraction-leak from windowing)
 
 - Update every UI element to use the right `onDrawxxx` call
+- make a new UIBufferedElement that can work with the Raw layer
 
 **More performance potential:**
 - [ ] if not too disruptive, move color correction to the PBR system. This would save a lot of time. **(BREAKING)**
