@@ -130,5 +130,5 @@ class UIContext
 
 **More performance potential:**
 - [ ] if not too disruptive, move color correction to the PBR system. This would save a lot of time. **(BREAKING)**
-- [ ] let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`. **(BREAKING but easy)**
+- [ ] let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`. **(BREAKING but easy with a eg. new virtual call)**
 - [ ] Later: remove the Physical channel which is now useless
