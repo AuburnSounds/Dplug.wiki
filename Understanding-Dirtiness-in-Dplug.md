@@ -128,3 +128,5 @@ class UIContext
 - Update every UI element to use the right `onDrawxxx` call
 
 - if not too disruptive, move color correction to the PBR system. This would save a lot of time.
+
+- Later: remove the Physical channel which is now useless
