@@ -111,19 +111,23 @@ class UIContext
 - `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
    1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
    2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually.
-   3. Create another `_areasToRedisplay` which is Union(Margin(`_areasToUpdatePBR`), `_areasToUpdateRaw`).
+   3. Create `_areasToRender` which follows the forumula: 
+```d
+     _areasToRender<- Union(Margin(_areasToUpdatePBR), _areasToUpdateRaw)
+```
 
 - `GUIGraphics.getDirtyRectangle()` is now implemented like this:
-   1. Return the union of every rectangles in `_areasToRedisplay` (new name of `_areasToRender`)
+   1. Return the union of every rectangles in `_areasToRender`
 
 - `GUIGraphics.onDraw()` is now implemented like this:
-   1. calls `onDrawPBR` on every (even partially) dirty(layerPBR) `UIElement` and whatever is below or above it, in z-order.
+   1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR`
    2. Mipmaps are updated in the corresponding disjointed set of rectangles.
    3. the PBR Compositor is called, on these rectangles.
    4. At this point a RGBA buffer _rawComposited exists, with non color-corrected pixel data.
-   5. For every are which is dirty(layerRaw), this buffer is copied to a _finalComposited
-   6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order.
-   7. Color-correction and R/B swap can be handled by special top-level UIElements.
+   These steps only apply to the rectangles in disjointed `_areasToRender`:
+     5. For every are which is dirty(layerRaw), this buffer is copied to a _finalComposited
+     6. calls `onDrawRaw` on _finalComposited for every (even partially) dirty(layerRaw) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToRender`.
+     7. Color-correction and R/B swap can be handled by special top-level UIElements.
 
 
 ## Notes
