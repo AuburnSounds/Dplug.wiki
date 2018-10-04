@@ -110,7 +110,7 @@ class UIContext
 
 - `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
    1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
-   2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually.
+   2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually. **Note that there is race between the two lists (in the case of a widget drawing on both layers, rectangles pulled might not correspond), but it can't lead to adverse conditions.**
    3. Create `_areasToRender` which follows the forumula: 
 ```d
      _areasToRender<- Union(Margin(_areasToUpdatePBR), _areasToUpdateRaw)
