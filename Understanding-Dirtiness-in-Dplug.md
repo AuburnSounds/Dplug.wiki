@@ -1,5 +1,5 @@
 Here is a WIP document about how dirtiness and graphics work in Dplug as of v7.
-
+And how Issue #127 will be implemented.
 
 # The Dirty List
 
@@ -81,6 +81,12 @@ As complicated as it sounds, there is some essential complexity in this task tha
 
 
 # Suggested proposal for implementing #127
+
+Issue #127 when fixed will enable:
+- Much more practical PBR, no more need to precompute areas. It happens internally. Possibility to change lighting dynamically.
+- As such, more incentive to draw RGBA pixels directly in a RGBA buffer, which is currently impossible (the diffuse map is hijacked instead).
+- Mipmapping happens for recreating mipmaps when an element is dirty, even though it has no purpose with 0-physical elements.
+- RGB correction curves becomes optional.
 
 ## Two layers
 - **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
