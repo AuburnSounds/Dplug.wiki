@@ -11,7 +11,7 @@ Issue #192 https://github.com/AuburnSounds/Dplug/issues/192
 
 This is the top-requested feature from plug-in users.
 
-- Performance of UI 
+- Performance of UI => v8.x.y
  
 Issue #127  https://github.com/AuburnSounds/Dplug/issues/127
 
