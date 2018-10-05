@@ -119,7 +119,7 @@ class UIContext
      _areasToDisplay <- Union(_areasToComposite, _areasToUpdateRaw)
 ```
 
-- [ ] `GUIGraphics.getDirtyRectangle()` is now implemented like this:
+- [x] `GUIGraphics.getDirtyRectangle()` is now implemented like this:
    1. Return the union of every rectangles in `_areasToDisplay`
 
 - [ ] `GUIGraphics.onDraw()` is now implemented like this:
