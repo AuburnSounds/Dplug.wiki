@@ -110,7 +110,7 @@ class UIContext
 ```
 ## The new `GUIGraphics` implementation
 
-- [ ] `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
+- [x] `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
    1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
    2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually. **Note that there is race between the two lists (in the case of a widget drawing on both layers, rectangles pulled might not correspond), but it can't lead to adverse conditions.**
    3. Create two sets of rectangles `_areasToComposite` and `_areasToDisplay` which follows the forumula: 
@@ -122,16 +122,17 @@ class UIContext
 - [x] `GUIGraphics.getDirtyRectangle()` is now implemented like this:
    1. Return the union of every rectangles in `_areasToDisplay`
 
-- [ ] `GUIGraphics.onDraw()` is now implemented like this:
+- [x] `GUIGraphics.onDraw()` is now implemented like this:
    1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR` **(BREAKING unless we call this "onDraw" for a while)**
-   2. Mipmaps are updated in the corresponding extended `_areasToComposite`, with the proper margin etc.
+   2. Mipmaps are updated in the corresponding extended `_areasToUpdatePBR`, with the proper margin etc.
    3. the PBR Compositor is called, on those rectangles in `_areasToComposite`.
-   4. At this point a RGBA buffer `_rawComposited` exists, with rendered, non-corrected, pixel data.
-   5. For every rect in `_areasToDisplay`, this buffer is copied to another `_finalComposited` buffer which is also the output buffer
-   6. calls `onDrawRaw` on `_finalComposited` for every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToDisplay`. 
+   4. At this point a RGBA buffer `_compositedBuffer` exists, with rendered, non-corrected, pixel data.
+   5. For every rect in `_areasToDisplay`, this buffer is copied to another `_renderedBuffer` buffer which is also the output buffer
+   6. calls `onDrawRaw` on `_renderedBuffer` for every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToDisplay`. 
    7. Apply Color-correction and R/B swap, can be handled by special top-level UIElements. **(BREAKING)**
       R/B swap could not be implemented by a widget (that may be an abstraction-leak from windowing)
 
+- [ ] make R/B swap work again
 - Update every UI element to use the right `onDrawxxx` call
 - make a new UIBufferedElement that can work with the Raw layer
 
