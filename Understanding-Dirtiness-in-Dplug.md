@@ -1,7 +1,9 @@
 Here is a WIP document about how dirtiness and graphics work in Dplug as of v7.
 And how Issue #127 will be implemented. This is actually the most complicated topic in Dplug.
 
-# The Dirty List
+# How it works in Dplug v7
+
+## The Dirty List
 
 In Dplug the UI is made of several `UIElement` organized in a tree.
 
@@ -25,7 +27,7 @@ class UIContext
 The Dirty List contains a list of **disjointed** rectangles whose areas have been updated in the diffuse, material or depth map. It signals that such areas should be `onDraw` and then recomputed by the PBR compositor and then updated on the screen.
 
 
-# The `IWindow` interface
+## The `IWindow` interface
 
 At the other end, the window actively (through a timer) pulls "dirtiness" information by calling those related callbacks in `GUIGraphics`.
 
@@ -51,9 +53,7 @@ Almost all windowing backends approximately do this:
 ```
       
 
-
-
-# The `GUIGraphics` object
+## The `GUIGraphics` object
 
 `GUIGraphics` is an ugly god object which is at the uncomfortable trisection of:
 - the `IWindow`, abstract window interface
