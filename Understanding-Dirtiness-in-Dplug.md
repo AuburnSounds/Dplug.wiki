@@ -63,7 +63,7 @@ Almost all windowing backends approximately do this:
 This unfortunate mission gave birth to the `IWindowListener`.
 
 - `GUIGraphics.recomputeDirtyAreas()` is implemented like this:
-   1. Pulls all rectangles from the Dirty List (synchronized) into `_areasToUpdateNonOverlapping`. This step make them disjointed again (there seem to be an inefficiency there).
+   1. Pulls all rectangles from the Dirty List (synchronized) into `_areasToUpdateNonOverlapping`. This step make them disjointed again because rectangels from previous `recomputeDirtyAreas` accumulates until drawn.
    2. Create another list of the same rectangles `_areasToRender` but with a margin to account for PBR layer affecting the final layer
 
 - `GUIGraphics.getDirtyRectangle()` is implemented like this:
