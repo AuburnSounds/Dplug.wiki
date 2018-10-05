@@ -80,7 +80,7 @@ This unfortunate mission gave birth to the `IWindowListener`.
 As complicated as it sounds, there is some essential complexity in this task that perhaps warrant all this. It can probably be simplified, but not this time unfortunately.
 
 
-# Suggested proposal for implementing #127
+# How it works in Dplug v8 (with Issue #127 solved)
 
 Issue #127 when fixed will enable:
 - Much more practical PBR, no more need to precompute areas. It happens internally. Possibility to change lighting dynamically.
