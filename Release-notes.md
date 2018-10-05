@@ -1,7 +1,7 @@
 ### Release notes
 
 - v7.x.y (5 Jul 2018)
-  * Starting with v7.1.y, the **D runtime can be enabled back** in so-called "runtime sections" (see `tests/using-runtime`, dangerous feature). **Still buggy on Linux: ** #292
+  * Starting with v7.1.y, the **D runtime can be enabled back** in so-called "runtime sections" (see `tests/using-runtime`, dangerous feature). Still [buggy](https://github.com/AuburnSounds/Dplug/issues/292) on Linux.
   * **BREAKING** Dropping compatibility of old compilers. New requirements: LDC >= 1.8 and DMD >= 2.078 
   * **BREAKING** VST2 plugin building now depends on the VST SDK being present on the system.
     Point a `VST2_SDK` environment variable to the corresponding `VST2_SDK` directory in the VST SDK.
