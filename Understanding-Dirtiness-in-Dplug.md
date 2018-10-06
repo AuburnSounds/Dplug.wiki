@@ -138,6 +138,7 @@ class UIContext
 - [x] widgets have immutable flags
 - [x] `setDirty` chooses what to invalidate according to their flags.
       For PBR widgets wanting to only udpate thez Raw layer, this must be explicit.
+- [ ] Make a color correction-widget
 
 **More performance potential:**
 
