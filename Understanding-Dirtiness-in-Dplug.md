@@ -134,8 +134,14 @@ class UIContext
 
 - [ ] make R/B swap work again
 - Update every UI element to use the right `onDrawxxx` call
-- make a new UIBufferedElement that can work with the Raw layer
+- [ ] make two UIBufferedElement that can work with the Raw or Pbr layer uniquely
+- [x] widgets have immutable flags
+- [x] `setDirty` chooses what to invalidate according to their flags.
+      For PBR widgets wanting to only udpate thez Raw layer, this must be explicit.
 
 **More performance potential:**
-- [ ] let widgets have immutable flags to avoid calling useless calls to `onAnimate`, `onDraw` and `onDrawPBR`. **(BREAKING but easy with a eg. new virtual call)**
+
+- [ ] using widgets flags, avoid useless calls to `onAnimate` 
+- [ ] using widgets flags, avoid useless calls to `onDrawRaw`
+- [ ] using widget flags, avoid useless calls to `onDrawPBR`
 - [ ] Later: remove the Physical channel which is now useless
