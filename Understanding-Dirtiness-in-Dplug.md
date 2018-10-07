@@ -132,7 +132,7 @@ class UIContext
    7. Apply Color-correction and R/B swap, can be handled by special top-level UIElements. **(BREAKING)**
       R/B swap could not be implemented by a widget (that may be an abstraction-leak from windowing)
 
-- [ ] make R/B swap work again
+- [x] make R/B swap work again
 - [x] Update every UI element to use the right `onDrawxxx` call and have the right flags
 - [x] make two UIBufferedElement that can work with the Raw or Pbr layer uniquely
 - [x] widgets have immutable flags
