@@ -111,12 +111,12 @@ class UIContext
 ## The new `GUIGraphics` implementation
 
 - [x] `GUIGraphics.recomputeDirtyAreas()` is now implemented like this:
-   1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_areasToUpdatePBR`. Make them disjointed again eventually.
-   2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_areasToUpdateRaw`. Make them disjointed again eventually. **Note that there is race between the two lists (in the case of a widget drawing on both layers, rectangles pulled might not correspond), but it can't lead to adverse conditions.**
-   3. Create two sets of rectangles `_areasToComposite` and `_areasToDisplay` which follows the forumula: 
+   1. Pulls all rectangles from `dirtyListPBR` (synchronized) into `_rectsToUpdatePBR`. Make them disjointed again eventually.
+   2. Pulls all rectangles from `dirtyListRaw` (synchronized) into `_rectsToUpdateRaw`. Make them disjointed again eventually. **Note that there is race between the two lists (in the case of a widget drawing on both layers, rectangles pulled might not correspond), but it can't lead to adverse conditions.**
+   3. Create two sets of rectangles `_rectsToComposite` and `_rectsToDisplay` which follows the forumula: 
 ```d
      _areasToComposite <- Union(Margin(_areasToUpdatePBR))
-     _areasToDisplay <- Union(_areasToComposite, _areasToUpdateRaw)
+     _areasToDisplay <- Union(_rectsToComposite, _rectsToUpdateRaw)
 ```
 
 - [x] `GUIGraphics.getDirtyRectangle()` is now implemented like this:
@@ -124,13 +124,13 @@ class UIContext
 
 - [x] `GUIGraphics.onDraw()` is now implemented like this:
    1. calls `onDrawPBR` on every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToUpdatePBR` **(BREAKING unless we call this "onDraw" for a while)**
-   2. Mipmaps are updated in the corresponding extended `_areasToUpdatePBR`, with the proper margin etc.
-   3. the PBR Compositor is called, on those rectangles in `_areasToComposite`.
+   2. Mipmaps are updated in the corresponding extended `_rectsToUpdatePBR`, with the proper margin etc.
+   3. the PBR Compositor is called, on those rectangles in `_rectsToComposite`.
    4. At this point a RGBA buffer `_compositedBuffer` exists, with rendered, non-corrected, pixel data.
-   5. For every rect in `_areasToDisplay`, this buffer is copied to another `_renderedBuffer` buffer which is also the output buffer
-   6. calls `onDrawRaw` on `_renderedBuffer` for every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_areasToDisplay`. 
+   5. For every rect in `_rectsToDisplay`, this buffer is copied to another `_renderedBuffer` buffer which is also the output buffer
+   6. calls `onDrawRaw` on `_renderedBuffer` for every (even partially) `UIElement` and whatever is below or above it, in z-order, that touches `_rectsToDisplay`. 
    7. Apply Color-correction and R/B swap, can be handled by special top-level UIElements. **(BREAKING)**
-      R/B swap could not be implemented by a widget (that may be an abstraction-leak from windowing)
+      R/B swap could not be implemented by a widget (that would be an abstraction-leak from windowing)
 
 - [x] make R/B swap work again
 - [x] Update every UI element to use the right `onDrawxxx` call and have the right flags
@@ -138,7 +138,7 @@ class UIContext
 - [x] widgets have immutable flags
 - [x] `setDirty` chooses what to invalidate according to their flags.
       For PBR widgets wanting to only udpate thez Raw layer, this must be explicit.
-- [ ] Make a color correction-widget
+- [x] Make a color correction-widget
 
 **More performance potential:**
 
