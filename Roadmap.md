@@ -11,12 +11,10 @@ Issue #192 https://github.com/AuburnSounds/Dplug/issues/192
 
 This is the top-requested feature from plug-in users.
 
-- Performance of UI => v8.x.y
+- Performance of UI
  
-Issue #127  https://github.com/AuburnSounds/Dplug/issues/127
-
-_Note: Will be breaking every UI widgets with regards to invalidation, and sometimes redraw._
-_Has the potential to decrease CPU usage of UI by about half._
+Issue #270
+Issue #296 (removal of Physical channel)
 
 
 - AUv3 plugin client 
