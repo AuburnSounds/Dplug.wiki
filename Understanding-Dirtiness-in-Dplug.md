@@ -89,14 +89,14 @@ Issue #127 when fixed will enable:
 - RGB correction curves becomes optional.
 
 ## Two layers
-- **There are now two "layers"**, PBR (material before compositing) and Raw (composited/rendered) layer.
-- Two separate calls to signify a change: `setDirty(layerRaw)` and `setDirty(layerPBR)` (for compatiblity the default argument is `layerPBR`)
+- **There are now two "layers"**, **PBR** (material before compositing) and **Raw** (composited/rendered) layer. Changing **Raw** layer is much less CPU intensive than changing the PBR layer.
+- Two separate calls to signify a change in a widget: `setDirty(UILayer.guessFromFlags)`(default) and `setDirty(UILayer.onlyRaw)`
 - Two separate methods to draw on them: `onDrawPBR` and `onDrawRaw` (for compatiblity `onDrawPBR` is still called `onDraw` for a while).
   `onDrawPBR` should be called on areas dirtied with `layerPBR`
   `onDrawRaw` should be called on areas dirtied with either, extended in the case of PBR
 
-Because compositing is expensive, `onDrawPBR` is called with a list of rectangles to update.
-Same for `onDrawRaw`, for now.
+Because compositing is expensive, `onDrawPBR` is called with a list of rectangles and must perform a partial update.
+This is the same for `onDrawRaw`, for now.
 
 ## The new dirty lists
 ```
@@ -134,7 +134,7 @@ class UIContext
 
 - [ ] make R/B swap work again
 - [ ] Update every UI element to use the right `onDrawxxx` call
-- [ ] make two UIBufferedElement that can work with the Raw or Pbr layer uniquely
+- [x] make two UIBufferedElement that can work with the Raw or Pbr layer uniquely
 - [x] widgets have immutable flags
 - [x] `setDirty` chooses what to invalidate according to their flags.
       For PBR widgets wanting to only udpate thez Raw layer, this must be explicit.
