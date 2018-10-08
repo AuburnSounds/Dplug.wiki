@@ -101,3 +101,4 @@ When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort
 LLDB usually saves the day.
 `lldb -- /Applications/MyHost.app` will launch a LLDB session from the command-line.
 At startup, the file `.lldbinit` is taken as an input command list, this can improve scriptability.
+You can then use `core.stdc.stdio.printf` to debug.
