@@ -11,7 +11,7 @@
     - `UIElement` now has [UIFlags](https://github.com/AuburnSounds/Dplug/blob/master/gui/dplug/gui/element.d#L54) in its constructor to say where it can draw and whether it can be animated. 
 
   * **BREAKING** if you previously used 0-physical AND pbr-widgets with manual caching:
-    - `setDirty` now exists in two versions: `setDirty(UILayer.guessFromFlags)` or `setDirty(UILayer.onlyRaw)`. The latter only exists for PBR widgets that need a fast render path to the composited RGBA buffer: manual caching isn't needed anymore.
+    - `setDirty` now exists in two versions: `setDirty(UILayer.guessFromFlags)`(default) or `setDirty(UILayer.onlyRaw)`. The latter only exists for PBR widgets that render to both layers, and need a fast render path to the composited RGBA buffer. Most of the time you can still keep using `setDirty()` 
     - removal of the now-useless Physical channel. You can have fast behaviour using `setDirty(UILayer.onlyRaw)` or using widgets without `flagPBR`
 
   * **BREAKING** if you used color correction from `PBRCompositor`:
