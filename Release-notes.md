@@ -8,7 +8,7 @@
 
   * **BREAKING** if you have custom widgets:
     - `UIElement.onDraw` is now replaced by `onDrawPBR` and `onDrawRaw` depending on which layer you want to draw. _Note: that if the PBR layer changes, both `onDrawPBR` and `onDrawRaw` will be called since the Raw layer is always on top of the PBR Layer._
-    - `UIElement` now has [UIFlags](https://github.com/AuburnSounds/Dplug/blob/master/gui/dplug/gui/element.d#L54) in its constructor to say where it can draw and whether it can be animated. 
+    - `UIElement` now has [UIFlags](https://github.com/AuburnSounds/Dplug/blob/master/gui/dplug/gui/element.d#L54) in its constructor to say whether a widget can be animated and where it renders.
 
   * **BREAKING** if you previously used 0-physical AND pbr-widgets with manual caching:
     - `setDirty` now exists in two versions: `setDirty(UILayer.guessFromFlags)`(default) or `setDirty(UILayer.onlyRaw)`. The latter only exists for PBR widgets that render to both layers, and need a fast render path to the composited RGBA buffer. Most of the time you can still keep using `setDirty()` 
