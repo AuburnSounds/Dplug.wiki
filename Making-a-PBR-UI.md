@@ -59,7 +59,7 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Otherwise,
 - Use a plain rectangle with default depth (~15000), neutral material ( for example `RGBA(128, 128, 128, 255)` ), default emissive (0), default physical (255) and a grey diffuse around white (but probably not full white). Create a default skymap.
 - Keep an emissive channel of 0 everywhere. **Don't be tempted into making everything emit a bit of light**, it is doable but creates problem with transparent widgets who have to overwrite the diffuse map.
 - Put stock widgets a bit randomly. **You can move them around with right-click in debug mode and resize them with CTRL + right-click.** Have helper functions to shape all widgets at once.
-- Put a background in image resources (PNG and non-progressive JPEG supported). Making them reloadable at runtime will save you hours down the road.
+- Put a background in image resources (PNG and non-progressive JPEG supported). You can reload them pressing RETURN.
 - **Keep all widgets, lighting and skybox textures relatively grey at this point.** The first goal is to look good in grey.
 
 
@@ -68,14 +68,14 @@ It is best to keep the `_position` rectangle of widgets to a minimum. Otherwise,
 - Segregate areas of the UI by using a diffuse background, depth background and (early) material background.
 - Spend days creating a "paint" layer with text and other indicators on the diffuse background. It is advisable to keep a multi-layer save of the diffuse background, which can become quite complex. Add colour in this step. Iterate your design a lot!
 - (optional) Manual shadows for knobs look good and are quick to make. Add them in the diffuse.
-- (optional) You probably have widgets that need real-time updates. To avoid processing too many pixels, and ensure rendering is fast, use 0 in the physical channel.  Put rendered UI in the diffuse map to precalculate whole areas. In the future, this needs to be builtin to dplug. **When an area is precomputed, lighting conditions can't change!**, so learn to do this quickly.
+- (optional) You probably have widgets that need real-time updates. They key is to only update the Raw layer in real-time update.
 
 
 ### Part 3
 
 - Tweak the skybox. This is the point where you might want to fine-tune the roughness and metalness parameters of your materials.
 - Fine-tune lighting conditions. You may feel the need to tweak the specular channel.
-- Correct colours with Lift-Gamma-Gain curves.
+- Correct colours with Lift-Gamma-Gain curves. Add such a widget.
 
-At this point it should look alright. There may be better ways to do UIs, this is only what works for me!
+At this point it should look alright.
 
