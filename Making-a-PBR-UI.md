@@ -25,9 +25,8 @@ In the depth map:
 You always get these three kinds of maps at once, but not all widgets need to modify them all.
 For example, a widget could be a slope that only affects depth. A text label will only write to the diffuse map, etc.
 
-**Keep in mind the PBR system is not real-time.**
-In this case, the diffuse map will give the final color (color correction will still be active though).
-This is a principal ingredient to ensuring fast rendering for meters and widgets updated at full speed.
+**Keep in mind the PBR system is not real-time enough.**
+This is a key ingredient to ensure 60 FPS rendering of real-time widgets.
 
 You can also use the 8 existing channels in other ways by making a Compositor subclass.  However, builtin widgets were written with the default one in mind.
 
