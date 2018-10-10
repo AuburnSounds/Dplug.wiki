@@ -1,11 +1,11 @@
-`Dplug` implements a relatively complex "PBR" system for its UI that takes some time to get used too. Filling 9 channels instead of 3 or 4 can seem overwhelming at first.
+`Dplug` implements a relatively complex "PBR" system for its UI that takes some time to get used too. Filling 8 channels instead of 3 or 4 can seem overwhelming at first.
 
 
 Here is how you can make the most of this system without scratching your head too much.
 Though rendering helps a lot, cheating the system is often necessary to get your point across.
 
 
-## The 9 channels you'll have to fill
+## The 8 channels you'll have to fill
 
 (An analogy for 3D developers: the three images you get are akin to a "G-buffer" in 3D rendering, except in software.  You additionally don't have drawing primitives that write to more than one map.)
 
@@ -17,7 +17,7 @@ In the material map:
 - R is Roughness (0 => rough / 255 => soft)
 - G is Metalness (0 => dielectric / 255 => metal)
 - B is Specular (0 => not shiny at all / 255 => shiny)
-- A is Physical (0 => just put diffuse RGB as is / 255 => the rest of the material map is used)
+- A is unused since Dplug v8.
 
 In the depth map:
 - the only channel is depth (0 => lowest / 65535 => highest)
@@ -25,17 +25,20 @@ In the depth map:
 You always get these three kinds of maps at once, but not all widgets need to modify them all.
 For example, a widget could be a slope that only affects depth. A text label will only write to the diffuse map, etc.
 
-**Keep in mind the PBR system can be bypassed by entering 0 into the Physical channel.**
+**Keep in mind the PBR system is not real-time.**
 In this case, the diffuse map will give the final color (color correction will still be active though).
 This is a principal ingredient to ensuring fast rendering for meters and widgets updated at full speed.
-You can also use the 9 existing channels in other ways by making a Compositor subclass.  However, builtin widgets were written with the default one in mind.
+
+You can also use the 8 existing channels in other ways by making a Compositor subclass.  However, builtin widgets were written with the default one in mind.
 
 
 ## Respecting `dirtyRects`
 
-In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn onto. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, position.height)` though that is possible. **However, you can get away with it if your widget is always at top-level (eg: parameters hints).** If widget "A" must be drawn on top of widget "B", then widget B must respect `dirtyRects`.
+In the `onDraw()` override, `dirtyRects` is the list of disjointed boxes that should be drawn onto. You are not supposed to draw anywhere else in `box2i(0, 0, position.width, position.height)` though that is possible. **It WILL create problems if you don't respect dirtyRects.**
 
 Widgets are drawn from lower z-order to highest z-order. It is safe to use the current content of the buffers for eg. transparency provided the `dirtyRects` rule is respected by the stack of widgets on top of each-other.
+
+Whatever is written on the Raw layer is **always** above what is written on the PBR layer.
 
 
 ## Keep UIElement positions minimal
