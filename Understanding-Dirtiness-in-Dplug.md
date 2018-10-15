@@ -146,4 +146,4 @@ class UIContext
 - [x] using widgets flags, avoid useless calls to `onAnimate` 
 - [x] using widgets flags, avoid useless calls to `onDrawRaw`
 - [x] using widget flags, avoid useless calls to `onDrawPBR`
-- [ ] Later: remove the Physical channel which is now useless
+- [x] Later: remove the Physical channel which is now useless
