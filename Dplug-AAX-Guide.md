@@ -99,7 +99,6 @@ _This step is largely outside the domain of Dplug._
 - AAX page tables
 - sidechain inputs
 - ambisonics
-- internal bypass
 - "preview" parameter
 - offline detection
 
