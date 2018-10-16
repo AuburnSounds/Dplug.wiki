@@ -23,7 +23,7 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 In order to build VST2 plug-ins with Dplug, you need to setup the VST SDK on your machine.
 https://www.steinberg.net/en/company/developers.html
 
-Point a `VST2_SDK` environment variable to the coresponding VST2_SDK directory in the SDK.
+Point a `VST2_SDK` environment variable to the matching VST2_SDK directory in the SDK.
 
 _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
 
