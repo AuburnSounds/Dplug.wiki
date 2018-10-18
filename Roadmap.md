@@ -11,11 +11,6 @@ Issue #192 https://github.com/AuburnSounds/Dplug/issues/192
 
 This is the top-requested feature from plug-in users.
 
-- Performance of UI
- 
-Issue #270
-Issue #296 (removal of Physical channel)
-
 
 - AUv3 plugin client 
 
