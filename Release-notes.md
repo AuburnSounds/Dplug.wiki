@@ -22,6 +22,7 @@
 
   * Note that widgets in `dplug:flat-widgets` and `dplug:pbr-widgets` have been updated.
   * Less thread launching for graphics, no PBR or Mipmap thread is launched at all if there is nothing to do.
+    Many other graphics optimizations: #270
 
 - v7.0 (5 Jul 2018)
   * Starting with v7.1.y, the **D runtime can be enabled back** in so-called "runtime sections" (see `tests/using-runtime`, dangerous feature). Still [buggy](https://github.com/AuburnSounds/Dplug/issues/292) on Linux.
