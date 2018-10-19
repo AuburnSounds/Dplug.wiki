@@ -114,6 +114,8 @@ _This step is largely outside the domain of Dplug._
 
 ## Appendix C. More difficult: debugging in Pro Tools® with the Visual Studio debugger
 
+**A ReadMe.txt file comes with each Pro Tools developer build. It will have the latest list of known bugs and workarounds for debugging.**
+
 1. Have your iLok ready and filled with a Pro Tools® license from Avid.
 2. Build the plug-in in AAX and copy it to the Protools Plug-Ins folder.
 3. Eventually remove any other plugins or use a custom folder, since some have debugger checks
