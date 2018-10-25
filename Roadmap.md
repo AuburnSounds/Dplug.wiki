@@ -5,7 +5,7 @@ Note that none of these issues will be worked on before mid-year 2018 (product r
 
 # 2018
 
-- DMG installer for Mac
+- Installer for Mac
 
 Issue #192 https://github.com/AuburnSounds/Dplug/issues/192
 
