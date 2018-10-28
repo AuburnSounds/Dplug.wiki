@@ -1,7 +1,7 @@
 ### Release notes
 
 - v8.0 (7 Oct 2018)
-  * New [rendering architecture](https://github.com/AuburnSounds/Dplug/wiki/Understanding-Dirtiness-in-Dplug): **Raw** and **PBR** layers, the Raw layer is drawn on top of a cached PBR layer. Practically this change means about 2x less CPU usage from GUI.
+  * New [rendering architecture](https://github.com/AuburnSounds/Dplug/wiki/Understanding-Dirtiness-in-Dplug): **Raw** and **PBR** layers, the Raw layer is drawn on top of a cached PBR layer. Practically this change means about **2x less CPU usage from GUI, for everyone**.
 
     Conceptually the updates flow this way: 
     `UIElement.onDrawPBR => mipmapping => ICompositor => UIElement.onDrawRaw => channel swap`
