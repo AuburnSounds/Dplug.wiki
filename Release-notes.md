@@ -4,12 +4,12 @@
 
   * Changes to `dplug-build`:
      - New flag `--final` as a shortcut to `--force --combined --build release-nobounds`
-     - (OSX) intermediate builds are hidden in `builds/temp`
+     - (macOS) intermediate builds are hidden in `builds/temp`
      - Any `--compiler` value accepted, like DUB does
      - **BREAKING** no more support for single lib LDC on Windows. Use the multi-lib LDC (both 32-bit and 64-bit in the same package).
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
-     - Ability to build a Mac installer `.pkg`package with the new `--installer` flag (Mac-only):
-       `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac.
+     - (macOS) Ability to build a Mac installer `.pkg`package with the new `--installer` flag:
+       `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need an Apple Developer ID Installer certificate for this.
 
 
   * New [rendering architecture](https://github.com/AuburnSounds/Dplug/wiki/Understanding-Dirtiness-in-Dplug): **Raw** and **PBR** layers, the Raw layer is drawn on top of a cached PBR layer. Practically this change means about **2x less CPU usage from GUI, for everyone**.
