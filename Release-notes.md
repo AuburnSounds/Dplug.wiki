@@ -4,6 +4,7 @@
 
   * Changes to `dplug-build`:
      - New flag `--final` as a shortcut to `--force --combined --build release-nobounds`
+     - (OSX) intermediate builds are hidden in `builds/temp`
      - Any `--compiler` value accepted, like DUB does
      - **BREAKING** no more support for single lib LDC on Windows. Use the multi-lib LDC (both 32-bit and 64-bit in the same package).
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
