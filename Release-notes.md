@@ -8,7 +8,7 @@
      - Any `--compiler` value accepted, like DUB does
      - **BREAKING** no more support for single lib LDC on Windows. Use the multi-lib LDC (both 32-bit and 64-bit in the same package).
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
-     - (macOS) Ability to build a Mac installer `.pkg`package with the new `--installer` flag:
+     - (macOS) **Ability to build a Mac installer** `.pkg`package with the new `--installer` flag:
        `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need an Apple Developer ID Installer certificate for this.
 
 
