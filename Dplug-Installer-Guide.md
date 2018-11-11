@@ -12,7 +12,7 @@ You'll need a `dplug-build` built from Dplug v8.1.0 or later.
 
 
 ## Requirements
-- the Mac installer need an optional PNG background, `dplug-build` will help with the new `plugin.json` key:
+- the Mac installer may have an optional PNG background, `dplug-build` will help with the new `plugin.json` key:
 ``` json
 --- plugin.json ---
 "installerPNGPath": "../installer-background.png",
