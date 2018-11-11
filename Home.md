@@ -13,6 +13,9 @@ A list of future changes to the library:
 If you want to build your first plugin using Dplug:
 - [Getting Started](Getting-Started)
 
+If you want to debug your plug-in:
+- [Debugging-plug-ins](Debugging-plug-ins)
+
 If you need to get comfortable using D without its runtime:
 - [Working in a @nogc environment](Working-in-a-@nogc-environment)
 
