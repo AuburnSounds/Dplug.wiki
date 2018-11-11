@@ -14,7 +14,7 @@ Making a Mac installer is supported by calling `dplug-build` with the `--install
 --- plugin.json ---
 "installerPNGPath": "../installer-background.png",
 ```
-- You'll need to convert `license.txt` into a `license.md`, dplug-build will warn about that
+- You'll need to convert `license.txt` into a `license.md` (or `license.html`), dplug-build will warn about that too:
 
 ```json
 --- plugin.json ---
