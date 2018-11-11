@@ -1,5 +1,7 @@
 Making a Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call (macOS only).
 
+You'll need a `dplug-build` built from Dplug v8.1.0 or later.
+
 ## Functionality
 
 - on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts that are built into `builds/temp`) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
