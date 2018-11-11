@@ -10,6 +10,9 @@
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
      - (macOS) **Ability to build a Mac installer** `.pkg`package with the new `--installer` flag:
        `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need an Apple Developer ID Installer certificate for this.
+    - configurations can be selected by regexp, eg: `dplug-build -c VST` will take every configuration with "VST" inside its name. Regexp supported, eg:`dplug-build -c ".*FREE"`.
+      If no configuration is selected, the first one in `dub.json` is selected (previously: all).
+    - Error when specifying a configuration that doesn't exist/with no match.
 
 
   * New [rendering architecture](https://github.com/AuburnSounds/Dplug/wiki/Understanding-Dirtiness-in-Dplug): **Raw** and **PBR** layers, the Raw layer is drawn on top of a cached PBR layer. Practically this change means about **2x less CPU usage from GUI, for everyone**.
@@ -35,13 +38,6 @@
   * Less thread launching for graphics, no PBR or Mipmap thread is launched at all if there is nothing to do.
     Many other graphics optimizations: [#270](https://github.com/AuburnSounds/Dplug/issues/270)
 
-  * Changes in `dplug-build`:
-    - configurations can be selected by regexp, eg: `dplug-build -c VST` will take every configuration with "VST" inside its name. Regexp supported, eg:`dplug-build -c ".*FREE"`.
-      If no configuration is selected, the first one in `dub.json` is selected (previously: all).
-    - New `--final` flag, shortcut for `--force --combined -b release-nobounds`
-    - `--compiler` now takes arbitrary path, like DUB.
-    - **BREAKING** on Windows you now need a "multilib" LDC. No more `PATH` tricks with `c:\ldc-32b` and `c:\ldc-64b`.
-    - Error when specifying a configuration that doesn't exist/with no match.
 
 - v7.0 (5 Jul 2018)
   * Starting with v7.1.y, the **D runtime can be enabled back** in so-called "runtime sections" (see `tests/using-runtime`, dangerous feature). Still [buggy](https://github.com/AuburnSounds/Dplug/issues/292) on Linux.
