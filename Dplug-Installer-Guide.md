@@ -40,4 +40,4 @@ $ dplug-build -c SILVER --final --installer
 
 This command-line will build an optimized 64-bit distributable plug-in for all the configurations containing the word "SILVER".
 
-The recommended way to distribute this `.pkg` file is either direct download or bundling them in a ZIP file, which doesn't have to be signed itself. GateKeeper may still warn about the developer being unregistered for the first download: the exact mechanics is opaque.
+The recommended way to distribute this `.pkg` file is either direct download or bundling them in a ZIP file, which doesn't have to be signed itself. GateKeeper may still warn about the developer being unregistered for the first downloads: the exact mechanics is opaque.
