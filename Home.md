@@ -22,6 +22,9 @@ If you need to get comfortable using D without its runtime:
 If you want to make a PBR UI for your plugin:
 - [Making a PBR UI](Making-a-PBR-UI)
 
+If you want to make a Mac installer for your plugin:
+- [Dplug Installer Guide](Dplug-Installer-Guide)
+
 If you want to know what it means to make AAX plug-ins with Dplug:
 - [Dplug AAX Guide](Dplug-AAX-Guide)
 
