@@ -5,7 +5,7 @@ Making a Mac installer is supported by calling `dplug-build` with the `--install
 ## Functionality
 
 - on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts that are built into `builds/temp`) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
-- this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`
+- this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
 - `dplug-build` will also create a `.pkg` for each non-temp build, those could eventually be distributed but will lack a licence and a background file.
 - no change for Windows, `--installer` not yet supported
 - 32-bit/64-bit/UniversalBinary should be suported, though I haven't tried since I can't build 32-bit anymore
