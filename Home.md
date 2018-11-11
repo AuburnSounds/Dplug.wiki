@@ -1,4 +1,4 @@
-
+Welcome to the Dplug Wiki!
 
 ## News
 - [Release-notes](Release-notes) _What is currently happening in Dplug, instructions for upgrading._
@@ -16,17 +16,17 @@
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
-- [Making a PBR UI](Making-a-PBR-UI) _If you want to make a PBR UI_
+- [Making a PBR UI](Making-a-PBR-UI) _If you want to make a PBR UI._
 
-- [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer_
+- [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer._
 
-- [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins_
+- [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins._
 
 
 ## Technical
 
-- [Host Support](Host-Support) _The list of supported hosts_
+- [Host Support](Host-Support) _The list of supported hosts._
 
-- [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled_
+- [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
 
-_Ask for more information in the bugtracker or Discord if you feel something is missing. Complaint makes perfect._
+Ask for more information in the bugtracker or Discord if you feel something is missing. **Complaint makes perfect.**
