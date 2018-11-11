@@ -6,9 +6,8 @@ Making a Mac installer is supported by calling `dplug-build` with the `--install
 
 - on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts that are built into `builds/temp`) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
-- `dplug-build` will also create a `.pkg` for each non-temp build, those could eventually be distributed but will lack a licence and a background file.
-- no change for Windows, `--installer` not yet supported
-- 32-bit/64-bit/UniversalBinary should be suported, though I haven't tried since I can't build 32-bit anymore
+- `dplug-build` will create an intermediate `.pkg` for each non-temp build, those cannot be distributed: they lack a licence and a background file.
+- 32-bit/64-bit/UniversalBinary should be suported, though it hasn't been tested extensively for 32-bit and Universal Binaries.
 
 
 ## Requirements
@@ -23,8 +22,15 @@ Making a Mac installer is supported by calling `dplug-build` with the `--install
 --- plugin.json ---
  "developerIdentity-osx": "XXXXXXXXXX",
 ```
+- **Do not sign with a certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/
 
 ## Example
 A dplug-build invocation for a final installer could simply be:
-`dplug-build -c SILVER --final --installer`
-^builds optimized 64-bit for all the configurations containing the word "SILVER".
+
+```
+$ dplug-build -c SILVER --final --installer
+```
+
+This command-line will build an optimized 64-bit distributable plug-in for all the configurations containing the word "SILVER".
+
+The recommended way to distribute thos `.pkg` file is either direct downloads or bundling them in a ZIP file, which doesn't have to be signed itself.
