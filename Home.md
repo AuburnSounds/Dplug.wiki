@@ -22,6 +22,7 @@ Welcome to the Dplug Wiki!
 
 - [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins._
 
+- [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) knowledge._
 
 ## Technical
 
