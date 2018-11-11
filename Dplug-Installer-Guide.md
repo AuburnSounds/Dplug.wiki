@@ -1,5 +1,3 @@
-# Dplug Installer Guide
-
 Making a Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call (macOS only).
 
 ## Functionality
