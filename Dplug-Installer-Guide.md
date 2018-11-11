@@ -8,6 +8,7 @@ You'll need a `dplug-build` built from Dplug v8.1.0 or later.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
 - `dplug-build` will create an intermediate `.pkg` for each non-temp build, those cannot be distributed: they lack a licence and a background file.
 - 32-bit/64-bit/UniversalBinary should be suported, though it hasn't been tested extensively for 32-bit and Universal Binaries.
+- bundle, intermediate `.pkg` and final `.pkg` all get codesigned with `codesign`, `pkbbuild` and `productbuild` respectively.
 
 
 ## Requirements
