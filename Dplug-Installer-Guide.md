@@ -15,10 +15,16 @@ Making a Mac installer is supported by calling `dplug-build` with the `--install
 "installerPNGPath": "../installer-background.png",
 ```
 - You'll need to convert `license.txt` into a `license.md`, dplug-build will warn about that
+
+```json
+--- plugin.json ---
+"licensePath": "../license.md",
+```
+
 - **You'll need to be a registered Apple developer in the Apple developer program, and install 2 Apple certificate** (one for "3rd party Developer Installer" and the other for "3rd party Developper application"). `dplug-build` will help filling the new `plugin.json` entry:
 ```json
 --- plugin.json ---
- "developerIdentity-osx": "XXXXXXXXXX",
+"developerIdentity-osx": "XXXXXXXXXX",
 ```
 - **Do not sign with code-signing certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/
 - **You can't reuse your Windows AAX code-signing certificate for this. Or more exactly, it is unknown.**
