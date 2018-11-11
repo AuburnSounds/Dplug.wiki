@@ -29,7 +29,7 @@ You'll need a `dplug-build` built from Dplug v8.1.0 or later.
 --- plugin.json ---
 "developerIdentity-osx": "XXXXXXXXXX",
 ```
-- **Do not sign with code-signing certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/ **You can't reuse your Windows AAX code-signing certificate for this. Or more exactly, it is unknown.**
+- **Do not sign with code-signing certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/ **It seems you can't reuse your Windows AAX code-signing certificate for this. Or more exactly, it is unknown.**
 
 ## Example
 A dplug-build invocation for a final installer could simply be:
