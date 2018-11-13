@@ -12,6 +12,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 - LV2 plug-in client 
 
+=> https://github.com/AuburnSounds/Dplug/issues/307
+
 
 # 2019
 
