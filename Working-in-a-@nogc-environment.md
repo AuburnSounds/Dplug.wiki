@@ -92,7 +92,7 @@ _**Example:**_
 try
 {
     if (error)
-        throw mallocEmplace!Exception("An error message without format() call");
+        throw mallocNew!Exception("An error message without format() call");
 }
 catch(Exception e)
 {
