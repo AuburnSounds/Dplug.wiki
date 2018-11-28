@@ -4,7 +4,7 @@
 
 - update `publicVersion` in `plugin.json`
 - update `pluginUniqueID` in `plugin.json`
-- update `vendorName` in `plugin.json` to avoid overwriting previous version files
+- update `vendorName` in `plugin.json` to avoid overwriting previous version files on install
 
 You can change anything in your plugin now, it's considered a separate plug-in by hosts, and can coexist with previous versions.
 
