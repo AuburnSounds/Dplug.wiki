@@ -1,4 +1,4 @@
-**Dplug assumes plug-ins uses SemVer as version numbers.**
+**Dplug assumes plug-ins are using SemVer as version numbers.**
 
 ## Releasing a major version (version MAJOR.minor.patch)
 
