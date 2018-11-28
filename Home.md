@@ -24,6 +24,8 @@ Welcome to the Dplug Wiki!
 
 - [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) knowledge._
 
+- [Dplug Save Compatibility](Dplug-Save-Compatibility) _What you need to know when releasing a new version of a plug-in._
+
 ## Technical
 
 - [Host Support](Host-Support) _The list of supported hosts._
