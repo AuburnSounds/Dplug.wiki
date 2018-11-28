@@ -2,6 +2,8 @@
 
 ## Releasing a major version (version MAJOR.minor.patch)
 
+In **major** version changes you can do anything.
+
 - update `publicVersion` in `plugin.json`
 - update `pluginUniqueID` in `plugin.json`
 - update `vendorName` in `plugin.json` to avoid overwriting previous version files on install
