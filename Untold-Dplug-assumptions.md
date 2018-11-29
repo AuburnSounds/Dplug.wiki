@@ -1,0 +1,9 @@
+Dplug assumes the following:
+
+- No buses. Each plugin has one input bus and one output bus.
+- No aux input. External sidechain is not properly supported.
+- All plug-in parameters are automatable.
+- Parameter-smoothing has to be built inside the plug-in. Hence, with VST3 we only take the latest parameter value into consideration, since parameter value have to change
+- Internal bypass parameters are not exported to the host.
+- Hence, any attempt of the host to provide parameters at the sub-buffer level
+- Latency is fully dependent on the sample-rate. No parameter change can trigger a latency-change for now.
