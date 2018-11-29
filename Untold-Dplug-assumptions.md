@@ -7,3 +7,5 @@ Dplug currently make the following assumptions:
 - Internal bypass parameters are not exported to the host.
 - Hence, any attempt of the host to provide parameters at the sub-buffer level
 - Latency is fully dependent on the sample-rate. No parameter change can trigger a latency-change for now.
+
+Such assumptions will have to be relaxed long-term.
