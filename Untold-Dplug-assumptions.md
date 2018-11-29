@@ -1,4 +1,4 @@
-Dplug assumes the following:
+Dplug currently make the following assumptions:
 
 - No buses. Each plugin has one input bus and one output bus.
 - No aux input. External sidechain is not properly supported.
