@@ -1,6 +1,6 @@
 Dplug currently make the following assumptions:
 
-- No buses. Each plugin has one input bus and one output bus.
+- No buses. Each plugin has one input bus and one output bus (at most).
 - No aux input. External sidechain is not properly supported.
 - All plug-in parameters are automatable.
 - Parameter-smoothing has to be built inside the plug-in. Hence, with VST3 we only take the latest parameter value into consideration, since parameter value have to change
