@@ -6,5 +6,7 @@ Dplug currently make the following assumptions:
 - Parameter-smoothing has to be built inside the plug-in. Hence, with VST3 we only take the latest parameter value into consideration for the buffer, since parameter value have to be smoothed anyway.
 - Internal bypass parameters are not exported to the host.
 - Latency is fully dependent on the sample-rate. No parameter change can trigger a latency-change for now.
+- No dynamic parameter number change.
+- No dynamic I/O change.
 
 Such assumptions will have to be relaxed long-term.
