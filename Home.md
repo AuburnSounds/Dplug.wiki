@@ -32,6 +32,6 @@ Welcome to the Dplug Wiki!
 
 - [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
 
-- [Untold Dplug assumptions](Untold Dplug assumptions) _Current internal assumtions of Dplug._
+- [Untold Dplug assumptions](Untold-Dplug-assumptions) _Current internal assumtions of Dplug._
 
 Ask for more information in the bugtracker or Discord if you feel something is missing. **Complaint makes perfect.**
