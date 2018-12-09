@@ -10,8 +10,7 @@
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
      - (macOS) **Ability to build a Mac installer** `.pkg`package with the new `--installer` flag:
        `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need an Apple Developer ID Installer certificate for this.
-    - configurations can be selected by regexp, eg: `dplug-build -c VST` will take every configuration with "VST" inside its name. Regexp supported, eg:`dplug-build -c ".*FREE"`.
-      If no configuration is selected, the first one in `dub.json` is selected (previously: all).
+    - If no configuration is selected, the first one in `dub.json` is selected (previously: all).
     - Error when specifying a configuration that doesn't exist/with no match.
 
 
