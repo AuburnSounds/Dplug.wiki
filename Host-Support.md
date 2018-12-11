@@ -19,4 +19,5 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - SoundBridge 1.07
 - Steinberg Cubase 8+
 - Synapse Audio Orion 8.6+
+- Sensomusic Usine HollyHock 3+
 - Vienna Ensemble Pro 6+
