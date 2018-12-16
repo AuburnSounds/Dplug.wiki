@@ -5,11 +5,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2018
 
-
-- VST3 plug-in client
-
-=> https://github.com/AuburnSounds/Dplug/issues/306
-
 - LV2 plug-in client 
 
 => https://github.com/AuburnSounds/Dplug/issues/307
