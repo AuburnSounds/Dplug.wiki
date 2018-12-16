@@ -1,5 +1,13 @@
 ### Release notes
 
+- v8.2 (16 Dec 2018):
+  * VST3 plug-in format support. See the `distort` and `clipit` example for how to use it.
+  * `dplug-build` now accepts configurations starting with "VST3".
+  * `dplug-build` now accepts configurations starting with "VST3".
+
+  Please note that you must sign a VST3 Agreement with Steinberg in order to redistribute VST3 plug-ins made with Dplug. Whether Dplug is GPLv3-compatible is unknown.
+
+
 - v8.0 (7 Oct 2018)
 
   * Changes to `dplug-build`:
@@ -9,10 +17,9 @@
      - **BREAKING** no more support for single lib LDC on Windows. Use the multi-lib LDC (both 32-bit and 64-bit in the same package).
      - **BREAKING** `licensePath` in `plugin.json` must now point to a Markdown `.md` file or a HTML `.html` file.
      - (macOS) **Ability to build a Mac installer** `.pkg`package with the new `--installer` flag:
-       `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need an Apple Developer ID Installer certificate for this.
+       `dplug-build -c VST-FULL -c AU-FULL --installer --final` will build an optimized, signed installer for Mac. You need both an Apple Developer ID "Installer" certificate, and an Apple Developer ID "Application" certificate for this.
     - If no configuration is selected, the first one in `dub.json` is selected (previously: all).
     - Error when specifying a configuration that doesn't exist/with no match.
-
 
   * New [rendering architecture](https://github.com/AuburnSounds/Dplug/wiki/Understanding-Dirtiness-in-Dplug): **Raw** and **PBR** layers, the Raw layer is drawn on top of a cached PBR layer. Practically this change means about **2x less CPU usage from GUI, for everyone**.
 
