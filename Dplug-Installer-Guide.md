@@ -35,9 +35,9 @@ You'll need a `dplug-build` built from Dplug v8.1.0 or later.
 A dplug-build invocation for a final installer could simply be:
 
 ```
-$ dplug-build -c SILVER --final --installer
+$ dplug-build -c AU-FULL -c VST-FULL -c VST3-FULL --final --installer
 ```
 
-This command-line will build an optimized 64-bit distributable plug-in for all the configurations containing the word "SILVER".
+This command-line will build an optimized 64-bit distributable plug-in for all the configurations in that same command-line.
 
 The recommended way to distribute this `.pkg` file is either direct download or bundling them in a ZIP file, which doesn't have to be signed itself. GateKeeper may still warn about the developer being unregistered for the first downloads: the exact mechanics is opaque.
