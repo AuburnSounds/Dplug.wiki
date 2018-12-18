@@ -2,7 +2,7 @@
 
 - v8.2 (16 Dec 2018):
   * VST3 plug-in format support. See the `distort` and `clipit` example for how to use it.
-  * `dplug-build` now accepts configurations starting with "VST3".
+  * `dplug-build` now accepts configurations starting with `"VST3"`.
 
   Please note that you must sign a VST3 Agreement with Steinberg in order to redistribute VST3 plug-ins made with Dplug. Whether Dplug is GPLv3-compatible is unknown.
 
