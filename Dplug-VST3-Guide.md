@@ -62,13 +62,13 @@ How to distribute VST3 plug-ins with Dplug?
 _This write-up describes the steps required to release a commercial VST3 plug-in using Dplug._
 
 
-## Step 1. Making your own `dplug:vst3`
+## Step 1. Make your own Dplug VST3 client
 
 From the Steinberg original VST3 SDK, create a `dplug:vst3` equivalent following the Proprietary License option.
 Keep this modified SDK private.
 
 Use a path-based dependency to use it.
-You can't look at the GPLv3 `dplug:vst3`.
+**You can't look at the GPLv3 `dplug:vst3`.**
 
 ## Step 2. VST3 Distribution Agreement
 
@@ -79,12 +79,12 @@ Get a signed agreement for VST3 distribution with Steinberg.
 
 ## FAQ
 
-### Should I sign a VST3 diqtribution agreement with Steinberg?
+### Should I sign a VST3 distribution agreement with Steinberg?
 
 Yes, if you want to distribute VST3 plug-ins.
 
 
-### Reimplement `dplug:vst3` without looking at it doesn't seem easy.
+### Reimplementing `dplug:vst3` without looking at it doesn't seem easy.
 
 Not my problem.
 
