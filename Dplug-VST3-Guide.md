@@ -75,6 +75,9 @@ Use a path-based dependency to use it.
 Get a signed agreement for VST3 distribution with Steinberg.
 **You can't ever release VST3 plug-ins without Steinberg's approval.**
 
+## Step 3. Distribute
+
+Use the VST3-compatible image in your documentation.
 
 
 ## FAQ
