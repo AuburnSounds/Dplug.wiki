@@ -77,7 +77,9 @@ Get a signed agreement for VST3 distribution with Steinberg.
 
 ## Step 3. Distribute
 
-Use the VST3-compatible image in your documentation.
+Use the VST3-compatible image in your documentation, binary distributions, and any material accompanying the VST3 plug-in.
+
+![VST Compatible Logo](https://i.ibb.co/HXZkc19/VST-Compatible-Logo-Steinberg-negative.png)
 
 
 ## FAQ
