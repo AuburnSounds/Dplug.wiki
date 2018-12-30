@@ -5,9 +5,9 @@ You can bypass or customize it in several ways.
 
 * If you commit to use `dplug:gui`, then you also get `UIElement` and its restrictions.
 
-  * **Option 1:** You can use PBR with `dplug:pbr-widgets`.
+  * **Option 1:** Bypass the compositor with `dplug:flat-widgets`. You may have any RGBA resource and blit it. This is the easiest solution and the one people start with.
+
+  * **Option 2:** You can use PBR with `dplug:pbr-widgets`.
     Be sure to customize lighting in your `PBRCompositor`, or curves to get a distinctive look. However you will be limited by the `PBRCompositor` implementation.
 
-  * **Option 2:** Make your own `PBRCompositor`. You will get a specific look with your own lighting methods. But you will be stuck with the 9 channels and current mip-mapping. You'll be able to choose a meaning for every channel, or implement more advanced rendering methods.
-
-  * **Option 3:** Bypass the compositor with Physical=0 and use `dplug:flat-widgets`. You may have any RGBA resource and blit it.
+  * **Option 3:** Make your own `PBRCompositor`. You will get a specific look with your own lighting methods. But you will be stuck with the 9 channels and current mip-mapping. You'll be able to choose a meaning for every channel, or implement more advanced rendering methods.
