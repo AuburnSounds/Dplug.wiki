@@ -14,6 +14,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/96
 
-- LV2 plug-in client by Ethan Reker
+- (early 2019) LV2 plug-in client by Ethan Reker
 
 => https://github.com/AuburnSounds/Dplug/issues/307
