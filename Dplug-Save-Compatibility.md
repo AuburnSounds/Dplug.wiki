@@ -6,7 +6,7 @@ In **major** version changes you can do anything, but MUST:
 
 - update `publicVersion` in `plugin.json`
 - update `pluginUniqueID` in `plugin.json`
-- update `vendorName` in `plugin.json` to avoid overwriting previous version files on install
+- update `pluginName` in `plugin.json` to avoid overwriting previous version files on install (this is the public name of the plugin major, for example `"Destructatorizer 4"`).
 
 You can change anything in your plugin now, it's considered a separate plug-in by hosts, and can coexist with previous versions.
 
