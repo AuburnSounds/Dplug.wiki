@@ -16,7 +16,7 @@ All other versions are **minor** versions changes. Dplug assumes that you will k
 - You can't remove a `Parameter`
 - You can't remap a `FloatParameter` values, or add an option to an `IntegerParameter`, since it would break existing sessions. **You can't change existing** `Parameter`.
 - You can add a `Parameter` at the **end** of the list of parameters constructed in `buildParams()`.
-- You can add presets (TBD what's allowed).
+- You can **add** presets (TBD what's allowed). If you _remove_ presets AAX preset switching may fail on removed ones.
 - update `publicVersion` in `plugin.json` to reflect the minor/patch version change
 
 Such a plugin is considered the same than previous versions by hosts.
