@@ -4,7 +4,7 @@
 
 In **major** version changes you can do anything, but MUST:
 
-- update `publicVersion` in `plugin.json`
+- update the **major** number of `publicVersion` in `plugin.json`
 - update `pluginUniqueID` in `plugin.json`
 - update `pluginName` in `plugin.json` to avoid overwriting previous version files on install (this is the public name of the plugin major, for example `"Destructatorizer 4"`).
 
@@ -17,7 +17,7 @@ All other versions are **minor** versions changes. Dplug assumes that you will k
 - You can't remap a `FloatParameter` values, or add an option to an `IntegerParameter`, since it would break existing sessions. **You can't change existing** `Parameter`.
 - You can add a `Parameter` at the **end** of the list of parameters constructed in `buildParams()`.
 - You can **add** presets (TBD what's allowed). If you _remove_ presets AAX preset switching may fail on removed ones.
-- update `publicVersion` in `plugin.json` to reflect the minor/patch version change
+- update the **minor and/or patch** number of  `publicVersion` in `plugin.json` to reflect the version change
 
 Such a plugin is considered the same than previous versions by hosts.
 Hence, you are not allowed to change save compatibility.
