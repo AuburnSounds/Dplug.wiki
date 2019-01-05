@@ -6,14 +6,10 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2019
 
-- (early 2019) ALT + click on controls
-
-=> https://github.com/AuburnSounds/Dplug/issues/309
-
 - (late 2019) Optional VST2 chunks
 
 => https://github.com/AuburnSounds/Dplug/issues/96
 
-- (early 2019) LV2 plug-in client by Ethan Reker
+- (first semester of 2019) LV2 plug-in client by Ethan Reker
 
 => https://github.com/AuburnSounds/Dplug/issues/307
