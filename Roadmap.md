@@ -10,6 +10,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/96
 
-- (first semester of 2019) LV2 plug-in client by Ethan Reker
+- (first semester of 2019) LV2 plug-in client by Ethan Reker (missing: MIDI input, Windows, OSX)
 
 => https://github.com/AuburnSounds/Dplug/issues/307
