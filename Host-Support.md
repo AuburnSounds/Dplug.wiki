@@ -16,6 +16,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Open Broadcaster Software
 - PreSonus Studio One 3+
 - Renoise 3.1.0
+- Rogue Amoeba Audio Hijack 3.5.6+
 - Sony ACID Pro 7.0e
 - SoundBridge 1.07
 - Steinberg Cubase 8+
