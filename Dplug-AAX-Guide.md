@@ -53,7 +53,9 @@ You can find `module-aax.lst` in the given example in the `dplug-aax` repositery
 
 ## Step 5. AAX Entry points
 
-Add the AAX entry points in your main source file:
+If you use `mixin(pluginEntryPoints!MyPluginClient);` you don't have anything to do.
+
+Else, add the AAX entry points in your main source file:
 
 ```d
     version(AAX)
@@ -62,6 +64,7 @@ Add the AAX entry points in your main source file:
         mixin(AAXEntryPoint!MyClient);
     }
 ```
+
 
 ## Step 6. Building with `dplug-build`
 
