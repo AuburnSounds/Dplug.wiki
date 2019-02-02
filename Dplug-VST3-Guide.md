@@ -35,7 +35,9 @@ You can find `module-vst3.lst` in the given example in the `distort` or `clipit`
 
 ## Step 3. VST3 Entry points
 
-Add the VST3 entry points in your main source file:
+If you use `mixin(pluginEntryPoints!MyPluginClient);` you don't have anything to do.
+
+Else, add the VST3 entry points in your main source file:
 
 ```d
     version(VST3)
