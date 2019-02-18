@@ -1,5 +1,7 @@
 ### Release notes
 
+_Version recommendation: if you use v8, then use a version >= v8.2.12 to avoid #335_
+
 - v8.2 (16 Dec 2018):
   * VST3 plug-in format support. See the `distort` and `clipit` example for how to use it.
   * `dplug-build` now accepts configurations starting with `"VST3"`.
