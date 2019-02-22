@@ -13,7 +13,7 @@ _First consider if you really want to do it. AAX is designed for established plu
 `dplug-aax` is the AAX plug-in client for Dplug. It's basically a D translation of AAXLibrary.
 
 In order to get access to the `dplug-aax` package, you'll have to prove you had access to the AAX SDK and accepted its license. Send email to contact@auburnsounds.com with contact information, who will forward to Avid Developer Relations.
-Your email is processed manually.
+Your email is processed manually. **This process was decided with Avid.**
 
 **This certainly doesn't mean Avid will allow you to release AAX plug-ins, only that you are able to access the AAX plugin client for Dplug. This agreement puts you under NDA for everything AAX related.**
 
