@@ -3,13 +3,13 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Ableton Live 8+
 - Acoustica Mixcraft 8
 - Adobe Audition CC
-- Apple Logic Pro X
+- Apple Logic Pro X (all versions)
 - Ardour 5.11.4
 - Audacity
-- Avid Protools 11+
+- Avid Protools 11, 12, 2018+
 - Bitwig Studio 1+
 - Carla 1.9.7
-- Cockos REAPER 4+
+- Cockos REAPER 4, 5+
 - Image-Line FL Studio 12+
 - MOTU Digital Performer 9.5+
 - Magix Music Maker 27+
@@ -19,7 +19,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Rogue Amoeba Audio Hijack 3.5.6+
 - Sony ACID Pro 7.0e
 - SoundBridge 1.07
-- Steinberg Cubase 8+
+- Steinberg Cubase 8, 9.5, 10+
 - Synapse Audio Orion 8.6+
 - Sensomusic Usine HollyHock 3+
 - Vienna Ensemble Pro 6+
