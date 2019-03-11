@@ -27,3 +27,9 @@ LLDB usually saves the day.
 `lldb -- /Applications/MyHost.app` will launch a LLDB session from the command-line.
 At startup, the file `.lldbinit` is taken as an input command list, this can improve scriptability.
 You can then use `core.stdc.stdio.printf` to debug.
+
+
+### Special consideration for debugging with Carla
+
+- On Windows, Carla is a self-extracting ZIP. Rename `Carla.exe` to `Carla.zip` and unpack it.
+- Carla may also redirect stdout to its internal log console.
