@@ -13,3 +13,5 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - (first semester of 2019) LV2 plug-in client by Ethan Reker (missing: MIDI input, Windows, OSX)
 
 => https://github.com/AuburnSounds/Dplug/issues/307
+
+- (late 2019) Windows installer
