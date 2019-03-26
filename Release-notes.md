@@ -2,6 +2,11 @@
 
 _Version recommendation: if you use v8, then use a version >= v8.2.12 to avoid #335_
 
+- v8.3 (12 Mar 2019):
+  * LV2 plug-in format support. See any of the examples to see how to use it.
+  * `dplug-build` now accepts configurations starting with `"LV2"`.
+  * plug-in entry points can be simplified using `mixin(pluginEntryPoints!MyPluginClient);` instead of `version(VST)` blocks.
+
 - v8.2 (16 Dec 2018):
   * VST3 plug-in format support. See the `distort` and `clipit` example for how to use it.
   * `dplug-build` now accepts configurations starting with `"VST3"`.
