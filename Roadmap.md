@@ -10,8 +10,5 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/96
 
-- (first semester of 2019) LV2 plug-in client by Ethan Reker (missing: X11 window bugfixed)
-
-=> https://github.com/AuburnSounds/Dplug/issues/307
 
 - (late 2019) Windows installer
