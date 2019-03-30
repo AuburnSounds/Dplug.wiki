@@ -12,7 +12,7 @@ The plugin interfaces (required!) are missing.
 > **VST SDK v3.6.10** is the latest version suitable.
 > <br/>Starting with *VST SDK v3.6.11* those VST2 plugin interfaces are removed.
 
-For legal reasons Dplug cannot ship with the *VST2_SDK* by itself. Instead this SDK has to be provided by the user.
+For legal reasons Dplug cannot ship with the *VST2_SDK* by itself. Instead that SDK has to be provided by the user.
 
 1. Do you have a valid licensing agreement for *Steinberg VST 2 Plug-Ins SDK*?
 1. Make sure your copy of the VST SDK contains the VST2 plugin interfaces.
@@ -62,7 +62,7 @@ eg:
 
 ## Step 3. VST2 Configuration
 
-> Initially, Dplug didn't have VST3 support. That's why *VST2* is referred to as *VST* (no version number) usually.
+> Initially, Dplug didn't have VST3 support. That's why *VST2* is usually referred to as *VST* (no version number) in Dplug.
 
 Add a configuration with a name starting with `VST` in your plugin project.
 
