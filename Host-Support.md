@@ -19,7 +19,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Rogue Amoeba Audio Hijack 3.5.6+
 - Sony ACID Pro 7.0e
 - SoundBridge 1.07
-- Steinberg Cubase 8, 9.5, 10+
+- Steinberg Cubase 8, 9, 9.5, 10+
 - Synapse Audio Orion 8.6+
 - Sensomusic Usine HollyHock 3+
 - Vienna Ensemble Pro 6+
