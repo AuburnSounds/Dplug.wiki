@@ -9,8 +9,21 @@ Launch a host program from there. You are now attached.
 - Get Visual Studio here: https://visualstudio.microsoft.com/
 - Get VisualD here: http://rainers.github.io/visuald/visuald/StartPage.html or with the D installer.
 
+### With Visual Studio Code on macOS
 
-### With Visual Studio Code on macOS and Linux
+- VSCode has an extension called CodeLLDB
+- In your `launch.json` you can add something like this:
+```json
+{
+    "name": "macOS - Reaper",
+    "type": "lldb",
+    "request": "launch",
+            "program": "/Applications/REAPER64.app/Contents/MacOS/REAPER",
+            "args": [],
+}
+```
+
+### With Visual Studio Code on Linux
 
 You can use Visual Studio Code and the `native-debug` extension
 - Get Visual Studio Code here: https://visualstudio.microsoft.com/
