@@ -2,6 +2,9 @@
 
 _Version recommendation: if you use v8, then use a version >= v8.2.12 to avoid #335_
 
+- v8.4 (28 May 2019):
+  * `dplug-build --installer` support for Windows. See [PR #361](https://github.com/AuburnSounds/Dplug/pull/361) for details on how to use it.
+
 - v8.3 (12 Mar 2019):
   * LV2 plug-in format support. See any of the examples to see how to use it.
   * `dplug-build` now accepts configurations starting with `"LV2"`.
