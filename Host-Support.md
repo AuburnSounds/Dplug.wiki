@@ -3,6 +3,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Ableton Live 8+
 - Acoustica Mixcraft 8
 - Adobe Audition CC
+- Apple Logic Pro 9
 - Apple Logic Pro X (all versions)
 - Ardour 5.11.4
 - Audacity
