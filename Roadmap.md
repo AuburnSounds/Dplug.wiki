@@ -10,5 +10,14 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/96
 
+- Notarization
 
-- (late 2019) Windows installer
+=> https://github.com/AuburnSounds/Dplug/issues/358
+
+- @nogc LV2 manifest
+
+=> https://github.com/AuburnSounds/Dplug/issues/362 Using the runtime for this has created lots of issues
+
+- VST3 manual parameter set
+
+=> https://github.com/AuburnSounds/Dplug/issues/357
