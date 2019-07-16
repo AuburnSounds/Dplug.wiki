@@ -29,6 +29,7 @@ Welcome to the Dplug Wiki!
 - [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) DSP knowledge._
 
 - [Dplug Save Compatibility](Dplug-Save-Compatibility) _What you need to know when releasing a new version of a plug-in._
+- [Continuous Integration](Continuous-Integration) _A guide to getting started with CI/CD on gitlab_
 
 ## Technical
 
