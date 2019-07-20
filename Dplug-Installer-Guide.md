@@ -1,6 +1,8 @@
 Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. 
 
-You'll need a `dplug-build` built from Dplug v8.4.0 or later. Installers work with all supported plug-in formats.
+You'll need a `dplug-build` built from Dplug v8.4.0 or later. 
+- Installers work with all supported plug-in formats.
+- User can select which format she installs
 
 # Windows installer
 
@@ -8,7 +10,6 @@ You'll need a `dplug-build` built from Dplug v8.4.0 or later. Installers work wi
 
 - Generates a NSIS script, then execute it
 - Uses `signtool` from the Windows SDK to sign the resulting `.exe`
-- Ability for user to choose which "Components" to install
 - The user can set custom install directories for VST 2.4 32-bit and VST 2.4 64-bit 
 
 ## Requirements
