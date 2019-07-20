@@ -1,8 +1,51 @@
-Making a Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call (macOS only).
+Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. 
 
-You'll need a `dplug-build` built from Dplug v8.1.0 or later.
+You'll need a `dplug-build` built from Dplug v8.4.0 or later. Installers work with all supported plug-in formats.
 
-## Functionality
+# Windows installer
+
+## Functionality of Windows installer
+
+- Generates a NSIS script, then execute it
+- Uses `signtool` from the Windows SDK to sign the resulting `.exe`
+- Ability for user to choose which "Components" to install
+- The user can set custom install directories for VST 2.4 32-bit and VST 2.4 64-bit 
+
+## Requirements
+
+- Windows 10 SDK must be installed
+- Must append path to `signtool.exe` to `PATH` variable
+- NSIS must be installed (download it here => https://nsis.sourceforge.io/Main_Page)
+- Must append path to `makensis.exe` to `PATH` variable
+
+
+## plugin.json additions
+The windows installer uses the following fields in `plugin.json`
+
+
+```json
+--- plugin.json ---
+"windowsInstallerHeaderBmp": "../path/to/header.bmp", 
+```
+Optional 150x57 BMP image to use in the installer. **This image has to be saved with MSPaint else it won't be displayed.**
+
+```json
+--- plugin.json ---
+"keyFile-windows": "../path/to/cert.p12", 
+```
+Path to PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT).
+
+```json
+--- plugin.json ---
+"keyPassword-windows": "p3ssW0rd", 
+```
+Password for PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT). **Can be the special value** `"!PROMPT"` **for security.**
+
+
+
+# Mac installer
+
+## Functionality of Mac installer
 
 - on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts that are built into `builds/temp`) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
@@ -17,7 +60,7 @@ You'll need a `dplug-build` built from Dplug v8.1.0 or later.
 --- plugin.json ---
 "installerPNGPath": "../installer-background.png",
 ```
-- You'll need to convert `license.txt` into a `license.md` (or `license.html`), dplug-build will warn about that too:
+- You'll need to convert `license.txt` into a `license.md`, dplug-build will warn about that too:
 
 ```json
 --- plugin.json ---
