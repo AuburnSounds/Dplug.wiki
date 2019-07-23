@@ -5,6 +5,8 @@ Welcome to the Dplug Wiki!
 
 - [Roadmap](Roadmap) _The list of future changes to Dplug._
 
+- [Options](Options) _Updated list of future and legacy configurations options_.
+
 
 ## Documentation
 
