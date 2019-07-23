@@ -1,0 +1,41 @@
+# Configuration Options
+
+_Configuration Options_ are Dplug's way to:
+
+1. Introduce optional breaking behaviour outside of a major tag. **Such an option is a "future option" and will start with `futureXXXX` as a prefix.**
+
+2. Maintain older behaviour after a breaking change, to ease transitions. **Such an option is a "legacy option" and will start with `legacyXXXX` as a prefix.**
+
+The vehicle for this is **version identifiers**, that can be provided to DUB using `"versions"`.
+
+**Example:** 
+
+Put this line in your `dub.json` top-level:
+
+```json
+
+"versions": ["futureMouseOver"],
+
+```
+to get the new behaviour for mouse-over.
+
+Configuration options are created as a last resort strategy. **EVERY CONFiGURATION OPTION IS BREAKING.** This page is the reference to know what they are if whether you want them.
+
+
+
+# Future options
+
+## `futureMouseOver`
+
+**Name:** `futureMouseOver`
+
+**Goal:** Fix several isMouseOver at once, which is confusing for users.
+
+**Introduced in:** Dplug v8
+
+**Made default in:** Not default yet.
+
+**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly.
+
+
+# Legacy options
