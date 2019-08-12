@@ -20,6 +20,3 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/362 Using the runtime for this has created lots of issues
 
-- VST3 manual parameter set
-
-=> https://github.com/AuburnSounds/Dplug/issues/357
