@@ -18,7 +18,7 @@ For legal reasons Dplug cannot ship with the *VST2_SDK* by itself. Instead that 
 1. Make sure your copy of the VST SDK contains the VST2 plugin interfaces.
 <br/>Check the `VST2_SDK` folder for whether it has a `pluginterfaces` sub-directory and finally contains those two files: `/VST2_SDK/pluginterfaces/vst2.x/aeffect.h`, `/VST2_SDK/pluginterfaces/vst2.x/aeffectx.h`.
 <br/><br/>**If not:** Maybe you've got an older version of the SDK somewhere?
-<br/>**Still no:** You could try to contact Steinberg and ask kindly for a copy. Otherwise: Sorry, you can't use VST2 with Dplug. There's no other legal way to set you up with the SDK (Please don't create such requests in the issue tracker.).
+<br/>**Still no:** You could try to contact Steinberg and ask kindly for a copy. Otherwise: Sorry, you can't use VST2 with Dplug. There's no other legal way to set you up with the SDK. (Please don't post such requests on the issue tracker. They would come to nothing.)
 1. Extract your copy of the VST2 SDK to some persistent folder.
 1. Create an environment variable (named `VST2_SDK`) that links to it.
 
