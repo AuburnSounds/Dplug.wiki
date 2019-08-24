@@ -15,8 +15,3 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - Notarization
 
 => https://github.com/AuburnSounds/Dplug/issues/358
-
-- @nogc LV2 manifest
-
-=> https://github.com/AuburnSounds/Dplug/issues/362 Using the runtime for this has created lots of issues
-
