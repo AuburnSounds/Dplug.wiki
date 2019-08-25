@@ -1,6 +1,8 @@
 ### Release notes
 
 - v9.0 (25 Aug 2019):
+
+  * **LDC must be properly configured now** on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). 
   * Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
   * `deprecated` older names for getting parameter values. Use `getParam!T` instead.
 
