@@ -89,7 +89,7 @@ Use any of the following methods:
   of about 1 second for each linking operation.
   **You can also set LDC_VSDIR to some non-existing dummy path; LDC will try to
   auto-detect your latest Visual C++ installation in that case.**
-* Set up the etc\ldc2.conf config file and specify the directories containing
+* Set up the `etc\ldc2.conf` config file and specify the directories containing
   the MS libs (appending them to the 'lib-dirs' array; check out the LIB
   environment variable in a VS tools command prompt) as well as the C runtime
   flavor (e.g., appending '-mscrtlib=libcmt' to the 'switches' array).
@@ -97,4 +97,4 @@ Use any of the following methods:
 '-linker=<path\to\link.exe>'.
 
 The dummy path method is recommended, as it's the most painless.
-Set an envvar LDC_VSDIR to some non-existing path.
+Set an envvar `LDC_VSDIR` to some `non-existing path`.
