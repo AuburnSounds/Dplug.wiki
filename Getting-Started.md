@@ -87,8 +87,8 @@ Use any of the following methods:
   LDC will invoke a batch file provided by VS to set up the environment
   variables for the selected 32/64-bit target platform, which adds an overhead
   of about 1 second for each linking operation.
-  You can also set LDC_VSDIR to some non-existing dummy path; LDC will try to
-  auto-detect your latest Visual C++ installation in that case.
+  **You can also set LDC_VSDIR to some non-existing dummy path; LDC will try to
+  auto-detect your latest Visual C++ installation in that case.**
 * Set up the etc\ldc2.conf config file and specify the directories containing
   the MS libs (appending them to the 'lib-dirs' array; check out the LIB
   environment variable in a VS tools command prompt) as well as the C runtime
@@ -96,14 +96,5 @@ Use any of the following methods:
   In case you prefer the MS linker over LLD, add the switch
 '-linker=<path\to\link.exe>'.
 
-The last method is recommended, as it speed up the build times.
-
-Extracts of `ldc.conf` for VS2015 (exact directories might vary in your system):
-
-```json
-lib-dirs = [
-        "%%ldcbinarypath%%/../lib64",
-        "C:\\Program Files (x86)\\Microsoft Visual Studio 14.0\\VC\\LIB\\amd64",
-        "C:\\Program Files (x86)\\Windows Kits\\10\\lib\\10.0.17134.0\\ucrt\\x64"
-    ];
-```
+The dummy path method is recommended, as it's the most painless.
+Set an envvar LDC_VSDIR to some non-existing path.
