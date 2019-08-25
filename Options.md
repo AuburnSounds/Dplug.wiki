@@ -23,19 +23,16 @@ Configuration options are created as a last resort strategy. **EVERY CONFiGURATI
 
 
 
-# Future options
+# Legacy and Future options
 
-## `futureMouseOver`
+## `futureMouseOver` / `legacyMouseOver`
 
-**Name:** `futureMouseOver`
+**Name:** `futureMouseOver` or `legacyMouseOver`
 
-**Goal:** Fix several isMouseOver at once, which is confusing for users.
+**Goal:** `MouseOver` fixes several isMouseOver at once, which is confusing for users. The old behaviour is buggy, but fixing this can introduce UI and it is really recommended to check UIs carefully.
 
 **Introduced in:** Dplug v8
 
-**Made default in:** Not default yet.
+**Made default in:** Dplug v9
 
 **What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly.
-
-
-# Legacy options
