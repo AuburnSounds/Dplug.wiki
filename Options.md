@@ -21,9 +21,9 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 
 
-# Legacy and Future options
+# List of all Dplug's Options
 
-## `futureMouseOver` / `legacyMouseOver`
+## `MouseOver`
 
 **Name:** `futureMouseOver` or `legacyMouseOver`
 
