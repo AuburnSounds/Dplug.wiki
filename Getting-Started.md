@@ -72,3 +72,38 @@ Type `dplug-build --help` to print the details of available parameters.
 
 The only case that doesn't require `dplug-build` to build a plug-in is when you're building a VST under Windows (or Linux) with a single configuration, for a single bitness.
 
+## Troubleshooting
+
+
+### I don't manage to link to the Microsoft C runtime properly
+
+Use any of the following methods:
+* Run LDC in a 'VS Native/Cross Tools Command Prompt' (LDC checks whether the
+  VSINSTALLDIR environment variable is set).
+  LDC assumes the environment variables are all set up appropriately.
+* Set the LDC_VSDIR environment variable to some Visual Studio/Visual C++ Build
+  Tools installation directory, e.g.,
+  'C:\Program Files (x86)\Microsoft Visual Studio\2017\Community'.
+  LDC will invoke a batch file provided by VS to set up the environment
+  variables for the selected 32/64-bit target platform, which adds an overhead
+  of about 1 second for each linking operation.
+  You can also set LDC_VSDIR to some non-existing dummy path; LDC will try to
+  auto-detect your latest Visual C++ installation in that case.
+* Set up the etc\ldc2.conf config file and specify the directories containing
+  the MS libs (appending them to the 'lib-dirs' array; check out the LIB
+  environment variable in a VS tools command prompt) as well as the C runtime
+  flavor (e.g., appending '-mscrtlib=libcmt' to the 'switches' array).
+  In case you prefer the MS linker over LLD, add the switch
+'-linker=<path\to\link.exe>'.
+
+The last method is recommended, as it speed up the build times.
+
+Extracts of `ldc.conf` for VS2015 (exact directories might vary in your system):
+
+```json
+lib-dirs = [
+        "%%ldcbinarypath%%/../lib64",
+        "C:\\Program Files (x86)\\Microsoft Visual Studio 14.0\\VC\\LIB\\amd64",
+        "C:\\Program Files (x86)\\Windows Kits\\10\\lib\\10.0.17134.0\\ucrt\\x64"
+    ];
+```
