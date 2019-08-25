@@ -29,7 +29,7 @@ Configuration options are created as a last resort strategy. **EVERY CONFiGURATI
 
 **Name:** `futureMouseOver` or `legacyMouseOver`
 
-**Goal:** `MouseOver` fixes several isMouseOver at once, which is confusing for users. The old behaviour is buggy, but fixing this can introduce UI and it is really recommended to check UIs carefully.
+**Goal:** `MouseOver` fixes several isMouseOver at once, which is confusing for users. The old behaviour is buggy, but fixing this can introduce priority bugs in the UI (ie. zOrder was secretly wrong) and it is really recommended to check UIs carefully.
 
 **Introduced in:** Dplug v8
 
