@@ -1,6 +1,4 @@
-# Configuration Options
-
-_Configuration Options_ are Dplug's way to:
+_Options_ are Dplug's way to:
 
 1. Introduce optional breaking behaviour outside of a major tag. **Such an option is a "future option" and will start with `futureXXXX` as a prefix.**
 
