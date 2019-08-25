@@ -35,4 +35,6 @@ Configuration options are created as a last resort strategy. **EVERY CONFiGURATI
 
 **Made default in:** Dplug v9
 
-**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly.
+**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
+
+**Take-away**: **Check your UIs** when upgrading to Dplug v9, or use `legacyMouseOver`.
