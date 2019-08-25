@@ -2,9 +2,27 @@
 
 - v9.0 (25 Aug 2019):
 
-  * **LDC must be properly configured now** on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). 
-  * Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
-  * `deprecated` older names for getting parameter values. Use `getParam!T` instead.
+  * **BREAKING** LDC must be properly configured now on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). 
+
+    **=> We recommend setting a Windows envvar `LDC_VSDIR` to "non-existing-path".**
+
+
+  * **BREAKING** Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+  * Older names for getting parameter values like `readFloatParamValue()` were `deprecated` . Use `getParam!float` instead.
+  * **BREAKING** In your `dub.json`, replace
+    ```json
+        "lflags-windows-ldc": [
+            "libcmt.lib",
+            "/nodefaultlib:msvcrt.lib",
+            "/nodefaultlib:vcruntime.lib"
+        ],
+    ```
+    by 
+    ```json
+       "dflags-windows-ldc": ["-mscrtlib=libcmt"],
+    ```
+    It does the same thing and will let you use all linkers coming with LDC, instead of only Microsoft's `link.exe`.
+
 
 - v8.4 (28 May 2019):
   * `dplug-build --installer` support for Windows. See [PR #361](https://github.com/AuburnSounds/Dplug/pull/361) for details on how to use it.
