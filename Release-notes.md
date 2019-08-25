@@ -1,6 +1,8 @@
 ### Release notes
 
-_Version recommendation: if you use v8, then use a version >= v8.2.12 to avoid #335_
+- v9.0 (25 Aug 2019):
+  * Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+  * `deprecated` older names for getting parameter values.
 
 - v8.4 (28 May 2019):
   * `dplug-build --installer` support for Windows. See [PR #361](https://github.com/AuburnSounds/Dplug/pull/361) for details on how to use it.
