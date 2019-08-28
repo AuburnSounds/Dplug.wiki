@@ -9,7 +9,7 @@
     **=> We recommend setting a Windows envvar `LDC_VSDIR` to "non-existing-path".**
 
 
-  * **BREAKING** Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+  * **BREAKING** Option `futureMouseOver` is now default. Use `legacyMouseOver` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
   * Older names for getting parameter values like `readFloatParamValue()` were `deprecated` . Use `getParam!float` instead. Be careful because `readParam!EnumType()` must be given an `enum` and gives back that `enum` type, whereas `readEnumParamValue()` would return an integer. Same semantics otherwise.
   * **BREAKING** In your `dub.json`, replace
     ```json
