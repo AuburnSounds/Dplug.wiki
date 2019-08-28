@@ -2,6 +2,8 @@
 
 - v9.0 (25 Aug 2019):
 
+  * **BREAKING** Dplug doesn't support 32-bit builds and Universal Binaries on macOS anymore.
+
   * **BREAKING** LDC must be properly configured now on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). 
 
     **=> We recommend setting a Windows envvar `LDC_VSDIR` to "non-existing-path".**
