@@ -1,11 +1,13 @@
 **Step 1**
 
-Install at least Xcode 10.
+Install Xcode 10 or later.
 
 
 **Step 2**
 
-Follow this tutorial to create app-specific passwords for `altool` and `stapler`.
+Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain.
+- [SD notary: Notarizing Made easy](https://latenightsw.com/sd-notary-notarizing-made-easy/) (see section "App-specific password")
+
 
 
 **References:**
