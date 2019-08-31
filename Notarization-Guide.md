@@ -33,7 +33,7 @@ Add 3 keys to your `plugin.json`.
 
 **Step 5**
 
-Build your Mac plug-ins normally with `dplug-build`, using both the  `--installer` and `--notarization` switches.
+Build your Mac plug-ins normally with `dplug-build`, using both the  `--installer` and `--notarize` switches.
 
 
 
