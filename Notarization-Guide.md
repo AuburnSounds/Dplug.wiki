@@ -39,3 +39,4 @@ Build your Mac plug-ins normally with `dplug-build`, using both the  `--installe
 
 **References:**
 - [Notarizing Your App Before Distribution](https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution)
+- [Dplug Installer Guide](./Dplug-Installer-Guide)
