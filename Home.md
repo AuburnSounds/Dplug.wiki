@@ -22,6 +22,8 @@ Welcome to the Dplug Wiki!
 
 - [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer._
 
+- [Dplug Notarization Guide](Notarization-Guide) _If you want to notarize that Mac installer._
+
 - [Dplug VST2 Guide](Dplug-VST2-Guide) _If you want to make VST2 plug-ins._
 
 - [Dplug VST3 Guide](Dplug-VST3-Guide) _If you want to make VST3 plug-ins._
