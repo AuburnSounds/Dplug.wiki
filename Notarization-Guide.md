@@ -10,7 +10,9 @@ Install the PACE Eden Tool v5 or superior. It is yet unknown if Eden v4 can pass
 
 **Step 3**
 
-Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain.
+Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain. 
+
+Follow this tutorial below:
 - [SD notary: Notarizing Made easy](https://latenightsw.com/sd-notary-notarizing-made-easy/) (see section "App-specific password")
 
 
