@@ -3,7 +3,7 @@
 Install Xcode 10 or later.
 
 
-**Step 2** (AAX-only)
+**Step 2** (for AAX support)
 
 Install the PACE Eden Tool v5 or superior. It is yet unknown if Eden v4 can pass notarization.
 
