@@ -47,7 +47,7 @@ Password for PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT). **Can be the
 
 # Mac installer
 
-See also the [Notarization Guide](../Notarization-Guide) for information about mandatory notarization.
+See also the [Notarization Guide](./Notarization-Guide) for information about mandatory notarization.
 
 ## Functionality of Mac installer
 
