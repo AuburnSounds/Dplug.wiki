@@ -1,10 +1,12 @@
 ### Release notes
 
 - v9.0 (25 Aug 2019):
+  * Support for macOS 10.15 Catalina, and notarization. See the [Notarization Guide](https://github.com/AuburnSounds/Dplug/wiki/Notarization-Guide) for guidelines.
+    * `dplug-build` now support the `--notarize` switch.
 
-  * **BREAKING** Dplug doesn't support 32-bit builds and Universal Binaries on macOS anymore.
+  * **BREAKING** Dplug doesn't support 32-bit builds and Universal Binaries on macOS anymore. _Because support is removed since Xcode 10 anyway._
 
-  * **BREAKING** LDC must be properly configured now on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). 
+  * **BREAKING** LDC must be properly configured now on Windows, see [Getting Started](https://github.com/AuburnSounds/Dplug/wiki/Getting-Started#troubleshooting). _This allow to use the linker of your choosing with LDC._
 
     **=> We recommend setting a Windows envvar `LDC_VSDIR` to "non-existing-path".**
 
