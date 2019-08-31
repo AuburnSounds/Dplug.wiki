@@ -1,7 +1,7 @@
 **Step 1**
 
 Install Xcode 10 or later.
-
+Update your Dplug and use a `dplug-build` built from Dplug v9.0.2 or later. 
 
 **Step 2** (for AAX support)
 
