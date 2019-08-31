@@ -13,7 +13,3 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - (late 2019) Optional VST2 chunks
 
 => https://github.com/AuburnSounds/Dplug/issues/96
-
-- Notarization
-
-=> https://github.com/AuburnSounds/Dplug/issues/358
