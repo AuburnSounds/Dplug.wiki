@@ -47,12 +47,13 @@ Password for PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT). **Can be the
 
 # Mac installer
 
+See also the [Notarization Guide](../Notarization-Guide) for information about mandatory notarization.
+
 ## Functionality of Mac installer
 
-- on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts that are built into `builds/temp`) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
+- on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
-- `dplug-build` will create an intermediate `.pkg` for each non-temp build, those cannot be distributed: they lack a licence and a background file.
-- 32-bit/64-bit/UniversalBinary should be suported, though it hasn't been tested extensively for 32-bit and Universal Binaries.
+- `dplug-build` will create an intermediate `.pkg` for each build, those cannot be distributed: they lack a licence and a background file.
 - bundle, intermediate `.pkg` and final `.pkg` all get codesigned with `codesign`, `pkbbuild` and `productbuild` respectively.
 
 
@@ -80,9 +81,9 @@ Password for PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT). **Can be the
 A dplug-build invocation for a final installer could simply be:
 
 ```
-$ dplug-build -c AU-FULL -c VST-FULL -c VST3-FULL --final --installer
+$ dplug-build -c AU-FULL -c VST-FULL -c VST3-FULL --final --installer --notarize
 ```
 
-This command-line will build an optimized 64-bit distributable plug-in for all the configurations in that same command-line.
+This command-line will build an optimized 64-bit distributable plug-in for all the configurations in that same command-line, and will notarize the result.
 
 The recommended way to distribute this `.pkg` file is either direct download or bundling them in a ZIP file, which doesn't have to be signed itself. GateKeeper may still warn about the developer being unregistered for the first downloads: the exact mechanics is opaque.
