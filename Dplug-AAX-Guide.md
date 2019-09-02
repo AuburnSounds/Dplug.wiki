@@ -90,9 +90,21 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
   
 - Fills the `pace.json` keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins. `dplug-build` will assist you making this file.
 
-- Because getting certified is long, on Windows you can create a self-signed certificate with the SSL.com manager software.
+  Put this into `pace.json`:
+  ```json
+  {
+      "iLokAccount": "enter here your iLok account",
+      "iLokPassword": "enter here your iLok password, or !PROMPT",
+      "keyFile-windows": "enter here your certificate .pfx file",
+      "keyPassword-windows": "enter here your certificate private key password, or !PROMPT",
+      "developerIdentity-osx": "enter here your Apple Dev ID for Mac, such as \"H7DW761TY2\" (use your own)",
+      "wrapConfigGUID": "enter here the desired PACE Central wrap configuration GUID"
+  }
+  ```
 
-- Important: Again, to release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
+- Because getting certified is long, on Windows you can create a self-signed **temporary** certificate with the SSL.com manager software. Don't use it for final builds.
+
+- **Important:** Again, to release plugins made with `dplug-aax`, you must be authorized by Avid to release AAX plugins.
 
 _This step is largely outside the domain of Dplug._
 
