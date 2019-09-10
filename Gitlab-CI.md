@@ -107,7 +107,7 @@ There is an excellent guide [here](https://dennisnotes.com/note/20180614-ubuntu-
 
 Fortunately USB passthrough for windows using Virtual Machine Manager is much simpler than the MacOS method.  Open the settings for the Windows VM, and choose to add a USB Device, and select your ILok from the list.  Not that you will want to make sure it is on a different PCI bus than the one being used for MacOS, otherwise you will not be able to build AAX on both VMs simultaneously.
 
-# Using gitlab.com shared runner
+# Using Gitlab shared runner
 
 Here is an example that uses ldc docker image and sets up dplug-build tool on gitlab shared linux runner.
 
