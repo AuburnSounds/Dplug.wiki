@@ -28,7 +28,7 @@ variables:
 
 # Trigger on new commit or tag. By default tags aren't built
 trigger:
-- *
+- '*'
 - refs/tags/v*
 
 # Nightly builds
