@@ -106,3 +106,30 @@ There is an excellent guide [here](https://dennisnotes.com/note/20180614-ubuntu-
 ### AAX Requirements
 
 Fortunately USB passthrough for windows using Virtual Machine Manager is much simpler than the MacOS method.  Open the settings for the Windows VM, and choose to add a USB Device, and select your ILok from the list.  Not that you will want to make sure it is on a different PCI bus than the one being used for MacOS, otherwise you will not be able to build AAX on both VMs simultaneously.
+
+# Using gitlab.com shared runner
+
+Here is an example that uses ldc docker image and sets up dplug-build tool on gitlab shared linux runner.
+
+```yml
+variables:
+  GIT_SUBMODULE_STRATEGY: recursive
+
+stages:
+  - build
+
+build linux:
+  image: dlang2/ldc-ubuntu
+  stage: build
+  tags:
+    - linux
+  script:
+    - apt-get update && apt-get -y upgrade && apt-get install -y git libx11-dev
+    - git clone --depth 1 https://github.com/AuburnSounds/Dplug ../dplug
+    - cd ../dplug/tools/dplug-build
+    - dub build
+    - ln -sf $(pwd)/dplug-build /usr/bin/dplug-build 
+    - cd $CI_PROJECT_DIR
+    - export VST2_SDK="$CI_PROJECT_DIR/VST2_SDK"
+    - dplug-build -c VST -c VST3 -c LV2 --installer --final
+```
