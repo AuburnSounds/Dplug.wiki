@@ -102,6 +102,7 @@ jobs:
     
     # This task uploads the builds directory that contains all artifacts produced by dplug-build
     # You may need to repeat this for each plugin that you build
+    # Pattern matching is not supported here
     - upload: $(System.DefaultWorkingDirectory)/builds/
       artifact: linux64
       
@@ -170,7 +171,6 @@ jobs:
         dplug-build -a x86_64 -c VST -c VST3 -c LV2 --installer --final
       displayName: Build
 
-    # 
     - upload: $(System.DefaultWorkingDirectory)/builds/
       artifact: win64
 ```
