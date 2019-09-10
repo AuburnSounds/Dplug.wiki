@@ -196,3 +196,7 @@ If your repository is private you may include those files directly in your repos
 * [Variables](https://docs.microsoft.com/en-us/azure/devops/pipelines/process/variables)
 * [Publishing artifacts](https://docs.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)
 * [Build pipeline triggers](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/triggers)
+
+# D projects using Azure pipelines
+
+* [LDC](https://github.com/ldc-developers/ldc)
