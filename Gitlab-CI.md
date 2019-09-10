@@ -1,6 +1,4 @@
-# Continous Integration
-
-This guide currently covers CI with the following methods.  Feel free to add your own methods or improvements as you see fit.
+This guide currently covers Continuous Integration with Gitlab.  Feel free to add your own methods or improvements as you see fit.
 
 - gitlab-runner
 
