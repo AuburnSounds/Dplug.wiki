@@ -8,7 +8,7 @@ In **major** version changes you can do anything, but MUST:
 - update `pluginUniqueID` in `plugin.json`
 - update `pluginName` in `plugin.json` to avoid overwriting previous version files on install (this is the public name of the plugin major, for example `"Destructatorizer 4"`).
 
-You can change anything in your plugin now, it's considered a separate plug-in by hosts, and can coexist with previous versions.
+You can change anything in your plugin now, it's considered a separate plug-in by hosts, and can coexist with previous versions. Major version are the good time to consider moving out of legacy [options](Options), since save compatibility will be broken anyway.
 
 ## Releasing a minor version (version major.MINOR.patch)
 
