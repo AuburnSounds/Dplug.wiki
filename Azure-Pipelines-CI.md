@@ -188,3 +188,11 @@ If your repository is private you may include those files directly in your repos
 1. Add `aeffect.h` and `aeffectx.h` files
 1. Uncomment `download of secure files` tasks in the `azure-pipelines.yml` file
 1. On first run notification will pop up, you need to grant pipeline the access to secure files
+
+# Extra links
+
+* [List of available OSes](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/hosted)
+* [Secure files](https://docs.microsoft.com/en-us/azure/devops/pipelines/library/secure-files)
+* [Variables](https://docs.microsoft.com/en-us/azure/devops/pipelines/process/variables)
+* [Publishing artifacts](https://docs.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)
+* [Build pipeline triggers](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/triggers)
