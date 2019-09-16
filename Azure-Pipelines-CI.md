@@ -183,6 +183,7 @@ If your repository is private you may include those files directly in your repos
 1. Click `Library`
 1. Click `Secure files`
 1. Add `aeffect.h` and `aeffectx.h` files
+1. In Pipeline permissions, check the "Authorize for use in all pipelines"
 1. Uncomment `download of secure files` tasks in the `azure-pipelines.yml` file
 1. On first run notification will pop up, you need to grant pipeline the access to secure files
 
