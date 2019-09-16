@@ -1,18 +1,16 @@
 This is step-by-step guide on how to setup Azure Pipelines Continuous Integration for building Dplug-based plugins.
 
-1. Add an empty `azure-pipelines.yml` to your repository. Commit and push.
+1. Add an `azure-pipelines.yml` to your repository. Commit and push. Follow the [template below](#creating-azure-pipelinesyml-file) to fill it.
 2. Register Azure DevOps account [here](https://azure.microsoft.com/en-us/services/devops/).
 3. Click `New project` in the Azure DevOps dashboard. Optionally make project public if you want people to access the builds.
-5. Here is a good time to add `aeffect.h` and `aeffectx.h` as secure files. [Below](#uploading-aeffecth-and-aeffectxh-as-secure-files)
+5. Here is a good time to add `aeffect.h` and `aeffectx.h` as secure files. [See below](#uploading-aeffecth-and-aeffectxh-as-secure-files).
 6. Click `Pipelines` in the left panel and click `Create Pipeline`
 7. Select `Github (YAML)` or `Bitbucket (YAML)` and fill the repositery information.
 8. Press `Confirm password` and then `Approve and Install` to give Azure Pipelines access to your repository.
 9. Click `Starter pipeline` to create new file in your repository. UI will prompt you to commit it to your repository as the last step. This will create and commit `azure-pipelines.yml` file in the root of the repository.
 Alternatively select `Existing Azure Pipelines YAML file` and choose already committed file in your repository. This way you can choose the filename and path.
 10. To access build artifacts click the build and the `Artifacts` column on the right
-
-1. Follow the template [below](Creating-azure-pipelinesyml-file) to fill the file
-1. Press `Save and Run` to finish the setup
+1. Press `Save and Run` to finish the setup.
 
 # Creating azure-pipelines.yml file
 
