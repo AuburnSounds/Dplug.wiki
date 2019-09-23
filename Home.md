@@ -30,6 +30,8 @@ Welcome to the Dplug Wiki!
 
 - [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins._
 
+- [Dplug LV2 Guide](Dplug-LV2-Guide) _If you want to make LV2 plug-ins._
+
 - [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) DSP knowledge._
 
 - [Dplug Save Compatibility](Dplug-Save-Compatibility) _What you need to know when releasing a new version of a plug-in._
