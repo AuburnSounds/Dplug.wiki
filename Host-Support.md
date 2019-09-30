@@ -16,6 +16,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Magix Music Maker 27+
 - Open Broadcaster Software
 - PreSonus Studio One 3+
+- Qtractor 
 - Renoise 3.1.0
 - Rogue Amoeba Audio Hijack 3.5.6+
 - Sony ACID Pro 7.0e
