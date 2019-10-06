@@ -45,4 +45,4 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **Introduced in:** Dplug v9
 
-**What is breaking?**: AU wont check if kAudioUnitParameterFlag_IsHighResolution flag changed, so all existing automation will break.
+**What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so all existing automation will break.
