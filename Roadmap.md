@@ -6,9 +6,10 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2019
 
-- macOS Catalina
-
-=> https://github.com/AuburnSounds/Dplug/issues/372
+- Fixing Linux issues
+=> https://github.com/AuburnSounds/Dplug/issues/398
+=> https://github.com/AuburnSounds/Dplug/issues/399
+=> https://github.com/AuburnSounds/Dplug/issues/401
 
 - (late 2019) Optional VST2 chunks
 
