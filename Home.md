@@ -5,6 +5,8 @@ Welcome to the Dplug Wiki!
 
 - [Roadmap](Roadmap) _The list of future changes to Dplug._
 
+- [Bug Bounty Program](Bug Bounty Program) _Get paid to work on Dplug._
+
 - [Options](Options) _Updated list of future and legacy configurations options_.
 
 
