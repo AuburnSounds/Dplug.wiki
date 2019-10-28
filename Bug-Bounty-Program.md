@@ -24,3 +24,4 @@ _What may or may not follow is a private arrangement between the sponsor(s) of a
 | AU `vendorUniqueID` check  |         #396 | @MrSmith33  | Auburn Sounds | $40   | Pending   |
 | NSIS Windows Installer     |         #360 | @abaga129   | Auburn Sounds | $1000 | Completed |
 
+_Before publicizing this information, make sure both the Sponsor and Freelancer agree on disclosure._
