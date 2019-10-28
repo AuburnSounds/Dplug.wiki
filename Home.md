@@ -30,6 +30,8 @@ Welcome to the Dplug Wiki!
 
 - [Dplug VST3 Guide](Dplug-VST3-Guide) _If you want to make VST3 plug-ins._
 
+- [Dplug AU Guide](Dplug-AU-Guide) _If you want to make Audio Unit plug-ins._
+
 - [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins._
 
 - [Dplug LV2 Guide](Dplug-LV2-Guide) _If you want to make LV2 plug-ins._
