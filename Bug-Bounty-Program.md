@@ -1,18 +1,19 @@
 ## Open bug-bounties
 
-Plug-in vendors can sponsor Dplug work by announcing public bounties on this page. This is a private arrangement between the sponsor(s) of a bounty and an available Dplug freelancer.
+Plug-in vendors can sponsor Dplug work by announcing public bounties on this page. 
 
-| Label | Issue Number | Freelancer | Sponsor | Price |
-|-------|--------------|------------|---------|-------|
+| Label | Issue Number | Sponsor | Proposed price |
+|-------|--------------|---------|----------------|
 
-_Insert your offer here. The Sponsor is hereby making public its willingness to pay work._
+_Insert your offer here. The Sponsor is hereby making public its willingness to pay for work on that Issue._
+_What may or may not follow is a private arrangement between the sponsor(s) of a bounty and an available freelancer._
 
 ## Assigned bug-bounties
 
 ## Done bug-bounties
 
 
-|           Label            | Issue Number | Freelancer  |    Sponsor    | Price | Payment?  |
+|           Label            | Issue Number | Freelancer (Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
 | `StackAllocator`           |         #394 | @MrSmith33  | Auburn Sounds | $100  | Pending   |
 | RANSAC Normals             |         #155 | @MrSmith33  | Auburn Sounds | $250  | Pending   |
