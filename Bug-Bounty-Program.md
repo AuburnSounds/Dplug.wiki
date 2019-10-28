@@ -15,12 +15,12 @@ _What may or may not follow is a private arrangement between the sponsor(s) of a
 
 |           Label            | Issue Number | Freelancer (Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
-| `StackAllocator`           |         #394 | @MrSmith33  | Auburn Sounds | $100  | Pending   |
-| RANSAC Normals             |         #155 | @MrSmith33  | Auburn Sounds | $250  | Pending   |
-| Non-automatable parameters |         #363 | @MrSmith33  | Auburn Sounds | $120  | Pending   |
-| Cleaner Azure output       |         #388 | @MrSmith33  | Auburn Sounds | $40   | Pending   |
-| Logic AU High Res Params   |         #308 | @MrSmith33  | Auburn Sounds | $60   | Pending   |
-| AU `vendorUniqueID` check  |         #396 | @MrSmith33  | Auburn Sounds | $40   | Pending   |
-| NSIS Windows Installer     |         #360 | @abaga129   | Auburn Sounds | $1000 | Completed |
+| `StackAllocator`           |         [#394](https://github.com/AuburnSounds/Dplug/issues/394) | @MrSmith33  | Auburn Sounds | $100  | Pending   |
+| RANSAC Normals             |         [#155](https://github.com/AuburnSounds/Dplug/issues/155) | @MrSmith33  | Auburn Sounds | $250  | Pending   |
+| Non-automatable parameters |         [#363](https://github.com/AuburnSounds/Dplug/issues/363) | @MrSmith33  | Auburn Sounds | $120  | Pending   |
+| Cleaner Azure output       |         [#388](https://github.com/AuburnSounds/Dplug/issues/388) | @MrSmith33  | Auburn Sounds | $40   | Pending   |
+| Logic AU High Res Params   |         [#308](https://github.com/AuburnSounds/Dplug/issues/308) | @MrSmith33  | Auburn Sounds | $60   | Pending   |
+| AU `vendorUniqueID` check  |         [#396](https://github.com/AuburnSounds/Dplug/issues/396) | @MrSmith33  | Auburn Sounds | $40   | Pending   |
+| NSIS Windows Installer     |         [#360](https://github.com/AuburnSounds/Dplug/issues/360) | @abaga129   | Auburn Sounds | $1000 | Completed |
 
 _Before publicizing this information, make sure both the Sponsor and Freelancer agree on disclosure._
