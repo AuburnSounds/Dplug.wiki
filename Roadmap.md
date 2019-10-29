@@ -14,6 +14,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/401
 
-- (late 2019) Optional VST2 chunks
+- Side-chaining 
 
-=> https://github.com/AuburnSounds/Dplug/issues/96
+=> https://github.com/AuburnSounds/Dplug/issues/113
+
+=> https://github.com/AuburnSounds/Dplug/issues/186
