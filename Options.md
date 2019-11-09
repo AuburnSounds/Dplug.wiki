@@ -46,3 +46,14 @@ Configuration options are created as a last resort strategy. **Every configurati
 **Introduced in:** Dplug v9
 
 **What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so all existing automation will break.
+
+
+## `PBRNormals`
+
+**Name:** `futurePBRNormals` or `legacyPBRNormals`
+
+**Goal:** `PBRNormals` enables a more accurate normal algorithm for PBR plug-ins, that use a modified RANSAC algorithm. This algorithm test 24 possible planes and weigth them depending on the number of neighbours they contain. To get the same performance, it's highly advised to have flat areas: there is an early exit if all neighbours of a pixel fall under the same plane.
+
+**Introduced in:** Dplug v9
+
+**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed.
