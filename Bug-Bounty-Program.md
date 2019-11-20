@@ -5,6 +5,7 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 | Label | Issue Number | Sponsor | Proposed price |
 |-|-|-|-|
 | JPEG loader crashes on reload | [#370](https://github.com/AuburnSounds/Dplug/issues/370) | Auburn Sounds | $80 |
+| Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings | $80 |
 
 _Insert your offer here. The Sponsor is hereby making public its willingness to pay for work on that Issue._
 _What may or may not follow is a private arrangement between the sponsor(s) of a bounty and an available freelancer._
