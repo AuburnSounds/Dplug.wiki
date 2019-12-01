@@ -20,6 +20,8 @@ Welcome to the Dplug Wiki!
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
+- [5 Tips for Customizing Your Dplug Plug-In UI Style](5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style) _The 5th will surprise you._
+
 - [Making a PBR UI](Making-a-PBR-UI) _If you want to make a PBR UI._
 
 - [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer._
