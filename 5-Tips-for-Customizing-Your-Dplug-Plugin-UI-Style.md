@@ -4,6 +4,15 @@ How do you avoid looking like Auburn Sounds, original author of this plug-in fra
 
 It turns out starting with Dplug v9.1 your plug-in can look however you want them to be.
 
+## Tip #0: Custom Knobs
+**Difficulty: intermediate**
+
+Use `UIImageKnob` to get a PBR textured Knob.
+
+You can find an example of such a knob in `examples/distort`.
+
+![](https://raw.githubusercontent.com/AuburnSounds/Dplug/master/examples/distort/gfx/imageknob.png)
+
 
 ## Tip #1: Color correction
 
