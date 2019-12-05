@@ -57,3 +57,14 @@ Configuration options are created as a last resort strategy. **Every configurati
 **Introduced in:** Dplug v9
 
 **What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed.
+
+
+## `BlinnPhong`
+
+**Name:** `futureBlinnPhong` or `legacyBlinnPhong`
+
+**Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Bliin-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
+
+**Introduced in:** Dplug v9
+
+**What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
