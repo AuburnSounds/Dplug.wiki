@@ -6,7 +6,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 |-|-|-|-|
 | JPEG loader crashes on reload | [#370](https://github.com/AuburnSounds/Dplug/issues/370) | Auburn Sounds | $80 |
 | Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings | $80 |
-| Fix detection of VST3 by Bitwig on Linux | [#397](https://github.com/AuburnSounds/Dplug/issues/397) | Auburn Sounds | $60 |
 
 
 _Insert your offer here. The Sponsor is hereby making public its willingness to pay for work on that Issue._
