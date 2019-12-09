@@ -61,7 +61,7 @@ void initializeCompositorForMyBrand(PBRCompositor comp, float globalLightFactor 
 `dplug:flat-widgets` contains a collection of widgets that only live in the Raw layer, and only write to a RGBA buffer. 
 
 Widgets that live in Raw are also useful as final graphic passes that operates on 8-bit RGBA.
-A `UIELement` can also draw to both PBR and Raw layers, i fyou want some kind of hybrid.
+A `UIELement` can also draw to both PBR and Raw layers, if you want some kind of hybrid.
 
 
 ## Tip #4: Making your own compositor
