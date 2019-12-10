@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v9.1 (1st Dec 2019)
+- Dplug v9.1 (1st Dec 2019) _Recommended version is >= v9.1.5_
   * The default Compositor can now be replaced by a custom one, see [5 Tips for Customizing Your Dplug Plug-In UI Style](https://github.com/AuburnSounds/Dplug/wiki/5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style).
   * Faster PBRCompositor performance (-26% CPU usage and less thread launching), first UI opening is 10% quicker
   * Fixed Linux compatibility a version above or equal to v9.1.0 is recommended.
