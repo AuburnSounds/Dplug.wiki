@@ -14,6 +14,7 @@ Dplug-powered plug-ins are known to work in the following hosts:
 - Image-Line FL Studio 12+
 - MOTU Digital Performer 9.5+
 - Magix Music Maker 27+
+- Mixbus32c
 - Open Broadcaster Software
 - PreSonus Studio One 3+
 - Qtractor 
