@@ -17,7 +17,7 @@ Put this line in your `dub.json` top-level:
 ```
 to get the new behaviour for mouse-over.
 
-Configuration options are created as a last resort strategy. **Every configuration option is breaking**, they exist to let you upgrade behaviour at your own pace, or to avoid breaking plug-in user sessions. This page is the reference to know what they are if whether you want them.
+Configuration options are created as a last resort strategy. **Every configuration option is breaking**, they exist to let you upgrade behaviour at your own pace, or to avoid breaking plug-in user sessions. This page is the reference to know what they are and if you need to take action.
 
 
 
