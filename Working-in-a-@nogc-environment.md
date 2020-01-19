@@ -130,7 +130,7 @@ Note that template functions have their attributes inferred most of the time: ht
 ## CTFE
 An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use every feature using the GC: `new`, heap closures, array literals, GC slices, etc.
 
-Quite ironically, compile-time code don't have the restrictions discussed in this very article.
+Quite ironically, compile-time code doesn't have the restrictions discussed in this very article. It might well be easier to parse something at compile-time than runtime in Dplug!
 
 Another exception is host applications - using `dplug:host` - will have the runtime enabled.
 
