@@ -11,3 +11,9 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 => https://github.com/AuburnSounds/Dplug/issues/113
 
 => https://github.com/AuburnSounds/Dplug/issues/186
+
+- Chunkable State like in DISTROH, always-on VST2 chunks
+
+=> https://github.com/AuburnSounds/Dplug/issues/352
+
+=> https://github.com/AuburnSounds/Dplug/issues/96
