@@ -56,7 +56,7 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **Introduced in:** Dplug v9
 
-**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed.
+**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed. Enable the use of rotating depth textures in PBR.
 
 
 ## `BlinnPhong`
