@@ -1,4 +1,4 @@
-_In this tutorial, we'll see how to build the Dplug. example plug-ins. We'll make a VST3, Audio Unit or a LV2 plug-in with `dplug-build`._
+_In this tutorial, we'll see how to build the Dplug example plug-ins. We'll make a VST3, Audio Unit or a LV2 plug-in with `dplug-build`, the Dplug build tool._
 
 ### Step 1: Installing a D language environment
 
@@ -8,7 +8,9 @@ http://rainers.github.io/visuald/visuald/StartPage.html
 At the end of this process, you should have the `dub` tool and a D compiler (preferably LDC, but DMD will work too).
 
 ```sh
-$ dub --version
+$ dub --version    # the DUB D language package manager
+$ dmd --version    # the DMD compiler
+$ ldc2 --version   # the LDC compiler
 ```
 
 ### Step 2: Clone The Repository
