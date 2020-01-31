@@ -139,9 +139,9 @@ $ dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
 From there, you just have to mimick the structure of existing Dplug example to create your own plug-ins.
 Be sure to edit the content of `plugin.json` to avoid unique ID conflicts!
 
-## Individual guides for all formats
+### Individual guides for all formats
 
-Making plug-ins is inextricably tied with the legal requirements of signing SDK licences and agreements. **Do not skip that step if you want to make plug-ins for a living. We recommend that you comply with your local laws.**
+Making plug-ins is inextricably tied with the legal requirements of signing SDK licences and agreements. **Do not skip that step. We warmly recommend that you comply with your local laws.**
 
 - [Dplug VST2 Guide](Dplug-VST2-Guide)
 - [Dplug VST3 Guide](Dplug-VST3-Guide)
