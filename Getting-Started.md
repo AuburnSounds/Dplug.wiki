@@ -101,8 +101,11 @@ It is recommended to put `dplug-build` in your `PATH`.
 Go to the ClipIt or the Distort example directory from the fictional company Witty Audio.
 
 ```shell
-$ cd Dplug/examples/clipit     # a clipper distortion using the `dplug:flat-widgets` set of widgets 
-$ cd Dplug/examples/distort    # a tanh distortion using the `dplug:pbr-widgets` set of widgets
+# a clipper distortion using the `dplug:flat-widgets` set of widgets
+$ cd Dplug/examples/clipit
+
+# a tanh distortion using the `dplug:pbr-widgets` set of widgets
+$ cd Dplug/examples/distort    
 ```
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
@@ -137,6 +140,15 @@ From there, you just have to mimick the structure of existing Dplug example to c
 Be sure to edit the content of `plugin.json` to avoid unique ID conflicts!
 
 ## Individual guides for all formats
+
+Making plug-ins is inextricably tied with the legal requirements of signing SDK licences and agreements. **Do not skip that step if you want to make plug-ins for a living. We recommend that you comply with your local laws.**
+
+- [Dplug VST2 Guide](Dplug-VST2-Guide)
+- [Dplug VST3 Guide](Dplug-VST3-Guide)
+- [Dplug AU Guide](Dplug-AU-Guide)
+- [Dplug LV2 Guide](Dplug-LV2-Guide)
+- [Dplug AAX Guide](Dplug-AAX-Guide)
+
 
 
 ### Building VST 2.4 plug-ins
