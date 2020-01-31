@@ -172,11 +172,6 @@ Use the following command to build a VST 2.4 without `dplug-build`:
 $ dub -c VST    # choose the "VST" configuration with -c or --config
 ```
 
-Use the following command to build a VST 2.4 without `dplug-build`:
-```shell
-$ dub -c VST    # choose the "VST" configuration with -c or --config
-```
-
 **Limitations:**
 - Note that on macOS, a barebones VST2 plug-in will not be usable by hosts except REAPER.
 - A barebones VST3 plug-in is not usable in VST3 hosts and has to be renamed to `.vst3` first, and eventually put into the right system VST3 directory.
