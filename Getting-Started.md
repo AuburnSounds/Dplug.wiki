@@ -14,10 +14,9 @@ _In this tutorial, we'll see:_
 
 ![Dplug logo](https://dplug.org/d.png)
 
-Install a D langage compiler. A good starting point is the VisualD installer:
-http://rainers.github.io/visuald/visuald/StartPage.html
+Install a D langage compiler. A good starting point is the [VisualD installer](http://rainers.github.io/visuald/visuald/StartPage.html) that bundles everything needed for D.
 
-Alternatively:r
+Alternatively:
 - [Get DUB separately](https://code.dlang.org/download)
 - [Get DMD  separately](https://dlang.org/download.html#dmd)
 - [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
@@ -38,6 +37,8 @@ A large majority of D programs can be built simply using:
 ```shell
 $ dub
 ```
+
+That's it! Welcome to D.
 
 
 ***
@@ -118,8 +119,7 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 - `gfx` (images used by the gui)
 - `fonts` (font used by the gui)
 
-
-From then you just use `dplug-build` to build plug-ins:
+**Build the example** with the `dplug-build` command-line:
 ```shell
 $ dplug-build -c VST3                    # build a VST3 plug-in with the default bitness
 $ dplug-build -c AU                      # build an AU plug-in with the default bitness (64-bit on macOS)
