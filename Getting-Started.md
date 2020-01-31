@@ -1,28 +1,54 @@
 _In this tutorial, we'll see how to build the Dplug example plug-ins. We'll make a VST3, Audio Unit or a LV2 plug-in with `dplug-build`, the Dplug build tool._
 
-### Step 1: Installing a D language environment
+### Step 1: Install a D language environment
+
+![](https://dplug.org/d.png)
 
 Install a D langage compiler. A good starting point is the VisualD installer:
 http://rainers.github.io/visuald/visuald/StartPage.html
 
-At the end of this process, you should have the `dub` tool and a D compiler (preferably LDC, but DMD will work too).
+Alternatively:
+- [Get DUB separately](https://code.dlang.org/download)
+- [Get DMD  separately](https://dlang.org/download.html#dmd)
+- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
 
-```sh
+
+At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
+
+```shell
 $ dub --version    # the DUB D language package manager
 $ dmd --version    # the DMD compiler
 $ ldc2 --version   # the LDC compiler
 ```
+LDC is recommended compiler for all final builds.
+DMD can be used in development to get faster build times.
 
-### Step 2: Clone The Repository
-First, make a local copy of the `Dplug` repository
 
+### Step 2: Clone the Dplug repository
+
+First, make a local copy of the `Dplug` repository:
 ```shell
-git clone https://github.com/AuburnSounds/Dplug.git Dplug
+$ git clone https://github.com/AuburnSounds/Dplug.git Dplug
+$ cd Dplug
 ```
 
-Open the `Dplug/` directory and navigate to an example like `examples/distort` or `examples/clipit`.
+### Step 3: Build the `dplug-build` tool
 
-When making a new plug-in it is recommended to start from a Dplug example.
+Build the `dplug-build` tool, which is necessary to bundle plug-ins into the correct structure.
+```shell
+$ cd Dplug/tools/dplug-build
+$ dub
+```
+
+Once `dplug-build` is in your `PATH, you can examinate the available possibilities with:
+```shell
+$ dplug-build --help
+```
+
+
+### Step 3: Clone the Dplug repository
+Open the `Dplug/` directory and navigate to an example plug-in like `examples/distort` or `examples/clipit`.
+(When making a new plug-in it is recommended to imitate a Dplug example).
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
 
@@ -49,12 +75,7 @@ _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK
 
 ### Windows
 
-To build the plugin you will need DUB, and either dmd or ldc installed on your system.
-- [DUB](https://code.dlang.org/download)
-- [dmd](https://dlang.org/download.html#dmd)
-- [ldc](https://github.com/ldc-developers/ldc/releases)
 
-Note that both dmd and ldc come with their own copy of the `dub` utility. You should be able to use either one.
  
 Open a terminal in the same directory as `distort.d` and type `dub --compiler=dmd` or `dub --compiler=ldc2`
 
