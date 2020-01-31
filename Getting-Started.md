@@ -180,9 +180,7 @@ $ dub -c VST    # choose the "VST" configuration with -c or --config
 **Limitations:**
 - Note that on macOS, a barebones VST2 plug-in will not be usable by hosts except REAPER.
 - A barebones VST3 plug-in is not usable in VST3 hosts and has to be renamed to `.vst3` first, and eventually put into the right system VST3 directory.
-- A barebones LV2 plug-in is not usable in LV2 hosts.
-- A barebones Audio Unit plug-in is not usable in AU hosts.
-- A barebones Audio Unit plug-in is not usable in AU hosts.
+- A barebones LV2, AU or AAX plug-in is not usable in hosts.
 
 If the build is successful, it will generate a new file in the current directory (as opposed to the `builds/` directory that `dplug-build` would use.
 
