@@ -1,7 +1,3 @@
-
-***
-
-
 _In this tutorial, we'll see:_
 - _how to install a D environment,_
 - _how to build a D program,_
