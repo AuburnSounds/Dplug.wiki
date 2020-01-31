@@ -3,10 +3,10 @@
 
 
 _In this tutorial, we'll see:_
-- _how to install a D environment_
-- _how to build a D program_
-- _how to build the `dplug-build` tool and its purpose_
-- _how to build the Dplug example plug-ins. We'll build an existing VST3, Audio Unit and/or LV2 plug-in._
+- _how to install a D environment,_
+- _how to build a D program,_
+- _how to build the `dplug-build` tool and its purpose,_
+- _how to build the Dplug examples. We'll build a VST3, Audio Unit and/or LV2 plug-in._
 
 
 ***
@@ -43,6 +43,10 @@ A large majority of D programs can be built simply using:
 $ dub
 ```
 
+
+***
+
+
 ### Step 2: Clone the Dplug repository
 
 ![](https://dplug.org/logo.png)
@@ -55,24 +59,45 @@ $ cd Dplug
 
 - Link: [Dplug Github](https://github.com/AuburnSounds/Dplug)
 
+
+***
+
+
 ### Step 3: Build the `dplug-build` tool
 
 Build the `dplug-build` tool, which is necessary to bundle plug-ins into the correct structure.
 ```shell
 $ cd Dplug/tools/dplug-build
+```
+
+From there you can simply build it using:
+```shell
 $ dub
 ```
 
-Once `dplug-build` is in your `PATH`, you can examinate the available possibilities with:
+Once `dplug-build` is built, you can examinate the available possibilities with:
 ```shell
 $ dplug-build --help
 ```
 
-`dplug-build` is necessary for several reasons:
-  - `dplug-build` will give to your plug-ins the required structure, which is necessary for most combinations of plugin format and OS (One notable exception to this is VST2.4 plug-ins on Windows: those can be built using DUB directly, or VisualD).
-  - `dplug-build` can build plug-ins in different _DUB configurations_ and bitness in the command-line run, and bundle them together in an installer
-  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats.
+**Put it in your PATH.**
 
+It is recommended to put `dplug-build` in your `PATH`. 
+- On Windows, copy `dplug-build.exe` to a directory that is in your `PATH` environment variable.
+- On macOS, you can use the following command:
+  ```
+  sudo ln -s /my/path/to/Dplug/tools/dplug-build/dplug-build /usr/local/bin/dplug-build`
+  ```
+
+> **Why another build tool?**
+>  - `dplug-build` will give to your plug-ins the required structure, necessary for most combinations of plugin format and OS.
+>  - `dplug-build` can build plug-ins in different _DUB configurations_ and bitness in the command-line run, and bundle them together in an installer.
+>  - `dplug-build` manages code signing and notarization, which is now mandatory for software distribution.
+>  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats.
+
+
+
+***
 
 
 ### Step 4: Examine and build an example plug-in
@@ -86,12 +111,25 @@ $ cd Dplug/examples/distort    # a tanh distortion using the `dplug:pbr-widgets`
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
 
-- `main.d` (audio processing, parameters)
+**Structure:**
+- `main.d` (audio processing, parameters, I/O)
 - `gui.d` (UI code)
-- `dub.json` (configuration file for DUB)
-- `plugin.json` (contains `pluginInfo` that is parsed during compilation)
+- `dub.json` (configuration file for `dub`, also read by `dplug-build`)
+- `plugin.json` (contains `pluginInfo` that is used by both `dplug-build` and Dplug during compile-time)
 - `gfx` (images used by the gui)
 - `fonts` (font used by the gui)
+
+
+From then you just use `dplug-build` to build plug-ins:
+```shell
+$ dplug-build -c VST3                    # build a VST3 plug-in with the default bitness
+$ dplug-build -c AU                      # build an AU plug-in with the default bitness (64-bit on macOS)
+$ dplug-build -c LV2                     # build a LV2 plug-in with the default bitness
+$ dplug-build -c VST3 -a x86             # build a 32-bit VST3 plug-in
+$ dplug-build -c VST3 -a x86_64          # build a 64-bit VST3 plug-in
+$ dplug-build -c VST3 -a x86_64 --final  # build an optimized 64-bit VST3 plug-in
+$ dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
+```
 
 
 ***
@@ -99,21 +137,27 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 
 ## Going further
 
+From there, you just have to mimick the structure of existing Dplug example to create your own plug-ins.
+Be sure to edit the content of `plugin.json` to avoid unique ID conflicts!
+
+## Individual guides for all formats
 
 
-## Getting the VST SDK
+### Building VST 2.4 plug-ins
 
-In order to build VST2 plug-ins with Dplug, you need to setup the VST SDK on your machine.
+In order to build VST2 plug-ins with Dplug, you need to setup the VST2 SDK on your machine.
 https://www.steinberg.net/en/company/developers.html
 
-Point a `VST2_SDK` environment variable to the matching VST2_SDK directory in the SDK.
+**However this VST2 SDK is generally not available anymore and we cannot do anything about it.**
+
+If you happen to have one, point a `VST2_SDK` environment variable to the matching VST2_SDK directory in the SDK.
 
 _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK/VST2_SDK`
 
 **If you were to distribute VST2 plug-ins, be aware that you need an agreement with Steinberg.**
 
 
-## Building a VST 2.4 without `dplug-build` for ease of development
+## Building without `dplug-build` for ease of development
 
 Use the following command to build a VST 2.4 without `dplug-build`:
 ```shell
@@ -132,38 +176,12 @@ $ dub -c VST    # choose the "VST" configuration with -c or --config
 - A barebones Audio Unit plug-in is not usable in AU hosts.
 - A barebones Audio Unit plug-in is not usable in AU hosts.
 
+If the build is successful, it will generate a new file in the current directory (as opposed to the `builds/` directory that `dplug-build` would use.
 
- 
-Open a terminal in the same directory as `distort.d` and type `dub --compiler=dmd` or `dub --compiler=ldc2`
-
-If the build is successful, it will generate a new file called distort.dll in the current directory.
-
-### macOS and Linux
-
-Building on macOS and Linux is slightly more complicated as it requires the use of the included `dplug-build` tool.
-Indeed, the generated `.dylib` binary needs an application bundle in order to work.
-
-Open a terminal in the `tools/dplug-build` directory and type `dub build` to build it with the default compiler.
-
-To put it in your PATH:
-
-```shell
-sudo ln -s /my/path/to/dplug/tools/dplug-build/dplug-build /usr/local/bin/dplug-build
-```
-
-To build the distort example, navigate to the `examples/distort` directory and type `dplug-build`.
-`dplug-build` uses LDC as the default compiler, but you can use `dplug-build --compiler dmd` if you prefer to use DMD.
-
-Type `dplug-build --help` to print the details of available parameters.
-
-
-
-The only case that doesn't require `dplug-build` to build a plug-in is when you're building a VST under Windows (or Linux) with a single configuration, for a single bitness.
 
 ## Troubleshooting
 
-
-### I don't manage to link to the Microsoft C runtime properly
+### "I don't manage to build with LDC"
 
 Use any of the following methods:
 * Run LDC in a 'VS Native/Cross Tools Command Prompt' (LDC checks whether the
