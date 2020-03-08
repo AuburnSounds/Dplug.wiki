@@ -72,6 +72,11 @@ From there you can simply build it using:
 $ dub
 ```
 
+On Linux it is recommended to build `dplug-build` with the LDC compiler.
+```shell
+$ dub --compiler ldc2
+```
+
 Once `dplug-build` is built, you can examinate the available possibilities with:
 ```shell
 $ dplug-build --help
