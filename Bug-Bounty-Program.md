@@ -4,7 +4,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue Number | Sponsor | Proposed price |
 |-|-|-|-|
-| JPEG loader crashes on reload | [#370](https://github.com/AuburnSounds/Dplug/issues/370) | Auburn Sounds | $80 |
 | Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings | $80 |
 
 
