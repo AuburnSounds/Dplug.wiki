@@ -6,14 +6,33 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2020
 
-- Side-chaining 
+- ARM support
 
-=> https://github.com/AuburnSounds/Dplug/issues/113
+=> https://github.com/AuburnSounds/Dplug/issues/458
 
-=> https://github.com/AuburnSounds/Dplug/issues/186
+- AUv3
+
+=> https://github.com/AuburnSounds/Dplug/issues/233
+
+- UI resizing
+
+=> https://github.com/AuburnSounds/Dplug/issues/64
+
+
+- VST2 chunks
+
+=> https://github.com/AuburnSounds/Dplug/issues/96
+
 
 - Chunkable State like in DISTROH, always-on VST2 chunks
 
 => https://github.com/AuburnSounds/Dplug/issues/352
 
-=> https://github.com/AuburnSounds/Dplug/issues/96
+=> https://github.com/AuburnSounds/Dplug/issues/961
+
+
+- Side-chaining (PAUSED)
+
+=> https://github.com/AuburnSounds/Dplug/issues/113
+
+=> https://github.com/AuburnSounds/Dplug/issues/186
