@@ -4,6 +4,12 @@ Welcome to the Dplug Wiki!
 
 - [https://dplug.org](https://dplug.org/) _An overview of what Dplug is, and why use it._
 
+
+## Getting Started
+
+- [Getting Started](Getting-Started) _If you want to build your first plugin using Dplug._
+
+
 ## News
 - [Release-notes](Release-notes) _What happened with Dplug, instructions for upgrading._
 
@@ -17,8 +23,6 @@ Welcome to the Dplug Wiki!
 ## Documentation
 
 - [dplug.dpldocs.info](http://dplug.dpldocs.info/dplug.html) _Online documentation extracted from source code._
-
-- [Getting Started](Getting-Started) _If you want to build your first plugin using Dplug._
 
 - [Debugging-plug-ins](Debugging-plug-ins) _If you want to debug your plug-in._
 
