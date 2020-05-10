@@ -25,7 +25,7 @@ freeSlice(myBuf);
 ```
 
 
-Another handy way to allocate audio buffer is to use `reallocBuffer`. This function also takes an alignment.
+Another even more handy way to allocate `@nogc` arrays is to use `reallocBuffer`. This function also takes an alignment.
 
 _**Example:**_
 ```d
