@@ -4,11 +4,15 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue Number | Sponsor | Proposed price |
 |-|-|-|-|
-| Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings/Auburn Sounds | $80 + $200 |
+| Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings + AS | $80 + $200 |
 | LV2 doesn't report latency | [#469](https://github.com/AuburnSounds/Dplug/issues/469) | Auburn Sounds | $150 |
-| X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $80 |
+| X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $100 |
 | Localized "Program Files" | [#441](https://github.com/AuburnSounds/Dplug/issues/441) | Auburn Sounds | $40 |
 | Reduce binary files on Linux | [#436](https://github.com/AuburnSounds/Dplug/issues/436) | Auburn Sounds | $140 |
+| Measure SetDIBitsToDevice vs BitBlt | [#449](https://github.com/AuburnSounds/Dplug/issues/449) | Auburn Sounds | $70 |
+| Support 32-bit Windows with --installer | [#454](https://github.com/AuburnSounds/Dplug/issues/454) | Auburn Sounds | $300 |
+
+
 
 _Insert your offer here. The Sponsor is hereby making public its willingness to pay for work on that Issue._
 _What may or may not follow is a private arrangement between the sponsor(s) of a bounty and an available freelancer._
