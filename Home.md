@@ -54,6 +54,8 @@ Welcome to the Dplug Wiki!
 
 - [Continuous Integration with GitLab](Gitlab-CI) _More advanced CI, covering AAX and macOS._
 
+- [Plug-in Launch Checklist](Plug-in-launch-checklist) _What to do before a release._
+
 
 ## Technical
 
