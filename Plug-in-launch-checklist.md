@@ -1,6 +1,6 @@
 # Pre-launch list
 
-There are many things to do before releasing a brand new plug-in. Here is a list to help being organized.
+There are many things to do before releasing a brand new plug-in. Here is an example list to help being organized.
 
 ## UX
 - [ ] Is the UI fun?
@@ -10,11 +10,11 @@ There are many things to do before releasing a brand new plug-in. Here is a list
 - [ ] Has your plug-in useful presets?
 
 ## QA
-- [ ] Would the plug-in be useful to you?
+- [ ] Did you send the plug-in to QAs?
+- [ ] Would the plug-in be useful to you? To the QAs?
 - [ ] Do control respond to a way to reset parameters? (often: ALT + click)
 - [ ] Is the plug-in impossible to crash?
-- [ ] Have you considered the top most items that are deemed important to QAs?
-- [ ] Have you made sound examples?
+- [ ] Have you considered the top most items that were deemed important to QAs (or so they say)?
 
 ## Performance
 
@@ -31,3 +31,4 @@ There are many things to do before releasing a brand new plug-in. Here is a list
 - [ ] Have you written a KVR PR?
 - [ ] Have you written a newsletter entry?
 - [ ] Have you made a launch video?
+- [ ] Have you made sound examples?
