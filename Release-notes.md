@@ -1,8 +1,8 @@
 ### Release notes
 
 - Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
-  * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API:
-    - Based on a modified [cg2d](https://github.com/cerjones/dg2d), a very fast software renderer. dplug:canvas` draws 4 pixels at once.
+  * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API.
+    - Based on a modified [cg2d](https://github.com/cerjones/dg2d), a very fast software renderer. `dplug:canvas` draws 4 pixels at once.
     - See [ClipIt](https://github.com/AuburnSounds/Dplug/blob/master/examples/clipit/gui.d#L89) for usage example.
     - [See features of the renderer...](https://github.com/AuburnSounds/Dplug/blob/master/canvas/dplug/canvas/package.d)
 
