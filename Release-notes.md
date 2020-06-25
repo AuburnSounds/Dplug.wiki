@@ -1,5 +1,14 @@
 ### Release notes
 
+- Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
+  * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API:
+    - Based on a modified [cg2d](https://github.com/cerjones/dg2d), a very fast software renderer. dplug:canvas` draws 4 pixels at once.
+    - See [ClipIt](https://github.com/AuburnSounds/Dplug/blob/master/examples/clipit/gui.d#L89) for usage example.
+    - [See features of the renderer...](https://github.com/AuburnSounds/Dplug/blob/master/canvas/dplug/canvas/package.d)
+
+    Modern audio plug-ins are feedback-heavy. Until now providing real-time graphs in the Raw layer was difficult and manual. 
+    `dplug:canvas` makes it much easier and faster, in order to have more audio feedback built into the UI.
+
 - Dplug v9.1 (1st Dec 2019) _Recommended version is >= v9.1.8_
   * The default Compositor can now be replaced by a custom one, see [5 Tips for Customizing Your Dplug Plug-In UI Style](https://github.com/AuburnSounds/Dplug/wiki/5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style).
   * Faster PBRCompositor performance (-26% CPU usage and less thread launching), first UI opening is 10% quicker
