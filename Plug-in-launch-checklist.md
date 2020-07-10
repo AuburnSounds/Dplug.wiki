@@ -3,12 +3,11 @@
 There are many things to do before releasing a brand new plug-in. Here is an example list to help being organized.
 
 ## UX
-- [ ] Is the UI fun?
+- [ ] Is the UI finished?
 - [ ] Have you made a manual?
-- [ ] Have you made a cheatsheet image?
-- [ ] Is the UI mostly obvious?
+- [ ] Have you made a cheatsheet image or tutorials?
 - [ ] Has your plug-in useful presets?
-- [ ] Have you adjusted every knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
+- [ ] Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
 
 ## Visuals
 - [ ] is there still anything in the visuals that detract from the user experience?
@@ -17,20 +16,18 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 ## QA
 - [ ] Did you send the plug-in to QAs?
 - [ ] Would the plug-in be useful to you? To the QAs?
-- [ ] Do control respond to a way to reset parameters? (often: ALT + click)
-- [ ] Is the plug-in impossible to crash?
-- [ ] Have you considered the top most items that were deemed important to QAs (or so they say)?
+- [ ] Do controls respond to a way to reset parameters? (often: ALT + click)
+- [ ] Did you implement a `tailSizeInSeconds` override yet?
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
-- [ ] Is your plug-in DSP at least 20x real-time on a low-spec machine?
-- [ ] Have you profiled and optimized the UI of your plug-in? 
-- [ ] Is your UI taking less than 10% CPU when open?
+- [ ] Have you profiled and optimized your plug-in UI?
 - [ ] Does your plug-in detect silence to speed up things in DSP?
 - [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)
 
 ## PR
 - [ ] Have you written a KVR PR?
 - [ ] Have you written a newsletter entry?
+- [ ] Have you written a blog entry?
 - [ ] Have you made a launch video?
 - [ ] Have you made sound examples?
