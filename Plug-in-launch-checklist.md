@@ -23,7 +23,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
 - [ ] Have you profiled and optimized your plug-in UI?
-- [ ] Does your plug-in detect silence to speed up things in DSP?
+- [ ] Does your plug-in detect silence to speed up things in DSP? (Warning: this is usually very hard to implement correctly)
 - [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)
 
 ## PR
