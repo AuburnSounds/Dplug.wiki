@@ -4,7 +4,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue Number | Sponsor | Proposed price |
 |-|-|-|-|
-| Set the mouse cursor from UIElement | [#424](https://github.com/AuburnSounds/Dplug/issues/424) | Cut Through Recordings + AS | $80 + $200 |
 | LV2 doesn't report latency | [#469](https://github.com/AuburnSounds/Dplug/issues/469) | Auburn Sounds | $150 |
 | X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $100 |
 | Localized "Program Files" | [#441](https://github.com/AuburnSounds/Dplug/issues/441) | Auburn Sounds | $40 |
@@ -21,8 +20,9 @@ _What may or may not follow is a private arrangement between the sponsor(s) of a
 ## Closed bug-bounties
 
 
-|           Label            | Issue Number | Freelancer (Discord username)  |    Sponsor    | Price | Payment?  |
+|           Label            | Issue Number | Freelancer (Dlang Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
+| Mouse cursor               |         [#424](https://github.com/AuburnSounds/Dplug/issues/424) | @abaga129   | Auburn Sounds | $200  | Completed |
 | `StackAllocator`           |         [#394](https://github.com/AuburnSounds/Dplug/issues/394) | @MrSmith33  | Auburn Sounds | $100  | Completed |
 | RANSAC Normals             |         [#155](https://github.com/AuburnSounds/Dplug/issues/155) | @MrSmith33  | Auburn Sounds | $250  | Completed |
 | Non-automatable parameters |         [#363](https://github.com/AuburnSounds/Dplug/issues/363) | @MrSmith33  | Auburn Sounds | $120  | Completed |
