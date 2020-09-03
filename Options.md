@@ -21,7 +21,7 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 
 
-# List of all Dplug's Options
+# Pending Dplug's Options
 
 ## `MouseCursor`
 
@@ -68,6 +68,11 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
 
+
+
+# Accepted Dplug's Options
+
+_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
 
 
 ## `MouseOver`
