@@ -23,19 +23,18 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 # List of all Dplug's Options
 
-## `MouseOver`
+## `MouseCursor`
 
-**Name:** `futureMouseOver` or `legacyMouseOver`
+**Name:** `futureMouseCursor` or `legacyMouseCursor`
 
-**Goal:** `MouseOver` fixes occurence of several `isMouseOver` at once, which is confusing for users. The old behaviour is buggy (several widgets are seen as selectable at once), but fixing this can introduce priority bugs in the UI (ie. zOrder was secretly wrong) and it is really recommended to check UIs carefully.
+**Goal:** With the new mouse cursors, windowing will poll the mouse cursor required by graphics and will change it using OS calls. Previously, there were no mouse cursor change which is worse for the UX.
 
-**Introduced in:** Dplug v8
+**Introduced in:** Dplug v9
 
-**Made default in:** Dplug v9
+**What is breaking?**: 
+   * Mouse cursor is now changing, and this needs to be check on existing products.
+   * Widgets need to use the `UIElement.setCursorWhenDragged(MouseCursor cursor)` and `UIElement.setCursorWhenMouseOver(MouseCursor cursor)` to have the proper cursor set in operation. Check the implementation of `dplug.gui.context.UIContext.getCurrentMouseCursor()` to see the selection algorithm.
 
-**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
-
-**Take-away**: **Check your UIs** when upgrading to Dplug v9, or use `legacyMouseOver`.
 
 ## `AUHighResolutionParameters`
 
@@ -68,3 +67,19 @@ Configuration options are created as a last resort strategy. **Every configurati
 **Introduced in:** Dplug v9
 
 **What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
+
+
+
+## `MouseOver`
+
+**Name:** `futureMouseOver` or `legacyMouseOver`
+
+**Goal:** `MouseOver` fixes occurence of several `isMouseOver` at once, which is confusing for users. The old behaviour is buggy (several widgets are seen as selectable at once), but fixing this can introduce priority bugs in the UI (ie. zOrder was secretly wrong) and it is really recommended to check UIs carefully.
+
+**Introduced in:** Dplug v8
+
+**Made default in:** Dplug v9
+
+**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
+
+**Take-away**: **Check your UIs** when upgrading to Dplug v9, or use `legacyMouseOver`.
