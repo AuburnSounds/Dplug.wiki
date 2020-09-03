@@ -4,7 +4,7 @@ _Options_ are Dplug's way to:
 
 2. Maintain older behaviour after a breaking change, to ease transitions. **Such an option is a "legacy option" and will start with `legacyXXXX` as a prefix.**
 
-The vehicle for this is **version identifiers**, that can be provided to DUB using `"versions"`.
+The vehicle for this is **D version identifiers**, that can be provided to DUB using `"versions"`.
 
 **Example:** 
 
