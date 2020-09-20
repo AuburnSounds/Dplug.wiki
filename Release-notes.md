@@ -1,5 +1,9 @@
 ### Release notes
 
+- Dplug v9.3 (20th Sep 2020) _Compilers below LDC 1.17 are now unsupported._
+  * Dplug now supports AArch64 for Linux and macOS. **Work in progress.**
+  * `intel-intrinsics` semantics are emulated for ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45).
+
 - Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
   * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API.
     - Based on a modified [cg2d](https://github.com/cerjones/dg2d), a very fast software renderer. `dplug:canvas` draws 4 pixels at once.
