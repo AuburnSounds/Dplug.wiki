@@ -1,9 +1,9 @@
 ### Release notes
 
 - Dplug v9.3 (20th Sep 2020) _Compilers below LDC 1.17 are now unsupported._
-  * **NEW** Now supporting Raspberry Pi as a target.
+  * **NEW** Now supporting Raspberry Pi as a target. 
 
-    1. Checkout the Dplug repositery on Raspberry Pi OS.
+    1. Checkout the Dplug repositery on Raspberry Pi OS. _(>= v9.3.1)_
     2. Install `ldc` and `dub` with `sudo apt install ldc` and `sudo apt install dub`.
     3. Build `dplug-build` with `$ dub` and add it to your `PATH`.
     4. Checkout a plug-in and update its `dub.json` in the following way:
