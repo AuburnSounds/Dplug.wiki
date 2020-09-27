@@ -19,7 +19,7 @@ Install a D langage compiler. A good starting point is the [VisualD installer](h
 Alternatively:
 - [Get DUB separately](https://code.dlang.org/download)
 - [Get DMD  separately](https://dlang.org/download.html#dmd)
-- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases) _(Note: that is the recommended source for LDC, rather than package managers)_
+- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases) _(Note: except for Raspberry Pi, that is the recommended source for LDC, rather than system package managers)_
 
 
 At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
