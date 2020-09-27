@@ -1,8 +1,24 @@
 ### Release notes
 
 - Dplug v9.3 (20th Sep 2020) _Compilers below LDC 1.17 are now unsupported._
-  * Dplug now supports AArch64 for Linux and macOS. **Work in progress.**
-  * `intel-intrinsics` semantics are emulated for ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45).
+  * **NEW** Now supporting Raspberry Pi as a target.
+
+    1. Checkout the Dplug repositery on Raspberry Pi OS.
+    2. Install `ldc` and `dub` with `sudo apt install ldc` and `sudo apt install dub`.
+    3. Build `dplug-build` with `$ dub` and add it to your `PATH`.
+    4. Checkout a plug-in and update its `dub.json` in the following way:
+       ```json
+       "dflags-linux-ldc": ["-link-defaultlib-shared=false", "-fvisibility=hidden"],
+       ```
+       becomes:
+       ```json
+       "dflags-linux-ldc": ["-link-defaultlib-shared=false"],
+       "dflags-linux-x86_64-ldc": ["-fvisibility=hidden"],
+       ```
+    5. Build a binary with `$ dplug-build -c LV2` or `$ dplug-build -c VST`
+
+  * Dplug now supports AArch64 for macOS. **Work in progress.**
+  * Note that `intel-intrinsics` semantics are emulated for ARM32 and ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45). Until this issue is resolved, plug-ins operate on ARM at a performance penalty.
 
 - Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
   * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API.
