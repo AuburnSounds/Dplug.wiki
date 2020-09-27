@@ -3,7 +3,7 @@
 - Dplug v9.3 (20th Sep 2020) _Compilers below LDC 1.17 are now unsupported._
   * **NEW** Now supporting Raspberry Pi as a target. 
 
-    1. Checkout the Dplug repositery on Raspberry Pi OS. _(>= v9.3.1)_
+    1. Checkout the Dplug repository on Raspberry Pi OS. _(>= v9.3.1)_
     2. Install `ldc` and `dub` with `sudo apt install ldc` and `sudo apt install dub`.
     3. Build `dplug-build` with `$ dub` and add it to your `PATH`.
     4. Checkout a plug-in and update its `dub.json` in the following way:
@@ -15,7 +15,7 @@
        "dflags-linux-ldc": ["-link-defaultlib-shared=false"],
        "dflags-linux-x86_64-ldc": ["-fvisibility=hidden"],
        ```
-    5. Build a binary with `$ dplug-build -c LV2` or `$ dplug-build -c VST`
+    5. Build an ARM32 binary with `$ dplug-build -c LV2` or `$ dplug-build -c VST`
 
   * Dplug now supports AArch64 for macOS. **Work in progress.**
   * Note that `intel-intrinsics` semantics are emulated for ARM32 and ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45). Until this issue is resolved, plug-ins operate on ARM at a performance penalty.
