@@ -10,10 +10,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/458
 
-- AUv3
-
-=> https://github.com/AuburnSounds/Dplug/issues/233
-
 - UI resizing
 
 => https://github.com/AuburnSounds/Dplug/issues/64
