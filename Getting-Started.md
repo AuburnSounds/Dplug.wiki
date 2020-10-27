@@ -187,7 +187,16 @@ If the build is successful, it will generate a new file in the current directory
 
 ## Troubleshooting
 
-### "I don't manage to build with LDC"
+
+
+### "I don't manage to build arm64 plug-ins" (Mac)
+
+ * Use LDC 1.24 or superior: https://github.com/ldc-developers/ldc/releases/
+ * Use XCode 12 or superior, or a SDK from there. It is yet unknown if this necessitates a Big Sur computer.
+ * You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
+
+
+### "I don't manage to build with LDC" (Windows)
 
 Use any of the following methods:
 * Run LDC in a 'VS Native/Cross Tools Command Prompt' (LDC checks whether the
