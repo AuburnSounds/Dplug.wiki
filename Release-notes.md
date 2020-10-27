@@ -3,10 +3,10 @@
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported._
   * **NEW** Now supporting macOS Big Sur arm64 architecture.
     1. Use LDC 1.24 (See [LDC 1.24 release and installation instructions](https://github.com/ldc-developers/ldc/releases/tag/v1.24.0)).
-    2. Rebuild the latest `dplug-build` using `$ dub`(`dplug-build` will be an x86_64 executable).
+    2. Rebuild the latest `dplug-build` using a regular `$ dub` command (`dplug-build` will stay an x86_64 executable).
     3. Use `dplug-build` with `-a all` on a macOS setup that can build for the arm64 architecture (Xcode 12).
     LV2 and AAX are not supported with the `arm64` target.
-    `dplug-build` will produde Universal Binaries with both binaries.
+    `dplug-build` will produde Universal Binaries for VST2/VST3/AU, with both `arm64` and`amd64` binaries.
 
     _Note: Universal Binaries can be loaded by both arm64 and x86_64 hosts, so they are necessary for proper Apple Silicon support._
 
