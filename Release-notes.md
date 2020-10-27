@@ -1,5 +1,25 @@
 ### Release notes
 
+- Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported._
+  * **NEW** Now supporting macOS Big Sur arm64 architecture.
+    1. Use LDC 1.24 (See [LDC 1.24 release and installation instructions](https://github.com/ldc-developers/ldc/releases/tag/v1.24.0)).
+    2. Rebuild the latest `dplug-build` using `$ dub`(`dplug-build` will be an x86_64 executable).
+    3. Use `dplug-build` with `-a all` on a macOS setup that can build for the arm64 architecture (Xcode 12).
+    LV2 and AAX are not supported with the `arm64` target.
+    `dplug-build` will produde Universal Binaries with both binaries.
+
+    _Note: Universal Binaries can be loaded by both arm64 and x86_64 hosts, so they are necessary for proper Apple Silicon support._
+
+  * **BREAKING** Option `futureMouseCursor` is now default. Use `legacyMouseCursor` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+
+  * **BREAKING** Option `futureAUHighResolutionParameters` is now default. Use `legacyAUHighResolutionParameters` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions. **ATTENTION** unless you produce a new, incompatible version of your plug-in you MUST use `legacyAUHighResolutionParameters` to avoid breaking Logic user sessions.
+
+  * **BREAKING** Option `futurePBRNormals` is now default. Use `legacyPBRNormals` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+
+  * **BREAKING** Option `futureBlinnPhong` is now default. Use `legacyBlinnPhong` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
+
+***
+
 - Dplug v9.3 (20th Sep 2020) _Compilers below LDC 1.17 are now unsupported._
   * **NEW** Now supporting Raspberry Pi as a target. 
 
@@ -177,12 +197,12 @@
 
 ***
 
-- Dplug v2.0: (6th January 2016)
+- Dplug v2.0 (6th January 2016)
   * `release` tool now expects a VST or AU configuration, see the `distort` example for details
   * special `dub.json` key `CFBundleIdentifier` became `CFBundleIdentifierPrefix`, see how `distort` works to update your plugins dub.json
   * 10.6 compatibility dropped.
 
 ***
 
-- v1.0: (26th May 2015)
+- Dplug v1.0 (26th May 2015)
   * initial release, VST support for 32-bit and 64-bit, Windows and Mac
