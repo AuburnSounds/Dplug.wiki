@@ -31,8 +31,10 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **Introduced in:** Dplug v9
 
+**Made default in:** Dplug v10
+
 **What is breaking?**: 
-   * Mouse cursor is now changing, and this needs to be check on existing products.
+   * Mouse cursor is now changing, and this needs to be checked on existing products. In doubt, use `legacyMouseCursor`.
    * Widgets need to use the `UIElement.setCursorWhenDragged(MouseCursor cursor)` and `UIElement.setCursorWhenMouseOver(MouseCursor cursor)` to have the proper cursor set in operation. Check the implementation of `dplug.gui.context.UIContext.getCurrentMouseCursor()` to see the selection algorithm.
 
 
@@ -44,7 +46,9 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **Introduced in:** Dplug v9
 
-**What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so all existing automation will break.
+**Made default in:** Dplug v10
+
+**What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so **all existing automation will break**. Use `legacyAUHighResolutionParameters` if you have existing products and don't want an incompatible version right now.
 
 
 ## `PBRNormals`
@@ -55,7 +59,9 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 **Introduced in:** Dplug v9
 
-**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed. Enable the use of rotating depth textures in PBR.
+**Made default in:** Dplug v10
+
+**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed. Enable the use of rotating depth textures in PBR. This is also much slower if you have large PBR layer updates and the underlying surface isn't flat.
 
 
 ## `BlinnPhong`
@@ -65,6 +71,8 @@ Configuration options are created as a last resort strategy. **Every configurati
 **Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Bliin-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
 
 **Introduced in:** Dplug v9
+
+**Made default in:** Dplug v10
 
 **What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
 
