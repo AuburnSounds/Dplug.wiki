@@ -6,6 +6,7 @@ Update your Dplug and use a `dplug-build` built from Dplug v9.0.2 or later.
 **Step 2** (for AAX support)
 
 Install the PACE Eden Tool v5 or superior. It is yet unknown if Eden v4 can pass notarization.
+See the [Dplug AAX Guide](Dplug-AAX-Guide) for AAX building.
 
 
 **Step 3**
