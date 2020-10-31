@@ -81,8 +81,12 @@ You should be able to run the result using a Pro Tools® Developer version (at t
 
 AAX plug-ins must be codesigned to run in the regular Pro Tools®.
 
-- **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `signtool`.
-  `signtool` should be in your PATH environment variable, so that `dplug-build` finds it.
+- **PACE signing**: once PACE grants you access to PACE Eden, you can start signing your AAX plug-ins with `wraptool`.
+  `wraptool` should be in your PATH environment variable, so that `dplug-build` finds it.
+  In EDEN v5, `wrap tool`can be found in `/Applications/PACEAntiPiracy/Eden/Fusion/Versions/5/bin`.
+  ```sh
+  $ sudo ln -s /Applications/PACEAntiPiracy/Eden/Fusion/Versions/5/bin/wraptool /usr/local/bin/wraptool
+  ```
  
 - Create a `pace.json` like in the included `msencode` example to have working signing.
   This require you to fill up product and "wrap configurations" in the PACE Central website.
