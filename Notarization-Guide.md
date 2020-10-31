@@ -8,8 +8,13 @@ Update your Dplug and use a `dplug-build` built from Dplug v9.0.2 or later.
 Install the PACE Eden Tool v5 or superior. It is yet unknown if Eden v4 can pass notarization.
 See the [Dplug AAX Guide](Dplug-AAX-Guide) for AAX building.
 
-
 **Step 3**
+
+Use signing with Apple-issued certificates. 
+See the [Dplug Installer Guide](Dplug-Installer-Guide) for how to codesign plug-ins.
+
+
+**Step 4**
 
 Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain. 
 
