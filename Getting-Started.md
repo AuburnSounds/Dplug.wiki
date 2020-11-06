@@ -95,7 +95,7 @@ It is recommended to put `dplug-build` in your `PATH`.
 >  - `dplug-build` will give to your plug-ins the required structure, necessary for most combinations of plugin format and OS.
 >  - `dplug-build` can build plug-ins in different _DUB configurations_ and bitness in the command-line run, and bundle them together in an installer.
 >  - `dplug-build` manages code signing and notarization, which is now mandatory for software distribution.
->  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats.
+>  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats without compilation errors.
 
 
 
