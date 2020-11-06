@@ -45,6 +45,13 @@ LLDB usually saves the day.
 At startup, the file `.lldbinit` is taken as an input command list, this can improve scriptability.
 You can then use `core.stdc.stdio.printf` to debug.
 
+> What if you can't attach to the host program?
+> On recent macOS, auval cannot be launched from a debugger due to System Integrity Protection. 
+> 1. Copy /usr/bin/auvaltool elsewhere e.g. ~/auvaltool, as long as "Debug Executable" is unchecked.
+> 2. Codesign the copied auvaltool with your own Mac Developer ID: `codesign -fs "XXXXXXXXXX" ~/auvaltool`
+> 3. You can now hit breakpoint and step through the program.
+
+
 ### Special consideration for debugging with Carla
 
 - On Windows, Carla is a self-extracting ZIP. Rename `Carla.exe` to `Carla.zip` and unpack it.
