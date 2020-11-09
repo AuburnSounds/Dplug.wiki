@@ -17,7 +17,7 @@ You can change anything in your plugin now, it's considered a separate plug-in b
 All other versions are **minor** versions changes. Dplug assumes that you will keep save compatibility across minor/patch version changes.
 - You can't remove a `Parameter`
 - You can't remap a `FloatParameter` values, or add an option to an `IntegerParameter`, since it would break existing sessions. **You can't change existing** `Parameter`.
-- You can add a `Parameter` at the **end** of the list of parameters constructed in `buildParams()`.
+- You **may try to** add a `Parameter` at the **end** of the list of parameters constructed in `buildParams()`. It is currently unknown if this keeps compatibility in all DAW. Avoid if you can.
 - You can **add** presets (TBD what's allowed). If you _remove_ presets AAX preset switching may fail on removed ones.
 - update the **minor and/or patch** number of  `publicVersion` in `plugin.json` to reflect the version change
 
