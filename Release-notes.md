@@ -40,7 +40,6 @@
        ```
     5. Build an ARM32 binary with `$ dplug-build -c LV2` or `$ dplug-build -c VST`
 
-  * Dplug now supports AArch64 for macOS. **Work in progress.**
   * Note that `intel-intrinsics` semantics are emulated for ARM32 and ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45). Until this issue is resolved, plug-ins operate on ARM at a performance penalty.
 
 - Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
