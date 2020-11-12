@@ -14,7 +14,7 @@ _In this tutorial, we'll see:_
 
 ![Dplug logo](https://dplug.org/d.png)
 
-Install a D langage compiler. A good starting point is the [VisualD installer](http://rainers.github.io/visuald/visuald/StartPage.html) that bundles everything needed for D.
+Install a D language compiler. A good starting point is the [VisualD installer](http://rainers.github.io/visuald/visuald/StartPage.html) that bundles everything needed for D.
 
 Alternatively:
 - [Get DUB separately](https://code.dlang.org/download)
