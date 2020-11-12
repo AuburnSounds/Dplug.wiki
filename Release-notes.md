@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. macOS < 10.12 is now unsupported._
+- Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported.
   * **NEW** Now supporting macOS Big Sur arm64 architecture.
     _Warning: wait until [Issue #458](https://github.com/AuburnSounds/Dplug/issues/458) is resolved before releasing arm64 plug-ins._
     1. Use LDC 1.24 (See [LDC 1.24 release and installation instructions](https://github.com/ldc-developers/ldc/releases/tag/v1.24.0)).
@@ -10,6 +10,8 @@
     `dplug-build` will produde Universal Binaries for VST2/VST3/AU, with both `arm64` and`amd64` binaries.
 
     _Note: Universal Binaries can be loaded by both arm64 and x86_64 hosts, so they are necessary for proper Apple Silicon support._
+
+  * **BREAKING** macOS 10.11 is now unsupported. The minimum supported macOS version is now 10.12.
 
   * **BREAKING** Option `futureMouseCursor` is now default. Use `legacyMouseCursor` for previous behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for upgrade instructions.
 
