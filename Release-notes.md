@@ -43,7 +43,7 @@
   * Note that `intel-intrinsics` semantics are emulated for ARM32 and ARM64, at a slight [performance cost](https://github.com/AuburnSounds/intel-intrinsics/issues/45). Until this issue is resolved, plug-ins operate on ARM at a performance penalty.
 
 - Dplug v9.2 (28th Apr 2020) _Recommended version is >= v9.2.5 when using the Canvas_ 
-  * A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API.
+  * **NEW** A wild sub-package appears! `dplug:canvas` provides easy software rendering with a HTML5 Canvas-like API.
     - Based on a modified [cg2d](https://github.com/cerjones/dg2d), a very fast software renderer. `dplug:canvas` draws 4 pixels at once.
     - See [ClipIt](https://github.com/AuburnSounds/Dplug/blob/master/examples/clipit/gui.d#L89) for usage example.
     - [See features of the renderer...](https://github.com/AuburnSounds/Dplug/blob/master/canvas/dplug/canvas/package.d)
@@ -52,13 +52,13 @@
     `dplug:canvas` makes it much easier and faster, in order to have more audio feedback built into the UI.
 
 - Dplug v9.1 (1st Dec 2019) _Recommended version is >= v9.1.8_
-  * The default Compositor can now be replaced by a custom one, see [5 Tips for Customizing Your Dplug Plug-In UI Style](https://github.com/AuburnSounds/Dplug/wiki/5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style).
+  * **NEW** The default Compositor can now be replaced by a custom one, see [5 Tips for Customizing Your Dplug Plug-In UI Style](https://github.com/AuburnSounds/Dplug/wiki/5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style).
   * Faster PBRCompositor performance (-26% CPU usage and less thread launching), first UI opening is 10% quicker
   * Fixed Linux compatibility a version above or equal to v9.1.0 is recommended.
 
 
 - Dplug v9.0 (25 Aug 2019): _Recommended compiler is LDC 1.17.0_
-  * Support for macOS 10.15 Catalina, and notarization. See the [Notarization Guide](https://github.com/AuburnSounds/Dplug/wiki/Notarization-Guide) for guidelines.
+  * **NEW** Support for macOS 10.15 Catalina, and notarization. See the [Notarization Guide](https://github.com/AuburnSounds/Dplug/wiki/Notarization-Guide) for guidelines.
     * `dplug-build` now support the `--notarize` switch. You must use `--notarize --installer` to have macOS 10.15+ compatibility. Naked plug-in builds don't get notarized.
 
   * **BREAKING** Plug-ins for Linux are now linked with a static Phobos and DRuntime. **See the distort or clipit example and check your dub.json against theirs.** This should allow safer redistribution.
