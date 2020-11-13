@@ -1,28 +1,21 @@
+_This is a tutorial to explain how to notarize your macOS installer._
+
 **Step 1**
 
-Install Xcode 10 or superior.
-Update your Dplug and use a `dplug-build` built from Dplug v9.0.2 or superior. 
+You can only notarize plug-ins that have been codesigned with an Apple certificate.  
 
-**Step 2** (for AAX support)
-
-Install the PACE Eden Tool v5 or superior. It is yet unknown if Eden v4 can pass notarization.
-See the [Dplug AAX Guide](Dplug-AAX-Guide) for AAX building.
-
-**Step 3**
-
-Use signing with Apple-issued certificates. 
-See the [Dplug Installer Guide](Dplug-Installer-Guide) for how to codesign plug-ins.
+See the [Dplug Installer Guide](Dplug-Installer-Guide) for how to codesign plug-ins and get these certificates.
 
 
-**Step 4**
+**Step 2**
 
 Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain. 
 
 Follow this tutorial below:
-- [SD notary: Notarizing Made easy](https://latenightsw.com/sd-notary-notarizing-made-easy/) (see section "App-specific password")
+- [SD notary: Notarizing Made easy](https://latenightsw.com/sd-notary-notarizing-made-easy/) **(see section "App-specific password")**
 
 
-**Step 4**
+**Step 3**
 
 Add 3 keys to your `plugin.json`.
 
@@ -37,10 +30,18 @@ Add 3 keys to your `plugin.json`.
       "appSpecificPassword-stapler": "zegz-tyui-azpr-soln",
   ```
 
-**Step 5**
+**Step 4**
 
 Build your Mac plug-ins normally with `dplug-build`, using both the  `--installer` and `--notarize` switches.
 
+
+
+**REQUIREMENTS**
+
+Notarization requires at a minimum:
+- Xcode 10 or superior,
+- Dplug v9.0.2 or superior,
+- PACE Eden Tool v5 or superior (if you want AAX support).
 
 
 **References:**
