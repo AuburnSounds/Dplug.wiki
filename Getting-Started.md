@@ -199,6 +199,7 @@ If the build is successful, it will generate a new file in the current directory
 ### "I don't manage to build with LDC" (Windows)
 
 Use any of the following methods:
+* Update to a newer LDC.
 * Run LDC in a 'VS Native/Cross Tools Command Prompt' (LDC checks whether the
   VSINSTALLDIR environment variable is set).
   LDC assumes the environment variables are all set up appropriately.
