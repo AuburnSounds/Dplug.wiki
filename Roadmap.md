@@ -6,13 +6,12 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2020
 
-- ARM support
-
-=> https://github.com/AuburnSounds/Dplug/issues/458
-
 - UI resizing
 
 => https://github.com/AuburnSounds/Dplug/issues/64
+
+
+- DPI awareness
 
 
 - VST2 chunks
