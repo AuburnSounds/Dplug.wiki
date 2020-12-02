@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.4._
+- Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
   * **NEW** Now supporting macOS Big Sur arm64 architecture.
     _Warning: wait until [Issue #458](https://github.com/AuburnSounds/Dplug/issues/458) is resolved before releasing arm64 plug-ins._
     1. Use LDC 1.24 (See [LDC 1.24 release and installation instructions](https://github.com/ldc-developers/ldc/releases/tag/v1.24.0)).
