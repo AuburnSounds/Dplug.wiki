@@ -1,7 +1,7 @@
 ### Release notes
 
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
-  * **NEW** Now supporting macOS Big Sur arm64 architecture.
+  * **NEW** Now supporting macOS Big Sur, and Apple Silicon architecture (`arm64`).
     1. Use LDC 1.24 (See [LDC 1.24 release and installation instructions](https://github.com/ldc-developers/ldc/releases/tag/v1.24.0)).
     2. Rebuild the latest `dplug-build` using a regular `$ dub` command (`dplug-build` will stay an x86_64 executable).
     3. Use `dplug-build` with `-a all` on a macOS setup that can build for the arm64 architecture (Xcode 12).
