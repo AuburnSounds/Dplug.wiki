@@ -14,7 +14,7 @@ The name of the preset is the file name.
 Keep file names under 24 characters for good results.
 
 **Example:**  
-`More Bass.fxp` will hold a preset named _"More Bass"_ in the DAW
+`More Bass.fxp` will hold a preset named _"More Bass"_ in the DAW.
 
 ***
 
