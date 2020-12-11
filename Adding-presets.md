@@ -1,4 +1,5 @@
-Dplug has no internal presets, instead it uses the preset mechanism in the plugin formats it implements. Preset lists are exposed in the DAW UI.
+_Dplug has no internal presets, instead it uses the preset mechanism in the plugin formats it implements._  
+_Preset lists are exposed in the DAW UI._    
 
 _This tutorial will show you how to add presets in your plugin in an efficient way._
 
@@ -53,5 +54,6 @@ override Preset[] buildPresets()
 }
 ```
 
+***
 
 _Done! Your plug-in now have presets in all formats that Dplug supports._
