@@ -7,7 +7,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you made a manual?
 - [ ] Have you made a cheatsheet image or tutorials?
 - [ ] Has your plug-in useful presets?
-- [ ] Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
+- [ ] (optional) Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
 
 ## Visuals
 - [ ] is there still anything in the visuals that detract from the user experience?
