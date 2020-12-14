@@ -34,9 +34,9 @@ Stop the sampling and find bottlenecks in the whole plug-in operation.
 
 **STEP 1**
 
-Do not consider optimizing too much before your product is done and sounding great.  
-Optimization really is best left as a last step (or rather: one of the "last" steps).
-One reason is that you will have many presets to test with, so that improves the safety of optimizations a lot.
+Maybe do not consider optimizing too much before your product is done and sounding great.  
+It seems optimization really is best left as a "last" steps.
+One reason is that one will have many presets to test with, so that improves the **safety **of optimizations a lot.
 
 
 **STEP 2**
