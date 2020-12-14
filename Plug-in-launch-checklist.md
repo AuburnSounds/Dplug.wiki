@@ -18,6 +18,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Do controls respond to a way to reset parameters? (often: ALT + click)
 - [ ] Did you implement a `tailSizeInSeconds` override yet?
 - [ ] Have you checked reported latency with the `latency-check` tool?
+- [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
