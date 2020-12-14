@@ -25,6 +25,9 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you profiled and optimized your plug-in UI?
 - [ ] Does your plug-in detect silence to speed up things in DSP? (Warning: this is usually very hard to implement correctly)
 - [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)
+- [ ] Are you sure that no PBR widget is updated on its PBR layer at 60 FPS? 
+     * you can use Raw widgets for fast animation instead (consider `dplug:canvas`)
+     * or widgets that renders to both Raw and PBR layers, but only update the Raw layers with `setDirty(UILayer.rawOnly)`
 
 ## PR
 - [ ] Have you written a KVR PR?
