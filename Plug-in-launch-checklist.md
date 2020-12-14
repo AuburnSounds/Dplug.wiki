@@ -5,7 +5,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 ## UX
 - [ ] Is the UI finished?
 - [ ] Have you made explanation material? (manual, tutorials, images)
-- [ ] Has your plug-in useful presets?
+- [ ] Has your plug-in useful presets? (See [Adding Presets](Adding-presets))
 - [ ] (optional) Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
 
 ## Visuals
