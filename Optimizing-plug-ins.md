@@ -1,7 +1,7 @@
 
-_Optimized plug-ins go several times the speed of unoptimized ones, sometimes it is a one order of magnitude difference._
-_However, it is very easy to break the quality of the plugin with a failed optimization that "doesn't seem to matter"._
-_How to do this reliable?_
+_Optimized plug-ins go several times the speed of unoptimized ones, sometimes one order of magnitude difference._
+_However, it is very easy to break sound quality with a failed optimization that gave a +2% speed-up._
+_How to optimize plugins reliably?_
 
 
 
@@ -30,7 +30,7 @@ Run measurement on the sampling profiler, while performing the behaviour you wan
 Stop the sampling and find bottlenecks in the whole plug-in operation.
 
 
-## Optimizing DSP
+## Optimizing DSP code reliably
 
 **STEP 1**
 
@@ -55,4 +55,4 @@ Once you've attempted an optimization, validate the results by using:
 
 This will give you the speed-up or slowdown over a range. Consider the _worst_ sound change and the _minimum or median_ speed change before validating the optimization. 
 
-If you have any doubts, listen to them.
+If you have any doubts, listen to them. `tools/abtest` can usually clear up doubts.
