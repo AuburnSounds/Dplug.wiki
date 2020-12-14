@@ -22,33 +22,35 @@ Welcome to the Dplug Wiki!
 
 ## Documentation
 
-- [dplug.dpldocs.info](http://dplug.dpldocs.info/dplug.html) _Online documentation extracted from source code._
-
-- [Debugging-plug-ins](Debugging-plug-ins) _If you want to debug your plug-in._
+- [dplug.dpldocs.info](http://dplug.dpldocs.info/dplug.html) _Inline documentation_
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
+- [Debugging plug-ins](Debugging-plug-ins)
+
+- [Optimizing plug-ins](Optimizing-plug-ins)
+
 - [Adding Presets](Adding-presets)
 
-- [5 Tips for Customizing Your Dplug Plug-In UI Style](5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style) _The 5th will surprise you._
+- [5 Tips for Customizing Your Dplug Plug-In UI Style](5-Tips-for-Customizing-Your-Dplug-Plugin-UI-Style)
 
-- [Making a PBR UI](Making-a-PBR-UI) _If you want to make a PBR UI._
+- [Making a PBR UI](Making-a-PBR-UI)
 
 - [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer._
 
 - [Dplug Notarization Guide](Notarization-Guide) _If you want to notarize that Mac installer._
 
-- [Dplug VST2 Guide](Dplug-VST2-Guide) _If you want to make VST2 plug-ins._
+- [Dplug VST2 Guide](Dplug-VST2-Guide)
 
-- [Dplug VST3 Guide](Dplug-VST3-Guide) _If you want to make VST3 plug-ins._
+- [Dplug VST3 Guide](Dplug-VST3-Guide)
 
-- [Dplug AU Guide](Dplug-AU-Guide) _If you want to make Audio Unit plug-ins._
+- [Dplug AU Guide](Dplug-AU-Guide)
 
-- [Dplug AAX Guide](Dplug-AAX-Guide) _If you want to make AAX plug-ins._
+- [Dplug AAX Guide](Dplug-AAX-Guide)
 
-- [Dplug LV2 Guide](Dplug-LV2-Guide) _If you want to make LV2 plug-ins._
+- [Dplug LV2 Guide](Dplug-LV2-Guide)
 
-- [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) DSP knowledge._
+- [Plug-in Launch Checklist](Plug-in-launch-checklist) _What to do before a release._
 
 - [Dplug Save Compatibility](Dplug-Save-Compatibility) _What you need to know when releasing a new version of a plug-in._
 
@@ -56,12 +58,12 @@ Welcome to the Dplug Wiki!
 
 - [Continuous Integration with GitLab](Gitlab-CI) _More advanced CI, covering AAX and macOS._
 
-- [Plug-in Launch Checklist](Plug-in-launch-checklist) _What to do before a release._
+- [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) DSP code._
 
 
 ## Technical
 
-- [Host Support](Host-Support) _The list of supported hosts._
+- [List of supported hosts](Host-Support)
 
 - [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
 
