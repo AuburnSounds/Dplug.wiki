@@ -19,7 +19,7 @@ Examples:
 
 Build a VST 2.4 64-bit plugin with debug information.
 ```sh
-$ debug-build -b release-debug -a x86_64 --compiler ldc2 --combined
+$ dplug-build -b release-debug -a x86_64 --compiler ldc2 --combined
 ```
 
 
