@@ -2,7 +2,7 @@
 
 Plug-in vendors can sponsor Dplug work by announcing public bounties on this page. 
 
-| Label | Issue Number | Sponsor | Proposed price |
+| Label | Issue | Sponsor | Proposed price |
 |-|-|-|-|
 | LV2 doesn't report latency | [#469](https://github.com/AuburnSounds/Dplug/issues/469) | Auburn Sounds | $300 |
 | X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $200 |
@@ -18,7 +18,7 @@ _What may or may not follow is a private arrangement between the sponsor(s) of a
 ## Closed bug-bounties
 
 
-|           Label            | Issue Number | Freelancer (Dlang Discord username)  |    Sponsor    | Price | Payment?  |
+|           Label            | Issue | Freelancer (Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
 | Reduce binary size (Linux) |         [#436](https://github.com/AuburnSounds/Dplug/issues/436) | @jpcima     | Auburn Sounds | $140  | Donated to SFZ Tools |
 | Mouse cursor               |         [#424](https://github.com/AuburnSounds/Dplug/issues/424) | @abaga129   | Auburn Sounds | $200  | Completed |
