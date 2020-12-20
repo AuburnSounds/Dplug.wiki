@@ -20,7 +20,7 @@ _What may or may not follow is a private arrangement between the sponsor(s) of a
 
 |           Label            | Issue Number | Freelancer (Dlang Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
-| Reduce binary size (Linux) |         [#436](https://github.com/AuburnSounds/Dplug/issues/436) | @jpcima     | Auburn Sounds | $140  | Not paid yet |
+| Reduce binary size (Linux) |         [#436](https://github.com/AuburnSounds/Dplug/issues/436) | @jpcima     | Auburn Sounds | $140  | Donated to SFZ Tools |
 | Mouse cursor               |         [#424](https://github.com/AuburnSounds/Dplug/issues/424) | @abaga129   | Auburn Sounds | $200  | Completed |
 | `StackAllocator`           |         [#394](https://github.com/AuburnSounds/Dplug/issues/394) | @MrSmith33  | Auburn Sounds | $100  | Completed |
 | RANSAC Normals             |         [#155](https://github.com/AuburnSounds/Dplug/issues/155) | @MrSmith33  | Auburn Sounds | $250  | Completed |
