@@ -23,8 +23,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 => https://github.com/AuburnSounds/Dplug/issues/352
 
-=> https://github.com/AuburnSounds/Dplug/issues/961
-
 
 - Side-chaining (PAUSED)
 
