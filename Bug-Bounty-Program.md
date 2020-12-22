@@ -6,7 +6,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 |-|-|-|-|
 | LV2 doesn't report latency | [#469](https://github.com/AuburnSounds/Dplug/issues/469) | Auburn Sounds | $300 |
 | X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $200 |
-| Measure SetDIBitsToDevice vs BitBlt | [#449](https://github.com/AuburnSounds/Dplug/issues/449) | Auburn Sounds | $140 |
 | Support 32-bit Windows with --installer | [#454](https://github.com/AuburnSounds/Dplug/issues/454) | Auburn Sounds | $600 |
 
 
