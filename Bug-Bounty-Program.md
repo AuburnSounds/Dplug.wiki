@@ -4,8 +4,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue | Sponsor | Proposed price |
 |-|-|-|-|
-| X11 big plug-in UI | [#459](https://github.com/AuburnSounds/Dplug/issues/459) | Auburn Sounds | $100 |
-| Support 32-bit Windows with --installer | [#454](https://github.com/AuburnSounds/Dplug/issues/454) | Auburn Sounds | $400 |
 
 
 
@@ -20,6 +18,7 @@ _The Freelancer decide where the money goes._
 
 |           Label            | Issue | Freelancer (Discord username)  |    Sponsor    | Price | Payment?  |
 |----------------------------|--------------|-------------|---------------|-------|-----------|
+| Support 32-bit Windows with --installer | [#454](https://github.com/AuburnSounds/Dplug/issues/454) | @jpcima | Auburn Sounds | $400 | No repro. Extensive testing by @jpcima was done. In negotiation. **Pending.** |
 | LV2 doesn't report latency |         [#469](https://github.com/AuburnSounds/Dplug/issues/469) | @jpcima     | Auburn Sounds | $300 | Donated to SFZ Tools at @jpcima's request |
 | Reduce binary size (Linux) |         [#436](https://github.com/AuburnSounds/Dplug/issues/436) | @jpcima     | Auburn Sounds | $140  | Donated to SFZ Tools at @jpcima's request |
 | Mouse cursor               |         [#424](https://github.com/AuburnSounds/Dplug/issues/424) | @abaga129   | Auburn Sounds | $200  | Completed |
