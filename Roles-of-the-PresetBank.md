@@ -1,11 +1,12 @@
-`Preset` is an aggregate (preset name + N normalized parameters)
+`Preset` is an aggregate (preset name + N x normalized parameters)
 
-`PresetBank` is an aggregate (M presets + "current" index)
+`PresetBank` is an aggregate (M x Presets + "current" index)
 
 `PresetBank` and `Preset` fulfills many different roles that we need to analyze.
 
 
 ## What different modules need from Presets and the PresetBank:
+(this is the current state of Dplug as of Jan 2021)
 
 **`dplug.client.client.Client`**
    - holds factory presets
@@ -36,3 +37,9 @@
    - can appends a new default preset and load immediately, using `addNewDefaultPresetFromHost` (!!?)
    - current index doesn't seem to be used?
    - describing factory presets (`kAudioUnitProperty_FactoryPresets`) needs a lot of CoreFoundation scaffolding
+
+**VST2 Client:**
+   - save/restore with host-provided mechanism, we'd like to go into chunks
+   - can set and get the current preset index. Setting is done with: `loadPresetFromHost`
+   - can get **and set** preset name
+   - `effGetChunk` returns "preset" and "bank" chunks: one contain just the preset and the other contains the whole bank. They are **only** used in VST2.4 when chunks are activated.
