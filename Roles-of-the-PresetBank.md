@@ -18,14 +18,16 @@ LV2 Client:
    - generating the LV2 presets iterate the PresetBank and hence keep the normalization to make the .ttl
 
 VST3 Client:
-   - save/restore is with state chunks from the presetbank
+   - save/restore with state chunks from the presetbank (but state chunks have nothing to do with the presetbank actually)
    - can get preset names (but not set them)
    - expose a fake program change parameter, which is used by the host to change the preset (again: normalized)
-   - setting this parametese calls `_presetBank.loadPresetFromHost`, which does the following:
-      *
+   - setting this parameter calls `_presetBank.loadPresetFromHost`, which does the following:
+      * calls `putCurrentStateInCurrentPreset` which store current state into current preset (!!?)
+      * calls `loadFromHost` which put the nth preset values into the parameters
 
+AAX Client:
+   - save/restore with state chunks from the presetbank
+   - generating the AAX presets iterate the PresetBank and hence keep the normalization to make the .tfx, where the state chunk is wrapped.
 
-    loadPresetFromHost
-
-
-`PresetBank`
+AU Client:
+   - 
