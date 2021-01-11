@@ -26,9 +26,21 @@ Configuration options are created as a last resort strategy. **Every configurati
 These options will be the default in the future. You can define the futureXXX version identifier to get the future behaviour in advance.
 
 
-There are no pending options right now.
+## `VST2Chunks`
 
+**Name:** `futureVST2Chunks` or `legacyVST2Chunks`
 
+**Goal:** Historically Dplug made the mistake of not using VST 2.4 chunks from the get go. Hosts save parameter values themselves.
+Lack of chunks prevents saving arbitrary internal data in addition to parameters. Using chunks allows new types of plugins (samplers, convolution...) that required more data than provided by parameters. Fixing this does not improve the situation of parameters with regards to remapping, and it's not clear for removing/adding them. `VST2Chunks` does not yet introduce a new chunk format that would allow for internal custom state.
+
+`futureVST2Chunks` enable VST2 chunks. `legacyVST2Chunks` leave them disabled, which is the original behaviour.
+
+**Introduced in:** Dplug v10
+
+**Made default in:** ???
+
+**What is breaking?**: 
+   * User sessions will break for the VST 2.4 format. This is VERY disrupting for the user, and you should not attempt to use chunks without providing an incompatible MAJOR version of your product.
 
 
 # Accepted Dplug's Options
