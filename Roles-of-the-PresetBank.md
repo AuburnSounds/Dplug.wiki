@@ -1,6 +1,6 @@
 `Preset` is an aggregate (preset name + N normalized parameters)
 
-`PresetBank` is an aggregate (
+`PresetBank` is an aggregate (M presets + "current" index)
 
 `PresetBank` and `Preset` fulfills many different roles that we need to analyze.
 
