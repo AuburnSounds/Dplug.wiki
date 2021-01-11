@@ -39,7 +39,7 @@
    - describing factory presets (`kAudioUnitProperty_FactoryPresets`) needs a lot of CoreFoundation scaffolding
 
 **VST2 Client:**
-   - save/restore with host-provided mechanism, we'd like to go into chunks
+   - save/restore with host-provided mechanism, we'd like to go into chunks instead
    - can set and get the current preset index. Setting is done with: `loadPresetFromHost`
    - can get **and set** preset name
    - `effGetChunk` returns "preset" and "bank" chunks: one contain just the preset and the other contains the whole bank. They are **only** used in VST2.4 when chunks are activated.
