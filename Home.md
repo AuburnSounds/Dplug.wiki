@@ -63,6 +63,8 @@ Welcome to the Dplug Wiki!
 
 ## Technical
 
+- [Architecture.md](https://github.com/AuburnSounds/Dplug/blob/master/ARCHITECTURE.md)
+
 - [List of supported hosts](Host-Support)
 
 - [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
