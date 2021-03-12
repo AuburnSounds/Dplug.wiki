@@ -63,9 +63,23 @@ eg:
 ## Step 3. VST2 Configuration
 
 > Initially, Dplug didn't have VST3 support. That's why *VST2* is usually referred to as *VST* (no version number) in Dplug.
+> Since Dplug v11, all names have been mentionning either VST2 or VST3 explicitely.
 
-Add a configuration with a name starting with `VST` in your plugin project.
+Add a configuration with a name starting with `VST2` in your plugin project (or just `VST` for DPlug <= v10)
 
+Dplug v11:
+```json
+"configurations": [
+    {
+        "name": "VST2-PLATINUM-EDITION",
+        "versions": ["VST2"],
+        "targetType": "dynamicLibrary",
+        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst2.lst", "-dead_strip" ]
+    }
+]
+```
+
+Dplug v10:
 ```json
 "configurations": [
     {
@@ -77,7 +91,7 @@ Add a configuration with a name starting with `VST` in your plugin project.
 ]
 ```
 
-You can find `module-vst.lst` in the `distort` or `clipit` examples.
+You can find `module-vst2.lst` in the `distort` or `clipit` examples.
 
 
 ## Step 4. Building with `dplug-build`
@@ -85,7 +99,7 @@ You can find `module-vst.lst` in the `distort` or `clipit` examples.
 Build with the right configuration:
 
 ```
-$ dplug-build -c VST-PLATINUM-EDITION
+$ dplug-build -c VST2-PLATINUM-EDITION
 ```
 
 ## Legal info
