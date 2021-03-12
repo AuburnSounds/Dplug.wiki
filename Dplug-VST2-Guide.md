@@ -74,7 +74,8 @@ Dplug v11:
         "name": "VST2-PLATINUM-EDITION",
         "versions": ["VST2"],
         "targetType": "dynamicLibrary",
-        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst2.lst", "-dead_strip" ]
+        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst2.lst", "-dead_strip" ],
+        "lflags-linux-ldc": [ "--version-script=module-vst2.ver" ]
     }
 ]
 ```
@@ -86,12 +87,13 @@ Dplug v10:
         "name": "VST-PLATINUM-EDITION",
         "versions": ["VST"],
         "targetType": "dynamicLibrary",
-        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst.lst", "-dead_strip" ]
+        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst.lst", "-dead_strip" ],
+        "lflags-linux-ldc": [ "--version-script=module-vst.ver" ]
     }
 ]
 ```
 
-You can find `module-vst2.lst` in the `distort` or `clipit` examples.
+You can find `module-vst2.lst` and `module-vst2.ver` in the `distort` or `clipit` examples.
 
 
 ## Step 4. Building with `dplug-build`
