@@ -69,6 +69,8 @@ Welcome to the Dplug Wiki!
 
 - [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
 
+- [How resizing works in Dplug](How-resizing-works-in-Dplug)
+
 - [Untold Dplug assumptions](Untold-Dplug-assumptions)
 
 - [Roles of the PresetBank](Roles-of-the-PresetBank)
