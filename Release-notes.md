@@ -1,5 +1,5 @@
 ### Release notes
-- Dplug v11.0 **WORK IN PROGRESS, USE v10 FOR THE TIME BEING.**
+- Dplug v11.0 (12th Mar 2021) **WORK IN PROGRESS, USE v10 FOR THE TIME BEING.**
   * **BREAKING** `gfm:math` has been moved to a new subpackage `dplug:math`. 
     The new package provides only vectors, matrices, and boxes (rectangles).
     This will help reduce build time and maintenance load, as `gfm:math` can be abandoned now.
