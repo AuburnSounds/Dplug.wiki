@@ -1,4 +1,9 @@
 ### Release notes
+- Dplug v11.0 **WORK IN PROGRESS, USE v10 FOR THE TIME BEING.**
+  * **BREAKING** `gfm:math` has been moved to a new subpackage `dplug:math`. 
+    The new package provides only vectors, matrices, and boxes (rectangles).
+    This will help reduce build time and maintenance load, as `gfm:math` can be abandoned now.
+    You should replace `import gfm.math.xxxx;` by `import dplug.math.xxxx;`.
 
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
   * **NEW** Now supporting macOS Big Sur, and Apple Silicon architecture (`arm64`).
