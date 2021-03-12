@@ -69,7 +69,7 @@ Welcome to the Dplug Wiki!
 
 - [Understanding Dirtiness in Dplug](Understanding-Dirtiness-in-Dplug) _If you really want to know how dirtiness is handled._
 
-- [How resizing works in Dplug](How-resizing-works-in-Dplug)
+- [How resizing works in Dplug](https://github.com/AuburnSounds/Dplug/issues/64)
 
 - [Untold Dplug assumptions](Untold-Dplug-assumptions)
 
