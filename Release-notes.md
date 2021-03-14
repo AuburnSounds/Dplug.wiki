@@ -4,6 +4,14 @@
     The new package provides only vectors, matrices, and boxes (rectangles).
     This will help reduce build time and maintenance load, as `gfm:math` can be abandoned now.
     You should replace `import gfm.math.xxxx;` by `import dplug.math.xxxx;`.
+
+  * **BREAKING** all "VST" names are now replaced by "VST2" names to disambiguate with "VST3".
+    To upgrade your plugins:
+    1. replace your dependencies upon `dplug:vst` into `dplug:vst2`.
+    2. VST 2.4 configurations must now start with a `VST2` prefix instead of just a `VST` prefix.
+    3. Update your `dub.json` according to the [Dplug VST2 guide](Dplug-VST2-Guide) for Dplug v11.
+    4. For convention, `module-vst.lst` was renamed to `module-vst2.lst`. Same for `module-vst.ver` renamed in `module-vst2.ver`.
+
   * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package.
 
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
