@@ -12,6 +12,7 @@
     2. VST 2.4 configurations in your `dub.json` must now start with a `VST2` prefix instead of just a `VST` prefix.
     3. For convention, `module-vst.lst` was renamed to `module-vst2.lst`. Same for `module-vst.ver` renamed in `module-vst2.ver`. These file names must be renamed both in your project tree, and in `dub.json`.
     4. Update your `dub.json` according to the [Dplug VST2 guide](Dplug-VST2-Guide) for Dplug v11.
+    5. Build a newer `dplug-build` based upon Dplug v11.
 
   * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package.
 
