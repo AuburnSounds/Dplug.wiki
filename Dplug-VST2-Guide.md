@@ -50,15 +50,25 @@ reboot
 
 ## Step 2. Modifying `dub.json`
 
-Add a `dplug:vst` dependency in your plugin's `dub.json`
+_(Dplug v11)_ Add a `dplug:vst2` dependency in your plugin's `dub.json`
+
+```json
+"dependencies":
+{
+    "dplug:vst2": "~>11.0"
+}
+```
+
+_(Dplug v10)_ Add a `dplug:vst` dependency in your plugin's `dub.json`
 
 eg:
 ```json
 "dependencies":
 {
-    "dplug:vst": "~>8.0"
+    "dplug:vst": "~>10.0"
 }
 ```
+
 
 ## Step 3. VST2 Configuration
 
