@@ -5,12 +5,13 @@
     This will help reduce build time and maintenance load, as `gfm:math` can be abandoned now.
     You should replace `import gfm.math.xxxx;` by `import dplug.math.xxxx;`.
 
-  * **BREAKING** all "VST" names are now replaced by "VST2" names to disambiguate with "VST3".
+  * **BREAKING** all "VST" names are now replaced by "VST2" names.
+    This renaming concern everything related to VST 2.4 in Dplug: subpackage name, module identifiers, configurations...
     To upgrade your plugins:
-    1. replace your dependencies upon `dplug:vst` into `dplug:vst2`.
-    2. VST 2.4 configurations must now start with a `VST2` prefix instead of just a `VST` prefix.
-    3. Update your `dub.json` according to the [Dplug VST2 guide](Dplug-VST2-Guide) for Dplug v11.
-    4. For convention, `module-vst.lst` was renamed to `module-vst2.lst`. Same for `module-vst.ver` renamed in `module-vst2.ver`.
+    1. replace your dependencies upon `dplug:vst` into `dplug:vst2` in your `dub.json`.
+    2. VST 2.4 configurations in your `dub.json` must now start with a `VST2` prefix instead of just a `VST` prefix.
+    3. For convention, `module-vst.lst` was renamed to `module-vst2.lst`. Same for `module-vst.ver` renamed in `module-vst2.ver`. These file names must be renamed both in your project tree, and in `dub.json`.
+    4. Update your `dub.json` according to the [Dplug VST2 guide](Dplug-VST2-Guide) for Dplug v11.
 
   * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package.
 
