@@ -14,7 +14,23 @@
     4. Update your `dub.json` according to the [Dplug VST2 guide](Dplug-VST2-Guide) for Dplug v11.
     5. Build a newer `dplug-build` based upon Dplug v11.
 
-  * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package.
+  * **BREAKING** The semantics of `UIElement.reflow()` method and  `UIElement.position` setter have changed.
+     - changing the position with the `UIElement.position` setter now invalidates graphics buffers and call `reflow()` to compute children placement.
+     - the new goal of the `reflow()` method is to only position children. It can use the `position` _getter_ for that.
+
+     **Example:**
+     ```d
+      // What this line does:
+      // 1. Update _widget._position field
+      // 2. Call `_widget.setDirtyWhole()` on new and former _position
+      // 3. Call `_widget.reflow()` to recompute `_widget`'s children position.
+      _widget.position = rectangle(20, 20, 60, 60);
+      ``` 
+      Using the `position` setter is the preferred method of moving an object. Do not use `_position` directly.
+
+  * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package. Normally you don't have anything to do, as this is an internal Dplug dependency.
+
+
 
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
   * **NEW** Now supporting macOS Big Sur, and Apple Silicon architecture (`arm64`).
