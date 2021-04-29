@@ -1,10 +1,11 @@
 ### Release notes
-- Dplug v11.0 (12th Mar 2021) **WORK IN PROGRESS, USE v10 FOR THE TIME BEING.**
+- Dplug v11.0 (12th Mar 2021) **v11.0.7+ has support for Windows and Linux resizing, but not macOS. WIP.**
 
-  * **NEW** Support for plugin resizing. **_Currently broken almost everywhere, avoid._**  
+  * **NEW** Support for plugin resizing.
     You can declare your UI resizable by giving a `SizeConstraints` to `UIPBRBackground`/`UIFlatBackground` constructor.  
     Add a `UIWindowResizer` widget to provide a way to change size of the UI dynamically.  
-    You will have to implement `reflow()` for each resizable element in your interface.
+    You will have to implement `reflow()` for each resizable element in your interface.  
+    The Distort and ClipIt examples are there to give you code snippets to copy.
 
   * **BREAKING** `gfm:math` has been moved to a new subpackage `dplug:math`. 
     The new package provides only vectors, matrices, and boxes (rectangles).
