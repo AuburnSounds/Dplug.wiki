@@ -88,7 +88,7 @@ It is recommended to put `dplug-build` in your `PATH`.
 - On Windows, copy `dplug-build.exe` to a directory that is in your `PATH` environment variable.
 - On macOS, you can use the following command:
   ```
-  sudo ln -s /my/path/to/Dplug/tools/dplug-build/dplug-build /usr/local/bin/dplug-build`
+  sudo ln -s /my/path/to/Dplug/tools/dplug-build/dplug-build /usr/local/bin/dplug-build
   ```
 
 > **Why another build tool?**
