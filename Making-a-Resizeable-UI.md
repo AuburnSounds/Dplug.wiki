@@ -1,7 +1,7 @@
 The `CliptIt` and `Distort` examples are the reference examples to copy in order to make your UI resizeable.
 Making your UI resizeable necessitates to read this guide though.
 
-Here is a step by step guide to make an existing UI resizeable.
+Here is a step by step guide to make a new or existing UI resizeable.
 
 
 ***
