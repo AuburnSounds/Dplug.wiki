@@ -38,7 +38,7 @@ Several options exist to get one `SizeConstraints`.
   ```
   super( makeSizeConstraintsContinuous(640, 480, 0.5f, 2.0f) );
   ```
-  **This is currently discouraged, as it stresses memory and CPU more, ultimately being less responsive than `makeSizeConstraintsDiscrete`.
+  **This is currently discouraged, as it stresses memory and CPU more, ultimately being less responsive than `makeSizeConstraintsDiscrete`.**
 
 
 - `makeSizeConstraintsBounds`
@@ -57,6 +57,16 @@ Several options exist to get one `SizeConstraints`.
 
   This is a better fit for plugins that can adapt their content to different aspect ratios.
 
+
+STEP 2 - add a reflow method
+
+STEP 3 - add a resizer widget
+
+STEP 4 - upscale or adapt existing graphics, using the largest size as reference
+
+STEP 5 - (optional) delay resizing to first draw at that size
+
+In general, `reflow()` should be relatively quick to execute.
 
 
 
