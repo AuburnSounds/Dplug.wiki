@@ -6,7 +6,7 @@ _Here is a step by step guide to make your plug-in UI resizeable._
 ***
 
 
-## STEP 1. Create your UI with a `SizeConstraints`.
+## STEP 1. Create your UI with a `SizeConstraints`
 
 The constructor of `FlatBackgroundGUI` and `PBRBackgroundGUI`, instead of just a fixed pixel size, can take a `SizeConstraints` that describes valid user size (and the initial size).
 
