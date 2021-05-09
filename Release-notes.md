@@ -1,5 +1,5 @@
 ### Release notes
-- Dplug v11.0 (12th Mar 2021) _Recommended Dplug >= 11.0.8._
+- Dplug v11.0 (12th Mar 2021) _Recommended Dplug >= 11.0.9._
 
   * **NEW** Support for plugin resizing.
     You can declare your UI resizable by giving a `SizeConstraints` to `UIPBRBackground`/`UIFlatBackground` constructor.  
