@@ -78,6 +78,10 @@ override void reflow()
 {
     // necessary for PBRBackgroundGUI and FlatBackgroundGUI
     super.reflow(); 
+
+    // Get width and height of widget
+    int W = position.width;
+    int H = position.height;    
     
     // Get a scale factor for how the UI is resized. Note that this example is for fixed aspect-ratio.
     float S = W / cast(float)(context.getDefaultUIWidth());             
