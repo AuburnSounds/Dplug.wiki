@@ -26,7 +26,7 @@ Several options exist to get one `SizeConstraints`.
 
   This doesn't allow resizing. It is the default that happens when no `SizeConstraints` is provided.
   ```d
-  super( makeSizeConstraintsFixed(640, 480);
+  super( makeSizeConstraintsFixed(640, 480) );  // equivalent to the former `super(640, 480);`
   ```
 
 
@@ -51,7 +51,7 @@ Several options exist to get one `SizeConstraints`.
   int defaultHeight = 640;
   int minHeight     = defaultHeight / 2;
   int maxHeight     = defaultHeight * 2;
-  super( makeSizeConstraintsBounds(minWidth, maxWidth, minHeight, maxHeight, defaultWidth, defaultHeight);
+  super( makeSizeConstraintsBounds(minWidth, maxWidth, minHeight, maxHeight, defaultWidth, defaultHeight) );
   ```
 
   This is a better fit for plugins that can adapt their content to different aspect ratios.
