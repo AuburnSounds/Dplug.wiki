@@ -124,6 +124,8 @@ _resizerCorner.position = rectangle(W-30, H-30, 30, 30);
 Without this corner resizer, the plugin will only be resizeable in VST3.
 You can also make your own resizer widget.
 
+To use `UIWindowResizer`, you will need `dplug:flat-widgets` as dependency.
+
 
 ***
 
