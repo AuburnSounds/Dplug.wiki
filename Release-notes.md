@@ -35,7 +35,7 @@
 
   * `dplug:cocoa` and `dplug:carbon` merged into a new `dplug:macos` sub-package. Normally you don't have anything to do, as this is an internal Dplug dependency.
 
-
+***
 
 - Dplug v10.0 (27th Oct 2020) _Compilers below LDC 1.24 are now unsupported. Recommended Dplug >= 10.0.5._
   * **NEW** Now supporting macOS Big Sur, and Apple Silicon architecture (`arm64`).
