@@ -164,7 +164,8 @@ At runtime, these resource images are now downscaled by widgets.
 
 ***
 
+## STEP 5 - Avoid double the `scaleByFactor` trap.
 
 **Warning: watch out for this subtle trap with `dirtyRect` and scaled rectangles.**
 
-When you compute a sub-rectangle position with `scaleByFactor`, with the widget positionned itself with `scaleByFactor`, it's easy to pass to `setDirty` a rect that is outside `_position`. Clip it.
+When you compute a sub-rectangle position with `scaleByFactor`, with the widget positionned itself with `scaleByFactor`, it's easy to pass to `setDirty` a rect that is outside `_position`. Clip the dirty rect to the width and height of the widget.
