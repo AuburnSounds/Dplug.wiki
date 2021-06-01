@@ -18,9 +18,8 @@ All other versions are **minor** versions changes. Dplug assumes that you will k
 - You can't remove a `Parameter`
 - You can't remap a `FloatParameter` values, or add an option to an `IntegerParameter`, since it would break existing sessions. **You can't change existing** `Parameter`.
 - You **may try to** add a `Parameter` at the **end** of the list of parameters constructed in `buildParams()`. It is currently unknown if this keeps compatibility in all DAW. Avoid if you can.
-- You can **add** presets (TBD what's allowed). If you _remove_ presets AAX preset switching may fail on removed ones.
-- update the **minor and/or patch** number of  `publicVersion` in `plugin.json` to reflect the version change
-- You can't remove a preset. This will cause problems in AAX on macOS. Preset file will get merged with the previous version presets in te case of a minor update, and this will break code signing of the bundle. Generally, you shouldn't remove presets between the demo version and full version of your plugins, for the same reason.
+- You can **add** presets. You can't **remove** a preset. This will cause problems in AAX on macOS. Preset file will get merged with the previous version presets in the case of a minor update, and this will break code signing of the bundle. Generally, you shouldn't remove presets between the demo version and full version of your plugins, for the same reason.
 
+**Update the minor and/or patch** number of  `publicVersion` in `plugin.json` to reflect the version change.
 Such a plugin is considered the same than previous versions by hosts.
 Hence, you are not allowed to change save compatibility.
