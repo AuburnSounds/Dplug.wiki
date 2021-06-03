@@ -1,4 +1,4 @@
-Dplug-powered plug-ins are known to work in the following hosts:
+Dplug-powered plug-ins are known to work in the following Desktop hosts:
 
 - Ableton Live 8, 9, 10, 11
 - Acoustica Mixcraft 8
