@@ -4,7 +4,7 @@
 - No aux input. External sidechain is not properly supported. It _may_ be supported for VST2 and AU client, but hasn't been tested.
 - Parameter-smoothing has to be built inside the plug-in. Hence, with VST3 we only take the latest parameter value into consideration for the buffer, since parameter value have to be smoothed anyway.
 - Internal bypass parameters are not exported to the host. Host bypass parameters are synthesized and thus not fully correct.
-- Latency is purely dependent on the samplerate. No parameter change can trigger a latency-change for now.
+- Latency is purely dependent on the samplerate. No parameter change can trigger a latency-change for now. You have to reasonably compensate for latency internally.
 - No dynamic parameter number change, or dynamic I/O change.
 
 Such assumptions will have to be relaxed long-term.
