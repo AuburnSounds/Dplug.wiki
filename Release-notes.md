@@ -2,8 +2,7 @@
 - Dplug v11.0 (12th Mar 2021) _Recommended Dplug >= 11.0.9._
 
   * **NEW** Support for plugin resizing.
-    There is a full guide in the Wiki: [Making a Resizeable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Resizeable-UI)
-    
+    There is a full guide in the Wiki: [Making a Resizeable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Resizeable-UI).
 
   * **BREAKING** `gfm:math` has been moved to a new subpackage `dplug:math`. 
     The new package provides only vectors, matrices, and boxes (rectangles).
