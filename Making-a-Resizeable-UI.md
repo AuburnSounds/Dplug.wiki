@@ -135,6 +135,15 @@ To use `UIWindowResizer`, you will need `dplug:flat-widgets` as dependency.
 
 Obviously, as `FlatBackgroundGUI` and `PBRBackgroundGUI` now scales images to the selected user size, you will have some **work** to do to upscale existing the graphics to a larger size, in order to avoid blurriness. Using the largest size when visualizing may help.
 
+For a brand new UI:
+- Design the UI at the largest size.
+- JPEG should probably be saved in 4:2:0 to save binary size.
+
+For legacy graphics:
+- `waifu2x` can be used to upscale the more photographics parts of the UI: http://waifu2x.udp.jp/
+- Burn-in text usually has to be redone at a larger scale, or turned into a programmatic label.
+- Logos, filmstrips controls... must be upscaled too.
+
 
 ### At runtime
 
