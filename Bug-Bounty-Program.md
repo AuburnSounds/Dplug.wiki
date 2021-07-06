@@ -6,7 +6,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 |-|-|-|-|
 | Live + AU + Mac (unconfirmed) | [#513](https://github.com/AuburnSounds/Dplug/issues/513) | Auburn Sounds | $120 |
 | dplug-build --publish for Mac | [#438](https://github.com/AuburnSounds/Dplug/issues/438) | Auburn Sounds | $80 |
-| Akai MPC support              | [#435](https://github.com/AuburnSounds/Dplug/issues/435) | Auburn Sounds | $150 |
 | Dragging widgets in examples  | [#311](https://github.com/AuburnSounds/Dplug/issues/311) | Auburn Sounds | $60 |
 | Live + loading saved FXB (unconfirmed)      | [#461](https://github.com/AuburnSounds/Dplug/issues/461) | Auburn Sounds | $100 |
 | Better specular exponents     | [#430](https://github.com/AuburnSounds/Dplug/issues/430) | Auburn Sounds | $300 |
