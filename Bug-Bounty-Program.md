@@ -9,7 +9,7 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 | Live + loading saved FXB (unconfirmed)      | [#461](https://github.com/AuburnSounds/Dplug/issues/461) | Auburn Sounds | $100 |
 | Better specular exponents     | [#430](https://github.com/AuburnSounds/Dplug/issues/430) | Auburn Sounds | $300 |
 | Reduce memory usage           | [#554](https://github.com/AuburnSounds/Dplug/issues/554) | Auburn Sounds | $90 |
-| Support macOS 10.10/10.11 | [#545]https://github.com/AuburnSounds/Dplug/issues/545) | Auburn Sounds | $350 |
+| Support macOS 10.10/10.11 | [#545](https://github.com/AuburnSounds/Dplug/issues/545) | Auburn Sounds | $350 |
 
 
 
