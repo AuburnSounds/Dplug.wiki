@@ -4,7 +4,6 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue | Sponsor | Proposed price | 
 |-|-|-|-|
-| Live + AU + Mac (unconfirmed) | [#513](https://github.com/AuburnSounds/Dplug/issues/513) | Auburn Sounds | $120 |
 | dplug-build --publish for Mac | [#438](https://github.com/AuburnSounds/Dplug/issues/438) | Auburn Sounds | $80 |
 | Dragging widgets in examples  | [#311](https://github.com/AuburnSounds/Dplug/issues/311) | Auburn Sounds | $60 |
 | Live + loading saved FXB (unconfirmed)      | [#461](https://github.com/AuburnSounds/Dplug/issues/461) | Auburn Sounds | $100 |
