@@ -8,6 +8,8 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 | Dragging widgets in examples  | [#311](https://github.com/AuburnSounds/Dplug/issues/311) | Auburn Sounds | $60 |
 | Live + loading saved FXB (unconfirmed)      | [#461](https://github.com/AuburnSounds/Dplug/issues/461) | Auburn Sounds | $100 |
 | Better specular exponents     | [#430](https://github.com/AuburnSounds/Dplug/issues/430) | Auburn Sounds | $300 |
+| Reduce memory usage           | [#554](https://github.com/AuburnSounds/Dplug/issues/554) | Auburn Sounds | $90 |
+
 
 _Insert your offer here. The Sponsor is hereby making public its willingness to pay for work on that Issue._
 _What may or may not follow is a private arrangement between the sponsor(s) of a bounty and an available freelancer._
