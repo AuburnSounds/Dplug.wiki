@@ -1,5 +1,10 @@
 ### Release notes
-- Dplug v11.0 (12th Mar 2021) _Recommended Dplug >= 11.0.9._
+- Dplug v12.0 (10th Jul 2021)
+  * **BREAKING** Starting with DMDFE 2.097 builtin complex numbers are deprecated in D.  
+    Dplug now uses `std.complex` instead.  
+    This may create changes in performance and precision unfortunately. Be sure to check your plugin results with the `bench` tool.
+
+- Dplug v11.0 (12th Mar 2021) _Recommended Dplug == 11.0.18._
 
   * **NEW** Support for plugin resizing.
     There is a full guide in the Wiki: [Making a Resizeable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Resizeable-UI).
