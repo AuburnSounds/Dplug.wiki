@@ -4,6 +4,7 @@
     Dplug now uses `std.complex` instead.  
     This may create changes in performance and precision unfortunately. Be sure to check your plugin results with the `bench` tool.
   * The `dplug:fft` package is now replacing the `pfft` package.
+  * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
 
 - Dplug v11.0 (12th Mar 2021) _Recommended Dplug == 11.0.18._
 
