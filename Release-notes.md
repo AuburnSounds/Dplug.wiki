@@ -1,8 +1,7 @@
 ### Release notes
 - Dplug v12.0 (10th Jul 2021)
   * **BREAKING** Starting with DMDFE 2.097 builtin complex numbers are deprecated in D.  
-    Dplug now uses `std.complex` instead.  
-    This may create changes in performance and precision unfortunately. Be sure to check your plugin results with the `bench` tool.
+    Dplug now uses `std.complex` instead. In practice this produces no change in performance of precision.
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
 
