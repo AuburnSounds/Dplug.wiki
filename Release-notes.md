@@ -1,9 +1,20 @@
 ### Release notes
 - Dplug v12.0 (10th Jul 2021) _Supported LDC >= 1.24_
+  * **BREAKING** if you are upgrading to a LDC >= 1.27, you need to change your `dub.json` plugin files (in order to keep a static D runtime for Windows builds).
+    The line:
+
+        "dflags-windows-ldc": ["-mscrtlib=libcmt"],
+
+    needs to be become:
+
+        "dflags-windows-ldc": ["-mscrtlib=libcmt","-fvisibility=hidden", "-link-defaultlib-shared=false"],
+
   * **BREAKING** Starting with DMDFE 2.097 builtin complex numbers are deprecated in D.  
     Dplug now uses `std.complex` instead. In practice this produces no change in performance of precision.
+    You must replace your usage of `cfloat` and `cdouble` by `Complex!float` and `Complex!double`.
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
+  * 35% faster PNG loading and 12% faster JPEG loading.
 
 ***
 
