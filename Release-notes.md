@@ -1,11 +1,11 @@
 ### Release notes
-- Dplug v12.0 (10th Jul 2021)
+- Dplug v12.0 (10th Jul 2021) _Supported LDC >= 1.24_
   * **BREAKING** Starting with DMDFE 2.097 builtin complex numbers are deprecated in D.  
     Dplug now uses `std.complex` instead. In practice this produces no change in performance of precision.
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
 
-- Dplug v11.0 (12th Mar 2021) _Recommended Dplug == 11.0.18._
+- Dplug v11.0 (12th Mar 2021) _Recommended Dplug == 11.0.18. Supported LDC >= 1.24 and <= 1.26_
 
   * **NEW** Support for plugin resizing.
     There is a full guide in the Wiki: [Making a Resizeable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Resizeable-UI).
