@@ -5,6 +5,8 @@
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
 
+***
+
 - Dplug v11.0 (12th Mar 2021) _Recommended Dplug == 11.0.18. Supported LDC >= 1.24 and <= 1.26_
 
   * **NEW** Support for plugin resizing.
