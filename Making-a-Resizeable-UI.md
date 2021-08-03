@@ -21,6 +21,15 @@ Several options exist to get one `SizeConstraints`.
   static immutable float[7] ratios = [0.5f, 0.75f, 1.0f, 1.25f, 1.5f, 1.75f, 2.0f];
   super( makeSizeConstraintsDiscrete(640, 480, ratios) );
   ```
+- `makeSizeConstraintsDiscreteXY` _(recommended)_
+
+  This allows separate discrete ratios for horizontal and vertical size. 
+  Width and height of the plugin are scaled by the two selected ratios.
+  ```d
+  static immutable float[7] ratiosX = [0.5f, 0.75f, 1.0f, 1.25f, 1.5f, 1.75f, 2.0f];
+  static immutable float[1] ratiosY = [1.0f];
+  super( makeSizeConstraintsDiscreteXY(640, 480, ratiosX, ratiosY) ); // plugin can only be resized alongside X dimension, with 7 possible widths.
+  ```
 
 - `makeSizeConstraintsFixed`
 
@@ -37,8 +46,6 @@ Several options exist to get one `SizeConstraints`.
   ```d
   super( makeSizeConstraintsContinuous(640, 480, 0.5f, 2.0f) );
   ```
-  **Note: This is currently discouraged, as it stresses memory and CPU more, ultimately being less responsive than `makeSizeConstraintsDiscrete`.**
-
 
 - `makeSizeConstraintsBounds`
 
