@@ -24,7 +24,7 @@ Several options exist to get one `SizeConstraints`.
 - `makeSizeConstraintsDiscreteXY` _(recommended)_
 
   This allows separate discrete ratios for horizontal and vertical size. 
-  Width and height of the plugin are scaled by the two selected ratios.
+  Width and height of the plugin are scaled by the two selected ratios. **Not** preserving aspect-ratio.
   ```d
   static immutable float[7] ratiosX = [0.5f, 0.75f, 1.0f, 1.25f, 1.5f, 1.75f, 2.0f];
   static immutable float[1] ratiosY = [1.0f];
