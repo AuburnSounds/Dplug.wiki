@@ -15,6 +15,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Magix Music Maker 27
 - Mixbus32c 6
 - OBS Studio 25
+- Orion 8.6
 - Qtractor 
 - Renoise 3.1.0
 - Rogue Amoeba Audio Hijack 3.5.6
