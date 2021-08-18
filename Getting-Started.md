@@ -30,7 +30,7 @@ $ dmd --version    # the DMD compiler
 $ ldc2 --version   # the LDC compiler
 ```
 LDC is recommended compiler for all final builds.
-DMD can be used in development to get faster build times.
+DMD can eventually be used in development on Windows to get faster build times.
 
 
 A large majority of D programs can be built simply using:
@@ -40,6 +40,9 @@ $ dub
 
 That's it! Welcome to D.
 
+> **Specific instructions for macOS Big Sur and M1**  
+> If you are running on Apple Silicon, be sure to use the **x86_64** LDC version.  
+> That build is a cross-compiler, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
 
 ***
 
@@ -97,6 +100,8 @@ It is recommended to put `dplug-build` in your `PATH`.
 >  - `dplug-build` manages code signing and notarization, which is now mandatory for software distribution.
 >  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats without compilation errors.
 
+> **Specific instructions for macOS Big Sur and M1**  
+> `dplug-build` must be built as a x86_64 executable (`dub -a x86_64`)
 
 
 ***
