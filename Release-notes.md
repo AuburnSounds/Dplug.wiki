@@ -14,7 +14,8 @@
     You must replace your usage of `cfloat` and `cdouble` by `Complex!float` and `Complex!double`.
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
-  * 35% faster PNG loading and 12% faster JPEG loading, also lower memory usage.
+  * Lower memory usage, faster PNG and JPEG loading. For a PBR plug-in, backgrounds are now decoded on the fly at each resize.
+  * Ability to use a 10-bit PNG as depth in  `PBBackgroundGUI`.
 
 ***
 
