@@ -12,13 +12,13 @@ The plugin interfaces (required!) are missing.
 > **VST SDK v3.6.10** is the latest version suitable.
 > <br/>Starting with *VST SDK v3.6.11* those VST2 plugin interfaces are removed.
 
-For legal reasons Dplug cannot ship with the *VST2_SDK* by itself. Instead that SDK has to be provided by the user.
+For legal reasons Dplug canot shippped with the proprietary *VST2_SDK* by itself. Instead the said SDK as to be provided by the user.
 
 1. Do you have a valid licensing agreement for *Steinberg VST 2 Plug-Ins SDK*?
 1. Make sure your copy of the VST SDK contains the VST2 plugin interfaces.
 <br/>Check the `VST2_SDK` folder for whether it has a `pluginterfaces` sub-directory and finally contains those two files: `/VST2_SDK/pluginterfaces/vst2.x/aeffect.h`, `/VST2_SDK/pluginterfaces/vst2.x/aeffectx.h`.
 <br/><br/>**If not:** Maybe you've got an older version of the SDK somewhere?
-<br/>**Still no:** You could try to contact Steinberg and ask kindly for a copy. Otherwise: Sorry, you can't use VST2 with Dplug. There's no other legal way to set you up with the SDK. (Please don't post such requests on the issue tracker. They would come to nothing.)
+<br/>**Still no:** You could try to contact Steinberg and ask kindly for a copy. Otherwise: Sorry, you can't use VST2 with Dplug. There's no other legal way to set you up with the VST2 SDK. (Please don't post such requests on the issue tracker. They would come to nothing.)
 1. Extract your copy of the VST2 SDK to some persistent folder.
 1. Create an environment variable (named `VST2_SDK`) that links to it.
 
@@ -72,8 +72,8 @@ eg:
 
 ## Step 3. VST2 Configuration
 
-> Initially, Dplug didn't have VST3 support. That's why *VST2* is usually referred to as *VST* (no version number) in Dplug.
-> Since Dplug v11, all names have been mentionning either VST2 or VST3 explicitely.
+> Initially, Dplug didn't have VST3 support. That's why *VST2* was usually referred to as *VST* (no version number) in Dplug.
+> Since Dplug v11, all names have been mentioning either VST2 or VST3 explicitly.
 
 Add a configuration with a name starting with `VST2` in your plugin project (or just `VST` for DPlug <= v10)
 
