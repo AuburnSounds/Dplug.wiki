@@ -10,7 +10,7 @@
         "dflags-windows-ldc": ["-mscrtlib=libcmt","-fvisibility=hidden", "-link-defaultlib-shared=false"],
 
   * **BREAKING** Starting with DMDFE 2.097 builtin complex numbers are deprecated in D.  
-    Dplug now uses `std.complex` instead. In practice this produces no change in performance of precision.
+    Dplug now uses `std.complex` instead. In practice this produces no change in performance nor precision.
     You must replace your usage of `cfloat` and `cdouble` by `Complex!float` and `Complex!double`.
   * The `dplug:fft` package is now replacing the `pfft` package.
   * **BREAKING** `dplug.graphics.font.fillText` is not a template anymore. Now only works with `ImageRef!RGBA` and a `const(char)[]`.
