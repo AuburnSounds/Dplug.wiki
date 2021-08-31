@@ -38,6 +38,7 @@ When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort
 
 - Download [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview)
 
+> _Warning: Visual Studio may capture the Debug Output to put it in its Output window, in which case dbgview.exe will be silent._
 
 ### Break this glass if you can't debug on macOS
 
