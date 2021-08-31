@@ -90,23 +90,23 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
   $ sudo ln -s /Applications/PACEAntiPiracy/Eden/Fusion/Versions/5/bin/wraptool /usr/local/bin/wraptool
   ```
  
-- Create a `pace.json` like in the included `msencode` example to have working signing.
-  This require you to fill up product and "wrap configurations" in the PACE Central website.
+- Update your `plugin.json` to use PACE-specific keys like in the included `msencode` example.
+  This requires you to fill up product and "wrap configurations" in the PACE Central website.
   PACE Central is only accessible when cliking on a button in your iLok Licence Manager UI.
   
-- Fills the `pace.json` keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins. `dplug-build` will assist you making this file.
+  Create the needed keys with the required information, so that `dplug-build` can generate code-signed AAX plug-ins. `dplug-build` will assist you making this file. 3 of these keys are specific to PACE, but the other 3 are also needed for making an installer.
 
-  Put this into `pace.json`:
+  Put this into `plugin.json`:
   ```json
-  {
       "iLokAccount": "enter here your iLok account",
       "iLokPassword": "enter here your iLok password, or !PROMPT",
       "keyFile-windows": "enter here your certificate .pfx file",
       "keyPassword-windows": "enter here your certificate private key password, or !PROMPT",
       "developerIdentity-osx": "enter here your Apple Dev ID for Mac, such as \"H7DW761TY2\" (use your own)",
       "wrapConfigGUID": "enter here the desired PACE Central wrap configuration GUID"
-  }
   ```
+
+  **IT IS HIGHLY RECOMMENDED THAT YOU USE !PROMPT FOR PASSWORDS**.
 
 - Because getting certified is long, on Windows you can create a self-signed **temporary** certificate with the SSL.com manager software. Don't use it for final builds.
 
@@ -160,16 +160,9 @@ _You can make 32-bit AAX plug-ins for Pro Tools® 10, (with a 32-bit `dplug-buil
 
 ### How do I install my .p12 certificate on Windows?
 
-You don't have to in order to release AAX. Just make it available from the `pace.json`.
+You don't have to in order to release AAX. Just make it available as a path from `plugin.json`.
 
 
-### How do I install my .p12 certificate on Mac?
-
-Using:
-`$ open /Applications/Utilities/Keychain\ Access.app`
-
-You'll be able to install your "identity", which is useful to release AAX (it's a field in `pace.json` specially for Mac).
-For testing AAX in real conditions though, you might want to remove it temporarily.
 
 
 
