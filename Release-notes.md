@@ -23,6 +23,7 @@
     As `plugin.json` is included in the plugin binary, it is of the utmost importance you use `"!PROMPT"` for password fields.  
     See the [AAX Guide](Dplug-AAX-Guide) for more details.
   * Support for Windows LV2 (32-bit and 64-bit).
+  * **BREAKING** Option `legacyPBRNormals` has been removed. You can't have ugly normals anymore. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
 
 ***
 
