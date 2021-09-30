@@ -18,11 +18,13 @@
   * Lower memory usage, faster PNG and JPEG loading. For a PBR plug-in, backgrounds are now decoded on the fly at each resize.
   * Ability to use a 10-bit PNG as depth in  `PBBackgroundGUI`.
   * Better-looking and faster [normals extraction from depth](https://github.com/AuburnSounds/Dplug/issues/580). 
+  * Anti-aliased specular highlights in PBR.
   * **BREAKING** `pace.json` has disappeared in favor of `plugin.json`.  
     This avoid duplication of 3 codesigning keys in both `pace.json` and `plugin.json`, when building AAX.  
     As `plugin.json` is included in the plugin binary, it is of the utmost importance you use `"!PROMPT"` for password fields.  
     See the [AAX Guide](Dplug-AAX-Guide) for more details.
   * Support for Windows LV2 (32-bit and 64-bit).
+  * Lots of resizing fixes (eg: bad size in macOS, bad size in REAPER and Cubase, glitches).
   * **BREAKING** Option `legacyPBRNormals` has been removed. You can't have ugly normals anymore. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
 
 ***
