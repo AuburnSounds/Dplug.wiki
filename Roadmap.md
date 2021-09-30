@@ -6,16 +6,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2021
 
-- UI resizing
+- Hi-DPI support on macOS
 
-=> https://github.com/AuburnSounds/Dplug/issues/64
-
-
-
-
-
-- Side-chaining (PAUSED)
-
-=> https://github.com/AuburnSounds/Dplug/issues/113
-
-=> https://github.com/AuburnSounds/Dplug/issues/186
+- macOS Monterey support
