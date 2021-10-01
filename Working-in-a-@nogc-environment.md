@@ -136,4 +136,4 @@ Another exception is host applications - using `dplug:host` - will have the runt
 
 In general, `nothrow @nogc` code can be used both by regular code using the runtime and `nothrow @nogc` code.
 
-_Note: There are plans to enable the runtime back in choosen sections. See: https://github.com/AuburnSounds/Dplug/issues/203_
+_Note: Efforts to enable back the runtime have always failed unfortunately. See: https://github.com/AuburnSounds/Dplug/issues/292_
