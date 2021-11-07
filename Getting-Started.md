@@ -14,12 +14,11 @@ _In this tutorial, we'll see:_
 
 ![Dplug logo](https://dplug.org/d.png)
 
-Install a D language compiler. A good starting point is the [VisualD installer](https://linkify.me/CyRKO3s) that bundles everything needed for D.
+Install a D language compiler. A good starting point is the [VisualD installer](https://rainers.github.io/visuald/visuald/StartPage.html) that bundles everything needed for D.
 
 Alternatively:
-- [Get DUB separately](https://linkify.me/SuCUfT1)
-- [Get DMD  separately](https://linkify.me/LkMpSjS)
-- [Get LDC  separately](https://linkify.me/snSptx7)
+- [Get DMD  separately](https://dlang.org/)
+- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
 
 
 At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
