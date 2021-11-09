@@ -4,8 +4,9 @@ This is the current state of Dplug's priorities as seen by Dplug contributors.
 Note that product roadmap sometimes takes priority for Dplug contributors. There is no firm guarantee every listed item will get worked on.
 
 
-# 2021
+# 2022
 
-- Hi-DPI support on macOS
+- MIDI output
+- AAX arm64 (waiting for pro tools)
+- DPI support macOS
 
-- macOS Monterey support
