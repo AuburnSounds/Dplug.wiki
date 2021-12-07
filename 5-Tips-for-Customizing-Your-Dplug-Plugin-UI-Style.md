@@ -87,4 +87,4 @@ The limitation is that you will be stuck with the channel count of `dplug:gui` a
 
 **Difficulty: insane**
 
-The most radical solution is not to use `dplug:gui` at all. If you implement `IGraphics`, you can do anything you want with eg: other window libraries, OpenGL, etc... No one has done it yet but it should be possible.
+The most radical solution is not to use `dplug:gui` at all. If you implement `IGraphics`, you can do anything you want with eg: other window libraries, OpenGL, etc... No one has done it yet but it should be possible. Is that even wise?
