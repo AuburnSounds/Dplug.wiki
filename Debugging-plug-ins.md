@@ -34,7 +34,7 @@ You can use Visual Studio Code and the `native-debug` extension
 
 **tl;dr Use** `dplug.core.nogc.debugLog` **for printf-debugging**.
 
-When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort of `printf` replacement, and launch `dbgview.exe` as an Administrator. This enables a barebones print-based debugging.
+When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort of `printf` replacement, and launch `dbgview.exe` **as an Administrator**. This enables a barebones print-based debugging.
 
 - Download [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview)
 
