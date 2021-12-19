@@ -11,7 +11,7 @@ Welcome to the Dplug Wiki!
 
 
 ## News
-- [Release-notes](Release-notes) _What happened with Dplug, instructions for upgrading._
+- [Release-notes](Release-notes) _What happened with Dplug, instructions for upgrading._ **READ THIS! THIS WILL AVOID BUGS FOR YOUR USERS.**
 
 - [Roadmap](Roadmap) _The list of future changes to Dplug._
 
