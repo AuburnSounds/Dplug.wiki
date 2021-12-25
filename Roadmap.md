@@ -6,8 +6,9 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2022
 
+- Wren interpreter as a kind of "imperative CSS" for UI => See issue #601
 - MIDI output
 - AAX arm64 (waiting for pro tools)
 - DPI support macOS
 - work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
-- Wren interpreter as a kind of "imperative CSS" for UI
+
