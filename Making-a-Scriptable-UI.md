@@ -68,11 +68,104 @@ This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-pa
 ## How to enable Wren scripting in your UI
 
 ### STEP 1
+Add the `dplug:wren-support` sub-package as a dependency to you `dub.json`.
+```json
+"dependencies":
+{
+    "dplug:dsp": "~>12.3"
+}
+```
 
 ### STEP 2
+Add a "scripts" string import directory to you `dub.json`.
+```json
+"stringImportPaths": ["scripts"],
+```
 
 ### STEP 3
 
+Create the minimal file `scripts/plugin.wren`.
+```wren
+import "ui" for UI, Element, Point, Size, Rectangle, RGBA
+import "widgets" for <all the classes you need to set properties for from Wren>
+
+class Plugin {
+
+    static createUI() {       
+    }
+
+    static reflow() {
+    }
+}
+```
+
+All Wren output is passed to `debugLog`, and thus is available when debugging.
+Note that a Wren crash is kept silent.
+
+### STEP 4: Adding the Wren VM
+
+In your `gui.d`:
+  1. Add `import dplug.wren;` at top-level.
+  2. Call `context.enableWrenSupport();` in the UI constructor.
+  3. Call `context.disableWrenSupport();` in the UI destructor.
+
+### STEP 5: Setting widgets IDs
+
+Each of your exposed widget should have a unique ID to be queried from Wren.
+
+In your `gui.d` main UI class:
+  1. Add `mixin(fieldIdentifiersAreIDs!MyGUI);` in the UI constructor.
+
+### STEP 6: Expose `@ScriptProperty` to Wren
+
+Wren needs to know which classes exist and what property exists. Dplug thus defines 2 UDAs: `@ScriptExport` and `@ScriptProperty`.
+
+ 1. Mark your top-level UI fields with `@ScriptExport` User-Defined Attribute.
+  
+  ```d
+  @ScriptExport 
+  {
+      UISlider _inputSlider;
+      UIKnob _driveKnob;
+      UISlider _outputSlider;
+      UIOnOffSwitch _onOffSwitch;
+      UILevelDisplay _inputLevel, _outputLevel;
+      UIColorCorrection _colorCorrection;
+      UIImageKnob _imageKnob;
+      UIWindowResizer _resizer;
+  }
+  ```
+
+ 2. Use `context.wrenSupport.registerScriptExports!MyGUI;` in the UI constructor.
+
+If you don't have such a list of fields, you can register individual classes with `context.wrenSupport.registerUIElementClass!UIClass;` instead.
+Same if your fields are not of the final concrete type, but a base class. In those cases, `@ScriptExport` is not necessary.
+
+What this registering does is retrieve information about all fields marked as `@ScriptProperty` in those classes, or their base classes. Thus, you can create your own UI classes with your own `@ScriptProperty` fields.
+
+```d
+class UIMyButton : UIElement
+{
+    @ScriptProperty RGBA color;
+    @ScriptProperty RGBA colorPushed;       // All that exposed to Wren if it knows about UIMyButton.
+    @ScriptProperty float animationSpeed;
+}
+```
+`@ScriptProperty` fields can be of the following types: _(as of Dplug v12.3)_
+- `bool`
+- `byte`/`ubyte`/`short`/`ushort`/`int`/`uint`
+- `float`
+- `double`
+- `RGBA`
+- enums or `L16` (but this is lowered to integers)
+
+
+### STEP 6: Expose `@ScriptProperty` to Wren
+
+debug
+            context.wrenSupport.addModuleFileWatch("plugin", `/my/absolute/path/to/plugin.wren`); // debug => live reload, enter absolute path here
+        else
+            context.wrenSupport.addModuleSource("plugin", import("plugin.wren"));  
 ### STEP 4
 
 ### STEP 5
