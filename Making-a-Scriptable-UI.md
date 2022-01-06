@@ -41,8 +41,9 @@ Here is what you can do from Wren: _(as of Dplug v12.3)_
   ```
 - Plus everything you can normally do in [Wren](https://wren.io/).
 
+---
 
-## Example
+## Full Example
 
 See [`plugin.wren`](https://github.com/AuburnSounds/Dplug/blob/master/examples/distort/scripts/plugin.wren) int he Distort example.
 
@@ -50,6 +51,8 @@ See [`plugin.wren`](https://github.com/AuburnSounds/Dplug/blob/master/examples/d
 This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-package.
 
 - The other imported Wren module is `widgets`, whose code is auto-generated based on what widgets were exposed to Wren.
+
+---
 
 ### Limitations (as of Dplug v12.3)
 - You can **not** create a `UIElement` (or any kind of D object) from script. 
@@ -60,7 +63,18 @@ This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-pa
 - You can't have two `@ScriptExport` classes that are named the same in different D modules.
 - Each `UIElement` you want to modify by script should have a unique ID. Can't traverse UI tree for now.
 
+---
 
 ## How to enable Wren scripting in your UI
 
-## Limitations
+### STEP 1
+
+### STEP 2
+
+### STEP 3
+
+### STEP 4
+
+### STEP 5
+
+### STEP 6
