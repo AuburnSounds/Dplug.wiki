@@ -67,7 +67,7 @@ This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-pa
 
 ## How to enable Wren scripting in your UI
 
-### STEP 1
+### STEP 1: Add `dplug:wren-support` as dependency.
 Add the `dplug:wren-support` sub-package as a dependency to you `dub.json`.
 ```json
 "dependencies":
@@ -76,13 +76,13 @@ Add the `dplug:wren-support` sub-package as a dependency to you `dub.json`.
 }
 ```
 
-### STEP 2
+### STEP 2: Add an import directory
 Add a "scripts" string import directory to you `dub.json`.
 ```json
 "stringImportPaths": ["scripts"],
 ```
 
-### STEP 3
+### STEP 3: Start a script
 
 Create the minimal file `scripts/plugin.wren`.
 ```wren
