@@ -16,7 +16,7 @@ Should you use Wren scripting in your Dplug product?
   - About 200kb of additional binary code in final product.
   - About 1 to 10 mb of additional memory in final product.
   - Slower UI opening and resize, because of scripting overhead.
-  - Another langage to learn, with _significant space, no semicolons, and K&R style_.
+  - Another langage to learn, with _significant space, no semicolons, and K&R style_. 🤔
 
 The benefits of seeing directly your change on screen is interesting, as it hopefully influence the result in a positive manner.
 
