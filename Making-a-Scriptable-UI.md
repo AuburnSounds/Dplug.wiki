@@ -1,5 +1,5 @@
 _Making a plug-in UI is quite a lot of work, often more than the DSP part._  
-_Since Dplug `v12.3.0`, you can use [Wren](https://wren.io/) as an "imperative CSS" to have live-coding in the UI creation process._  
+_Since Dplug `v12.3`, you can use [Wren](https://wren.io/) as an "imperative CSS" to have live-coding in the UI creation process._  
 _This article explains how to add Wren scripting to your plug-in._
 
 ---
