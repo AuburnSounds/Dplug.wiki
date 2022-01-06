@@ -46,7 +46,7 @@ Here is what you can do from Wren: _(as of Dplug v12.3)_
 
 ## Full Example
 
-See [`plugin.wren`](https://github.com/AuburnSounds/Dplug/blob/master/examples/distort/scripts/plugin.wren) int he Distort example.
+See [`plugin.wren`](https://github.com/AuburnSounds/Dplug/blob/master/examples/distort/scripts/plugin.wren) in the Distort example.
 
 - The available exposed API is [`ui.wren`](https://github.com/AuburnSounds/Dplug/blob/master/wren/dplug/wren/ui.wren).
 This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-package.
