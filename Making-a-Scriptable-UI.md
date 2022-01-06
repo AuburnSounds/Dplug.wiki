@@ -160,14 +160,25 @@ class UIMyButton : UIElement
 - enums or `L16` (but this is lowered to integers)
 
 
-### STEP 6: Expose `@ScriptProperty` to Wren
+### STEP 6: Add module sources
 
+Wren needs to know what the `"plugin"` module is, and how to find it.
+
+```d
 debug
-            context.wrenSupport.addModuleFileWatch("plugin", `/my/absolute/path/to/plugin.wren`); // debug => live reload, enter absolute path here
-        else
-            context.wrenSupport.addModuleSource("plugin", import("plugin.wren"));  
-### STEP 4
+    context.wrenSupport.addModuleFileWatch("plugin", `/my/absolute/path/to/plugin.wren`); // debug => live reload, enter absolute path here
+else
+    context.wrenSupport.addModuleSource("plugin", import("plugin.wren"));  
+```
 
-### STEP 5
+**WARNING: It is absolutely necessary to disable live-loading on release, and have a static script instead. Do not use `addModuleFileWatch` in a released plug-in.**
 
-### STEP 6
+### STEP 7: Calling Wren methods
+
+1. Call `context.wrenSupport.callCreateUI();` from your UI constructor.
+2. Call `context.wrenSupport.callReflow();` from your UI `reflow()`
+3. (optional) Call `context.wrenSupport.callReflowWhenScriptsChange(dt);` from your UI `onAnimate()`. This implements live-reload.
+
+
+
+_That's it! Your plug-in is scripted._
