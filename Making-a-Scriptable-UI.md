@@ -23,7 +23,7 @@ _The benefits of seeing directly your change on screen is interesting, as it sho
 
 ## What can you do exactly from Wren?
 
-Here is what you can do as of Dplug v12.3 from Wren:
+Here is what you can do from Wren: _(as of Dplug v12.3)_
 
 - **Set positions** of a `UIElement` at UI creation or reflow.
   ```wren
