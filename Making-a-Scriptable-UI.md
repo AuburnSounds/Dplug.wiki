@@ -61,7 +61,7 @@ This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-pa
 - `@ScriptExport` classes must derive from `UIElement`.
 - Calling a `@ScriptProperty` setter just changes the memory. It does not trigger a redraw by itself. You can't expose methods, just assign fields in some D objects. So: you can't add arbitrary Wren APIs for now, just use `@ScriptExport`/`@ScriptProperty`.
 - Enums are lowered to integers in Wren, they don't have pretty names.
-- You can't have two `@ScriptExport` classes that are named the same in different D modules.
+- You can't expose to Wren two classes that are named the same in different D modules.
 - Each `UIElement` you want to modify by script should have a unique ID. Can't traverse UI tree for now.
 
 ---
