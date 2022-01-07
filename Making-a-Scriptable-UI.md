@@ -10,7 +10,7 @@ Should you use Wren scripting in your Dplug product?
 
 - **Pros:** 
   - Live-code UI widgets graphical properties, and see the result immediately without rebuild.
-  - Your UI code will probably contain large amounts of graphical properties settings. Creating this code is slow, and limited by the speed of your feedback loop.
+  - Your UI code will probably contain large amounts of graphical properties settings. Creating this code is slow, and limited by the speed of your feedback loop. Hence, scripting.
 
 - **Cons:**
   - About 200kb of additional binary code in final product.
