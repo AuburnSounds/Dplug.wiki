@@ -38,6 +38,9 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 
 ## Legal
 - [ ] Have you reproduced copyright notices that must be redistributed in a binary redistribution? (those can go in the user manual or licence)
+- [ ] (VST2) Do you have the Steinberg Agreement to release VST2?
+- [ ] (VST3) Do you have the Steinberg Agreement to release VST2?
+- [ ] (AAX) Do you have the Avid and PACE authorizaton to release AAX?
 - [ ] Do you have a CommonMark licence file for inclusion as `"licensePath"`? 
     * Note that `dplug-build` allows the following macros in license files: `$VENDORNAME`, `$PLUGINNAME`, `$PUBLICVERSION`, `$CURRENTYEAR`.    
 
