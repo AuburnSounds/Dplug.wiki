@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v12.4 (8th Feb 2022)
+  * **NEW** MIDI output support (WIP).
+
 - Dplug v12.3 (6th Jan 2022)
   * **NEW** Add a limited form of Wren scripting support. 
     Read [Making a Scriptable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Scriptable-UI) for details.
