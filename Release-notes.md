@@ -7,7 +7,7 @@
   * **NEW** Add a limited form of Wren scripting support. 
     Read [Making a Scriptable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Scriptable-UI) for details.
   * **NEW** `wav-compare` can output a spectrogram of an audio difference.
-  * double-precision support for the FFT and `FFTAnalyzer`. 
+  * `double` support for the FFT and `FFTAnalyzer`. 
 
 - Dplug v12.0 (10th Jul 2021) _Supported LDC >= 1.24_
   * **BREAKING** if you are upgrading to a LDC >= 1.27, you need to change your `dub.json` plugin files (in order to keep a static D runtime for Windows builds).
