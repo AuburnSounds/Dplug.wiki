@@ -190,6 +190,7 @@ _That's it! Your plug-in is scripted._
 ## Common errors
 
 **"I save my `plugin.wren` but nothing happens."**
+- Can you read the debug output? **Maybe Visual Studio is redirecting it to its Output window.**
 - If your script properly reloading? Try to break into `callReflowWhenScriptsChange()`.
 - Any Wren compile-time error? See debug output.
 - Any trailing semicolon? Wren doesn't have those.
