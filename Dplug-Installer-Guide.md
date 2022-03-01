@@ -78,7 +78,7 @@ See also the [Notarization Guide](./Notarization-Guide) for information about ma
 - **Do not sign with code-signing certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/ **It seems you can't reuse your Windows AAX code-signing certificate for this. Or more exactly, it is unknown.**
 
 
-- Requesting new certificate from Apple require to generate a new .certSigningRequest through `Keychain Access.app`.  
+- Requesting new certificate from Apple require to generate a new `.certSigningRequest` through `Keychain Access.app`.  
   Follow this tutorial: https://stackoverflow.com/questions/12126496/how-to-obtain-certificate-signing-request
 
 ## Example
