@@ -43,6 +43,10 @@ Path to PFX/.p12 keyfile.
 ```
 Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value** `"!PROMPT"` **for security.**
 
+```json
+--- plugin.json ---
+"keyPassword-windows": "$MY_CERT_PASSWORD", 
+```
 
 
 # Mac installer
