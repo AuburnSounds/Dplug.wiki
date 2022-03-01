@@ -1,6 +1,6 @@
 Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer.
 
-You'll need a `dplug-build` built from Dplug v8.4.0 or later. 
+You'll need a `dplug-build` built from the Dplug version you use in your plugins.
 - Installers work with all supported plug-in formats
 - User can select which format she installs
 - Everything is signed with timestamps
