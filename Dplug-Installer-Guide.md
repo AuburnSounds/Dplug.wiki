@@ -35,13 +35,13 @@ Optional 150x57 BMP image to use in the installer. **This image has to be saved 
 --- plugin.json ---
 "keyFile-windows": "../path/to/cert.p12", 
 ```
-Path to PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT).
+Path to PFX/.p12 keyfile.
 
 ```json
 --- plugin.json ---
 "keyPassword-windows": "p3ssW0rd", 
 ```
-Password for PFX/.p12 keyfile. Duplicated from `pace.json` (#DEBT). **Can be the special value** `"!PROMPT"` **for security.**
+Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value** `"!PROMPT"` **for security.**
 
 
 
