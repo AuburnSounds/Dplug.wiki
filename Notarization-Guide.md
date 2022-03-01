@@ -1,5 +1,5 @@
-_This is a tutorial to explain how to notarize your macOS installer.  
-In order to notarize, you need to [have an installer](Dplug-Installer-Guide) in the first place._
+_This is a tutorial to explain how to notarize your macOS installer._  
+**_Important: In order to notarize your software for macOS distribution, you need to [have an installer](Dplug-Installer-Guide) in the first place._**
 
 **Step 1**
 
