@@ -51,8 +51,6 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 
 # Mac installer
 
-See also the [Notarization Guide](./Notarization-Guide) for information about mandatory notarization.
-
 ## Functionality of Mac installer
 
 - on MacOS when `dplug-build` gets the `--installer` switch, it gathers all things built (except intermediate artifacts) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
