@@ -95,4 +95,4 @@ The recommended way to distribute this `.pkg` file is either direct download or 
 ## Finally!
 
 You now have your own plug-in macOS installer.
-The next thing you'll need is to [notarize it](./Notarization-Guide).
+The next thing you'll need is to [notarize it](./Notarization-Guide). A fun and passionating quest begins.
