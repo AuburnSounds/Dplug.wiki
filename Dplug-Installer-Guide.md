@@ -98,4 +98,4 @@ The recommended way to distribute this `.pkg` file is either direct download or 
 
 You now have your own plug-in macOS installer.
 The next thing you'll need is to [notarize it](./Notarization-Guide).  
-A fun and passionating quest begins...
+A fun and passionating quest begins.
