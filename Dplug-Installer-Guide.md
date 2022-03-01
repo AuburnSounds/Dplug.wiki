@@ -51,7 +51,7 @@ See also the [Notarization Guide](./Notarization-Guide) for information about ma
 
 ## Functionality of Mac installer
 
-- on MacOS when `dplug-build` receive the new `--installer` switch, it gathers all things built (except intermediate artifacts) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
+- on MacOS when `dplug-build` gets the `--installer` switch, it gathers all things built (except intermediate artifacts) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST2-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
 - `dplug-build` will create an intermediate `.pkg` for each build, those cannot be distributed: they lack a licence and a background file.
 - bundle, intermediate `.pkg` and final `.pkg` all get codesigned with `codesign`, `pkbbuild` and `productbuild` respectively.
