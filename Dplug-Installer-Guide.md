@@ -1,4 +1,4 @@
-Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer.
+Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer, but first follow this Guide.
 
 You'll need a `dplug-build` built from the Dplug version you use in your plugins.
 - Installers work with all supported plug-in formats
@@ -91,3 +91,8 @@ $ dplug-build -c AU-FULL -c VST-FULL -c VST3-FULL --final --installer --notarize
 This command-line will build an optimized 64-bit distributable plug-in for all the configurations in that same command-line, and will notarize the result.
 
 The recommended way to distribute this `.pkg` file is either direct download or bundling them in a ZIP file, which doesn't have to be signed itself. GateKeeper may still warn about the developer being unregistered for the first downloads: the exact mechanics is opaque.
+
+## Finally!
+
+You now have your own plug-in macOS installer.
+The next thing you'll need is to [notarize it](./Notarization-Guide).
