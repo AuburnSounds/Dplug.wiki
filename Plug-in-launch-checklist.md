@@ -25,6 +25,9 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you profiled and optimized your plug-in UI?
 - [ ] Does your plug-in detect silence to speed up things in DSP? (Warning: this is usually very hard to implement correctly)
 - [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)
+      * It changes CPU usage, and memory usage. 
+        You can use `process` or `bench` to find your favourite value.
+      * in VST3, allows to modulate parameters faster
 - [ ] Are you sure that no PBR widget is updated on its PBR layer at 60 FPS? 
      * you can use Raw widgets for fast animation instead (consider `dplug:canvas`)
      * or widgets that renders to both Raw and PBR layers, but only update the Raw layers with `setDirty(UILayer.rawOnly)`
@@ -39,7 +42,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 ## Legal
 - [ ] Have you reproduced copyright notices that must be redistributed in a binary redistribution? (those can go in the user manual or licence)
 - [ ] (VST2) Do you have the Steinberg Agreement to release VST2?
-- [ ] (VST3) Do you have the Steinberg Agreement to release VST2?
+- [ ] (VST3) Do you have the Steinberg Agreement to release VST3?
 - [ ] (AAX) Do you have the Avid and PACE authorizaton to release AAX?
 - [ ] Do you have a CommonMark licence file for inclusion as `"licensePath"`? 
     * Note that `dplug-build` allows the following macros in license files: `$VENDORNAME`, `$PLUGINNAME`, `$PUBLICVERSION`, `$CURRENTYEAR`.    
