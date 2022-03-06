@@ -13,6 +13,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you adjusted colors with color correction and checked on various screens?
 
 ## QA
+- [ ] Did you test your plug-in in a real song?
 - [ ] Did you send the plug-in to QAs?
 - [ ] Would the plug-in be useful to you? To the QAs?
 - [ ] Do controls respond to a way to reset parameters? (often: ALT + click)
