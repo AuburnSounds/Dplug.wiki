@@ -16,7 +16,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Did you send the plug-in to QAs?
 - [ ] Would the plug-in be useful to you? To the QAs?
 - [ ] Do controls respond to a way to reset parameters? (often: ALT + click)
-- [ ] Did you implement a `tailSizeInSeconds` override yet?
+- [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one.
 - [ ] Have you checked reported latency with the `latency-check` tool?
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 
@@ -24,10 +24,8 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you profiled and optimized your plug-in DSP? 
 - [ ] Have you profiled and optimized your plug-in UI?
 - [ ] Does your plug-in detect silence to speed up things in DSP? (Warning: this is usually very hard to implement correctly)
-- [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)
-      * It changes CPU usage, and memory usage. 
-        You can use `process` or `bench` to find your favourite value.
-      * in VST3, allows to modulate parameters faster
+- [ ] Have you tuned `maxFramesInProcess()` return value? (512 is often a good start)  
+      _It changes CPU usage, and memory usage. You can use `process` or `bench` to find your favourite value. In VST3, allows to modulate parameters faster._
 - [ ] Are you sure that no PBR widget is updated on its PBR layer at 60 FPS? 
      * you can use Raw widgets for fast animation instead (consider `dplug:canvas`)
      * or widgets that renders to both Raw and PBR layers, but only update the Raw layers with `setDirty(UILayer.rawOnly)`
