@@ -8,6 +8,7 @@ Welcome to the Dplug Wiki!
 ## Getting Started
 
 - [Getting Started](Getting-Started) _If you want to build your first plugin using Dplug._
+- [The Dplug Tutorials series](https://dplug.org/#tutorials) _A series of tutorials for various Dplug tasks._
 
 
 ## News
