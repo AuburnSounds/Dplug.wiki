@@ -195,3 +195,8 @@ _That's it! Your plug-in is scripted._
 - Any Wren compile-time error? See debug output.
 - Any trailing semicolon? Wren doesn't have those.
 - Is that class registered? See import "widgets", maybe you are missing one class.
+
+
+**"I want syntax coloration in Visual Studio."**
+
+Go find it here: https://github.com/AuburnSounds/wren-port
