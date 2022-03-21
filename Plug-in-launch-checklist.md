@@ -7,6 +7,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you made explanation material? (manual, tutorials, images...)
 - [ ] Has your plug-in useful presets? (See [Adding Presets](Adding-presets))
 - [ ] (optional) Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
+- [ ] Do you agree with parameters range?
 
 ## Visuals
 - [ ] is there still anything in the visuals that detract from the user experience?
@@ -16,10 +17,10 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Did you test your plug-in in a real song?
 - [ ] Did you send the plug-in to QAs?
 - [ ] Would the plug-in be useful to you? To the QAs?
-- [ ] Do controls respond to a way to reset parameters? (often: ALT + click)
-- [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one.
+- [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one!
 - [ ] Have you checked reported latency with the `latency-check` tool?
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
+- [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
