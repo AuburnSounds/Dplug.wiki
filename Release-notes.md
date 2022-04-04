@@ -1,7 +1,7 @@
 ### Release notes
 
 - Dplug v12.4 (8th Feb 2022)
-  * **NEW** MIDI output support (WIP).
+  * **NEW** MIDI output support (WIP, it works except Audio Unit).
 
 - Dplug v12.3 (6th Jan 2022)
   * **NEW** Add a limited form of Wren scripting support. 
