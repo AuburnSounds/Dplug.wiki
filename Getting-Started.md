@@ -40,7 +40,7 @@ $ dub
 That's it! Welcome to D.
 
 > **Specific instructions for macOS Big Sur and M1**  
-> If you are running on Apple Silicon, be sure to use the **x86_64** LDC version.  
+> If you are running on Apple Silicon, be sure to use the **x86_64** LDC version and install Xcode 12.2+.  
 > That build is a cross-compiler, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
 
 ***
@@ -196,7 +196,7 @@ If the build is successful, it will generate a new file in the current directory
 ### "I don't manage to build arm64 plug-ins" (Mac)
 
  * Use LDC 1.24 or superior: https://github.com/ldc-developers/ldc/releases/
- * Use XCode 12 or superior, or a SDK from there. It is yet unknown if this necessitates a Big Sur computer.
+ * Use XCode 12.2 or superior, or a SDK from there.
  * You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
 
 
