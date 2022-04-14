@@ -1,5 +1,17 @@
 ### Release notes
 
+- Dplug v12.5 (14th Apr 2022) 
+    - **NEW** Fixed visibility API, replacing the now-deprecated `setVisible` call:
+    ```d
+    myUIElement.visibility = true; // Make UI sub-tree visible, including dirty rects
+    myUIElement.visibility = false; // Make UI sub-tree hidden, including dirty rects
+    ```
+    Now the element is properly redrawn, making it the preferred way to have multiples pages in a plug-in UI.  
+    All `UIElement` start their life with a visibility flag set to true.  
+    Visibility is inherited from parent widget: if a parent is hidden, then the whole UI sub-tree is hidden.  
+    An invisible widget can't get clicked, hovered, or mouse-wheeled.  
+      
+
 - Dplug v12.4 (8th Feb 2022)
   * **NEW** MIDI output support (WIP, it works except Audio Unit).
 
