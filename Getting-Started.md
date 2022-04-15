@@ -14,9 +14,13 @@ _In this tutorial, we'll see:_
 
 ![Dplug logo](https://dplug.org/d.png)
 
-Install a D language compiler. A good starting point is the [VisualD installer](https://rainers.github.io/visuald/visuald/StartPage.html) that bundles everything needed for D.
+Install a D language compiler.  
 
-Alternatively:
+> **Specific instructions for Windows.**  
+> Installing D on Windows can be painful if you want to have everything: VisualD, DMD, LDC, debuggers, and support for all architectures.  
+> Therefore, it is highly recommended to refer to the [Installing Dlang on Windows](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows) article.
+
+For other OSes:
 - [Get DMD  separately](https://dlang.org/)
 - [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
 
@@ -28,8 +32,8 @@ $ dub --version    # the DUB D language package manager
 $ dmd --version    # the DMD compiler
 $ ldc2 --version   # the LDC compiler
 ```
-LDC is recommended compiler for all final builds.
-DMD can eventually be used in development on Windows to get faster build times.
+LDC is the recommended compiler for all final builds.
+DMD _can_ be used in development on Windows to get faster build times.
 
 
 A large majority of D programs can be built simply using:
@@ -40,8 +44,9 @@ $ dub
 That's it! Welcome to D.
 
 > **Specific instructions for macOS Big Sur and M1**  
-> If you are running on Apple Silicon, be sure to use the **x86_64** LDC version and install Xcode 12.2+.  
-> That build is a cross-compiler, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
+> If you are running on Apple Silicon, be sure to use the **Universal** LDC package and install Xcode 12.2+.  
+> If the "Universal" build is not available, use the **x86_64** LDC package instead.
+> Those builds are a cross-compilers, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
 
 ***
 
@@ -191,13 +196,16 @@ If the build is successful, it will generate a new file in the current directory
 
 ## Troubleshooting
 
+## "I don't manage to install D!"
+In case you encounter an issue while installing D language, post your questions on the D.learn forum :
+https://forum.dlang.org/group/learn
 
 
 ### "I don't manage to build arm64 plug-ins" (Mac)
 
  * Use LDC 1.24 or superior: https://github.com/ldc-developers/ldc/releases/
  * Use XCode 12.2 or superior, or a SDK from there.
- * You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
+ * _(for LDC 1.24 only)_ You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
 
 
 ### "I don't manage to build with LDC" (Windows)
