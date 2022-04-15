@@ -196,7 +196,8 @@ If the build is successful, it will generate a new file in the current directory
 
 ## Troubleshooting
 
-## "I don't manage to install D!"
+### "I don't manage to install D!"
+
 In case you encounter an issue while installing D language, post your questions on the D.learn forum :
 https://forum.dlang.org/group/learn
 
