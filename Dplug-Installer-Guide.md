@@ -3,7 +3,7 @@ Making a Windows or Mac installer is supported by calling `dplug-build` with the
 > Example:
 > ```sh
 > # Build all those formats, in 64-bit and 32-bit, bundles in an installer.
-> dplug-build -a all --final -c VST2-FULL -c VST3-FULL -c LV2-FULL --installer
+> dplug-build -a all --final -c VST2-FULL -c VST3-FULL --installer
 > ```
 
 - **macOS:** This creates a `.pkg` file on macOS with all selected artifacts.  
