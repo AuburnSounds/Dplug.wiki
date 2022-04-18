@@ -16,14 +16,14 @@ _For Mac you will need to [notarize](./Notarization-Guide) that installer next, 
 
 ## What `dplug-build --installer` does
 
-Using the `--installer` flag in `dplug-build` perform the following actions:
+Using the `--installer` flag in `dplug-build` performs the following actions:
 - Generates a NSIS script, then execute it
 - Uses `signtool` from the Windows SDK to sign the resulting `.exe`
 
 
 ## Requirements
 
-- You'll need a `dplug-build` built from the Dplug version you use in your plugins.
+- You'll need a `dplug-build` built from the Dplug version you use in your plug-in.
 - Everything is signed with timestamps, so you can optionally sign your installer (recommended).
  - Windows 10 SDK must be installed
 - Must append path to `signtool.exe` to `PATH` variable
@@ -70,7 +70,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 
 
 ## Requirements
-- You'll need a `dplug-build` built from the Dplug version you use in your plugins.
+- You'll need a `dplug-build` built from the Dplug version you use in your plug-in.
 - the Mac installer may have an optional PNG background, `dplug-build` will help with the new `plugin.json` key:
 ``` json
 --- plugin.json ---
