@@ -11,6 +11,8 @@ _For Mac you will need to [notarize](./Notarization-Guide) that installer next, 
 
 - **Windows:** This creates a `.exe` NSIS installer on Windows. 
 
+- **Linux:** No `--installer` support.
+
 
 # Windows installer
 
