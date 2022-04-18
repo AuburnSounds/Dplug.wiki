@@ -1,4 +1,12 @@
-Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. This create a `.pkg` file on Mac with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer, but first follow this Guide.
+Making a Windows or Mac installer is supported by calling `dplug-build` with the `--installer` flag in a single command-line call. 
+
+> Example:
+> ```sh
+> # Build all those formats, in 64-bit and 32-bit, bundles in an installer.
+> dplug-build -a all --final -c VST2-FULL -c VST3-FULL -c LV2-FULL --installer
+> ```
+
+This create a `.pkg` file on macOS with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer, but first follow this Guide.
 
 You'll need a `dplug-build` built from the Dplug version you use in your plugins.
 - Installers work with all supported plug-in formats
@@ -13,11 +21,6 @@ Using the `--installer` flag in `dplug-build` perform the following actions:
 - Generates a NSIS script, then execute it
 - Uses `signtool` from the Windows SDK to sign the resulting `.exe`
 
-> Example:
-> ```sh
-> # Build all those formats, in 64-bit and 32-bit, bundles in a NSIS installer.
-> dplug-build -a all --final -c VST2-FULL -c VST3-FULL -c LV2-FULL --installer
-> ```
 
 ## Requirements
 
