@@ -90,7 +90,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 --- plugin.json ---
 "developerIdentity-osx": "XXXXXXXXXX",
 ```
-- **Do not sign with code-signing certificates not coming from Apple Developer Program.** https://developer.apple.com/programs/ **It seems you can't reuse your Windows AAX code-signing certificate for this. Or more exactly, it is unknown.**
+- **Do sign with code-signing certificates coming from Apple Developer Program.** https://developer.apple.com/programs/ **Do not use any other source for certificates.**
 
 
 - Requesting new certificate from Apple require to generate a new `.certSigningRequest` through `Keychain Access.app`.  
