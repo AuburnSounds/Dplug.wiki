@@ -7,11 +7,17 @@ You'll need a `dplug-build` built from the Dplug version you use in your plugins
 
 # Windows installer
 
-## Functionality of Windows installer
+## What `dplug-build --installer` does
 
+Using the `--installer` flag in `dplug-build` perform the following actions:
 - Generates a NSIS script, then execute it
 - Uses `signtool` from the Windows SDK to sign the resulting `.exe`
-- The user can set custom install directories for VST 2.4 32-bit and VST 2.4 64-bit 
+
+> Example:
+> ```sh
+> # Build all those formats, in 64-bit and 32-bit, bundles in a NSIS installer.
+> dplug-build -a all --final -c VST2-FULL -c VST3-FULL -c LV2-FULL --installer
+> ```
 
 ## Requirements
 
