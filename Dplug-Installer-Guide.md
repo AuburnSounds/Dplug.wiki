@@ -63,7 +63,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 
 # Mac installer
 
-## Functionality of Mac installer
+## What `dplug-build --installer` does
 
 - on MacOS when `dplug-build` gets the `--installer` switch, it gathers all things built (except intermediate artifacts) **from the same command-line invocation** into a merged package. This package is named `build/<pluginname>-<configuration-suffix>-<version>.pkg`.
 - this configuration suffix is taken from the configuration name. If the configuration is named `VST2-SILVER-EDITION` then the configuration-suffix is `SILVER-EDITION`. Such a suffix need not exist.
