@@ -6,12 +6,11 @@ Making a Windows or Mac installer is supported by calling `dplug-build` with the
 > dplug-build -a all --final -c VST2-FULL -c VST3-FULL -c LV2-FULL --installer
 > ```
 
-This create a `.pkg` file on macOS with all selected artifacts, and a `.exe` NSIS installer on Windows. For Mac you will also want to [notarize](./Notarization-Guide) that installer, but first follow this Guide.
+- **macOS:** This creates a `.pkg` file on macOS with all selected artifacts.  
+_For Mac you will need to [notarize](./Notarization-Guide) that installer next, but first follow this Guide._
 
-You'll need a `dplug-build` built from the Dplug version you use in your plugins.
-- Installers work with all supported plug-in formats
-- User can select which format she installs
-- Everything is signed with timestamps
+- **Windows:** This creates a `.exe` NSIS installer on Windows. 
+
 
 # Windows installer
 
@@ -24,7 +23,9 @@ Using the `--installer` flag in `dplug-build` perform the following actions:
 
 ## Requirements
 
-- Windows 10 SDK must be installed
+- You'll need a `dplug-build` built from the Dplug version you use in your plugins.
+- Everything is signed with timestamps, so you can optionally sign your installer (recommended).
+ - Windows 10 SDK must be installed
 - Must append path to `signtool.exe` to `PATH` variable
 - NSIS must be installed (download it here => https://nsis.sourceforge.io/Main_Page)
 - Must append path to `makensis.exe` to `PATH` variable
@@ -69,6 +70,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 
 
 ## Requirements
+- You'll need a `dplug-build` built from the Dplug version you use in your plugins.
 - the Mac installer may have an optional PNG background, `dplug-build` will help with the new `plugin.json` key:
 ``` json
 --- plugin.json ---
