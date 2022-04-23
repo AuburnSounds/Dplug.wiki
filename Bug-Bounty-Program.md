@@ -4,7 +4,7 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue | Sponsor | Proposed price | 
 |-|-|-|-|
-| Support macOS 10.10/10.11 | [#545](https://github.com/AuburnSounds/Dplug/issues/545) | Auburn Sounds | $350 |
+| Your issue here | Link to issue | Your brand here | Price |
 
 
 
