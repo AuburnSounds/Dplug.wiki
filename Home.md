@@ -81,5 +81,3 @@ Welcome to the Dplug Wiki!
 - [Untold Dplug assumptions](Untold-Dplug-assumptions)
 
 - [Roles of the PresetBank](Roles-of-the-PresetBank)
-
-Ask for more information in the bugtracker or Discord if you feel something is missing. **Complaint makes perfect.**
