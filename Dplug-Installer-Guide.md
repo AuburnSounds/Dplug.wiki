@@ -72,6 +72,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 
 
 ## Requirements
+- Be sure to have Xcode 12.2 or superior.
 - You'll need a `dplug-build` built from the Dplug version you use in your plug-in.
 - the Mac installer may have an optional PNG background, `dplug-build` will help with the new `plugin.json` key:
 ``` json
