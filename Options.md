@@ -6,16 +6,16 @@ _Options_ are Dplug's way to:
 
 The vehicle for this is **D version identifiers**, that can be provided to DUB using `"versions"`.
 
-**Example:** 
-
-Put this line in your `dub.json` top-level:
-
-```json
-
-"versions": ["futureMouseOver"],
-
-```
-to get the new behaviour for mouse-over.
+> **Example:** 
+>
+> Put this line in your `dub.json` top-level:
+> 
+> ```json
+> 
+> "versions": ["futureMouseOver"],
+> 
+> ```
+> to get the new behaviour for mouse-over.
 
 Configuration options are created as a last resort strategy. **Every configuration option is breaking**, they exist to let you upgrade behaviour at your own pace, or to avoid breaking plug-in user sessions. This page is the reference to know what they are and if you need to take action.
 
@@ -25,6 +25,22 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 These options will be the default in the future. You can define the futureXXX version identifier to get the future behaviour in advance.
 
+
+## `ZOrder`
+
+**Name:** `futureZOrder` or `legacyZOrder`
+
+**Goal:** Precedently, widgets with identical z-order were ordered depending on their position in the children list. [The first widget added being given preference](https://github.com/AuburnSounds/Dplug/issues/652). This is accidental, and contrary to what HTML and SVG do (subsequent elements are considered above). 
+
+`futureZOrder` fixes the Z order, but might be breaking . `legacyVST2Chunks` leave the original, unintuitive equal Z order resolution.
+
+**Introduced in:** Dplug v12
+
+**Made default in:** Not yet default.
+
+**What is breaking?**: 
+   * The new Z-order behaviour give preference to later widgets, reversing the scan order of children. It could break plugins unknowingly reliant on this bug.   
+     **Test your products by enabling the new behaviour, then check you can select every widget.**
 
 ## `VST2Chunks`
 
