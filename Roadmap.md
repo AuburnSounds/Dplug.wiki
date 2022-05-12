@@ -1,5 +1,5 @@
 This is the current state of Dplug's priorities as seen by Dplug contributors.
-**If you want to influence the content of the roadmap please complain by email or Discord.**
+**If you want to influence the content of the roadmap please think of a way to contribute.**
 
 Note that product roadmap sometimes takes priority for Dplug contributors. There is no firm guarantee every listed item will get worked on.
 
