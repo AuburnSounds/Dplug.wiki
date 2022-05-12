@@ -3,15 +3,14 @@
 There are many things to do before releasing a brand new plug-in. Here is an example list to help being organized.
 
 ## UX
-- [ ] Is the UI finished?
+- [ ] Have you used your own plug-in extensively?
 - [ ] Have you made explanation material? (manual, tutorials, images...)
 - [ ] Has your plug-in useful presets? (See [Adding Presets](Adding-presets))
-- [ ] (optional) Have you adjusted knob sensitivity with eg. `knob.sensivity = UIKnob.defaultSensivity * 0.95f`?
-- [ ] Do you agree with parameters range?
+- [ ] Have you tuned parameters range?
 
 ## Visuals
-- [ ] is there still anything in the visuals that detract from the user experience?
-- [ ] Have you adjusted colors with color correction and checked on various screens?
+- [ ] Is the feedback helpful or distracting?
+- [ ] Have you checked on various screens and different lighting conditions?
 
 ## QA
 - [ ] Did you test your plug-in in a real song?
@@ -21,6 +20,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you checked reported latency with the `latency-check` tool?
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 - [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
+- [ ] (for a new plug-in) Are you using all the newest `futureXXX` Options? This will help maintenance later. (See [Options](Options))
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
