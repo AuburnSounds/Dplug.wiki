@@ -4,9 +4,9 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 
 ## UX
 - [ ] Have you used your own plug-in extensively?
-- [ ] Have you made explanation material? (manual, tutorials, images...)
 - [ ] Has your plug-in useful presets? (See [Adding Presets](Adding-presets))
 - [ ] Have you tuned parameters range?
+- [ ] Are the non-trivial points explained somewhere? (manual, tutorials, videos...)
 
 ## Visuals
 - [ ] Is the feedback helpful or distracting?
