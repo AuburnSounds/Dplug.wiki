@@ -44,9 +44,11 @@ $ dub
 That's it! Welcome to D.
 
 > **Specific instructions for macOS Big Sur and M1**  
-> If you are running on Apple Silicon, be sure to use the **Universal** LDC package and install Xcode 12.2+.  
-> If the "Universal" build is not available, use the **x86_64** LDC package instead.
-> Those builds are a cross-compilers, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
+> If you are running on Apple Silicon, be sure to use the **Universal** LDC package  _(for LDC version >= 1.30)_.  
+> If the "Universal" build is not available, use the **x86_64** LDC package instead. _(for LDC version < 1.30)_.  
+> Those builds are cross-compilers, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
+> Make sure you are using the `dub` executable from those builds.
+> Please install Xcode 12.2+ too.
 
 ***
 
