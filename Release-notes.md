@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v12.7 (27th May 2022) 
+    - **NEW** Read support for the [QOI image format](https://qoiformat.org/). This can be helpful when large transparent PNG are too expensive.
+
 - Dplug v12.5 (14th Apr 2022) 
     - **NEW** Fixed visibility API, replacing the now-deprecated `setVisible` call:
     ```d
