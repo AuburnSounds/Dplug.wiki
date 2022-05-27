@@ -59,6 +59,8 @@ Welcome to the Dplug Wiki!
 
 - [Plug-in Launch Checklist](Plug-in-launch-checklist) _What to do before a release._
 
+- [Licenses to include with Binary Redistribution](Licences-to-include-with-Binary-Redistribution)
+
 - [Dplug Save Compatibility](Dplug-Save-Compatibility) _What you need to know when releasing a new version of a plug-in._
 
 - [Continuous Integration with Azure Pipelines](Azure-Pipelines-CI) _Your beginner guide to CI._
