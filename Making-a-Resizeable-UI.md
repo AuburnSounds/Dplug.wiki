@@ -180,7 +180,7 @@ At runtime, these resource images are now downscaled by widgets.
 
 ***
 
-## STEP 5 - Avoid double the `scaleByFactor` trap.
+## STEP 5 - Avoid this subtle `scaleByFactor` trap.
 
 **Warning: watch out for this subtle trap with `dirtyRect` and scaled rectangles.**
 
