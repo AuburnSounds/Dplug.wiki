@@ -50,6 +50,12 @@ That's it! Welcome to D.
 > Make sure you are using the `dub` executable from those builds.
 > Please install Xcode 12.2+ too.
 
+> **Specific instruction for Linux**  
+> You might have to install a package to get the X11 development libraries.  
+> **Redhat, Fedora,** etc. => `sudo yum install libX11-dev`  
+> **Ubuntu,** etc. => `sudo apt-get install libX11-dev`  
+> (Reference: https://askubuntu.com/questions/526848/cmake-cant-find-X11)
+
 ***
 
 
