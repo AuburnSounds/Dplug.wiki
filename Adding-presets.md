@@ -37,9 +37,9 @@ Add the bank directory in the "stringImportPaths" in your plug-in's `dub.json`.
 
 **Example:**
 ```json
-    ...
+{
     "stringImportPaths": ["presets"],
-    ...
+}
 ```
 ***
 
