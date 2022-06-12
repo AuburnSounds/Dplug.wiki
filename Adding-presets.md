@@ -29,6 +29,8 @@ A plugin build can have only one bank, so create several banks if you have sever
 presetbank "Default.fxp" "Failling Down.fxp" "Here comes the bass.fxp" -o all-presets.fxb
 ```
 
+> **Tip:** If this fail with the message `Expected FxCK` it means you need a newer presetbank tool, in order to support a FXB with a Dplug chunk inside.
+
 ***
 
 **STEP 3** (OPTIONAL)
