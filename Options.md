@@ -56,6 +56,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 **Made default in:** ???
 
 **What is breaking?**: 
+   * **WARNING** When this option you will need a `presetbank` tool built with Dplug v12.7.1 or superior. 
    * User sessions will break for the VST 2.4 format. This is VERY disrupting for the user, and you should not attempt to use chunks without providing an incompatible MAJOR version of your product.
 
 
