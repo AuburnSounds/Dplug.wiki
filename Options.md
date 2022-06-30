@@ -26,6 +26,26 @@ Configuration options are created as a last resort strategy. **Every configurati
 These options will be the default in the future. You can define the futureXXX version identifier to get the future behaviour in advance.
 
 
+## `MouseDrag`
+
+**Name:** `futureMouseDrag` or `legacyMouseDrag`
+
+**Goal:** During a drag operation, you can still highlight other widgets. `MouseDrag` fixes a number of oddities concerning selection of widgets.
+
+**Introduced in:** Dplug v12
+
+**Made default in:** Not default yet.
+
+**What is breaking?**:
+
+  A few oddities are fixed at once:
+  - During a mouse drag operation, the `isDragged` widget receives `onMouseDrag` but not `onMouseMove` (previously: it would receive both).
+  - During a mouse drag operation, the `isMouseOver` widget is locked to be the dragged widgets. When the drag operation stop, another such widget is search for.
+  - Only the `isMouseOver` widget receive `mouseMove` callbacks. (prevously: all widgets in the stack that contains the mouse). 
+
+**Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking.
+
+
 ## `ZOrder`
 
 **Name:** `futureZOrder` or `legacyZOrder`
