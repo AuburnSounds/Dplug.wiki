@@ -40,7 +40,7 @@ These options will be the default in the future. You can define the futureXXX ve
 
   A few oddities are fixed at once:
   - During a mouse drag operation, the `isDragged` widget receives `onMouseDrag` but not `onMouseMove` (previously: it would receive both).
-  - During a mouse drag operation, the `isMouseOver` widget is locked to be the dragged widgets. When the drag operation stop, another such widget is search for.
+  - During a mouse drag operation, the `isMouseOver` widget is locked to be the isDragged` widget. When the drag operation stop, another such widget is search for. In other words: he mouse only leave a dragged widget when the drag is finished.
   - Only the `isMouseOver` widget receive `mouseMove` callbacks. (prevously: all widgets in the stack that contains the mouse). 
 
 **Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking.
