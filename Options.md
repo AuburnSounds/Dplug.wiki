@@ -45,7 +45,7 @@ These options will be the default in the future. You can define the futureXXX ve
 
 **Moreover, using this option breaks option `legacyMouseOver`.**
 
-**Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking.
+**Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking. **WARNING: this is quite tricky to test for, you should try multiple instances and avoid `futureMouseDrag` until you get time for testing.**
 
 
 ## `ZOrder`
