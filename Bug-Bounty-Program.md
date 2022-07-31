@@ -4,7 +4,7 @@ Plug-in vendors can sponsor Dplug work by announcing public bounties on this pag
 
 | Label | Issue | Sponsor | Proposed price | 
 |-|-|-|-|
-| Your issue here | Link to issue | Your brand here | Price |
+| Wren properties set to zero on ARM | [Issue #669](https://github.com/AuburnSounds/Dplug/issues/669) | Auburn Sounds | $400 |
 
 
 
