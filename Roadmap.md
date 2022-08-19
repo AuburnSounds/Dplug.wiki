@@ -6,13 +6,12 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2022
 
-- Wren interpreter as a kind of "imperative CSS" for UI 
-    => done
-- MIDI output 
+- finish MIDI output 
     => OK, is missing AUv2
-- AAX arm64 (waiting for pro tools)
+- support AAX arm64 (waiting for pro tools)
+- finish fixing Wren + arm64
 - DPI support macOS
 - work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
-- separate image library from Dplug.
+- separate image library from Dplug => `gamut`
 
