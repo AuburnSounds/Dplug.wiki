@@ -54,7 +54,7 @@ These options will be the default in the future. You can define the futureXXX ve
 
 **Goal:** Precedently, widgets with identical z-order were ordered depending on their position in the children list. [The first widget added being given preference](https://github.com/AuburnSounds/Dplug/issues/652). This is accidental, and contrary to what HTML and SVG do (subsequent elements are considered above). 
 
-`futureZOrder` fixes the Z order, but might be breaking . `legacyVST2Chunks` leave the original, unintuitive equal Z order resolution.
+`futureZOrder` fixes the Z order, but might be breaking . `legacyZOrder` leave the original, unintuitive equal Z order resolution.
 
 **Introduced in:** Dplug v12
 
