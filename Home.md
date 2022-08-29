@@ -67,8 +67,6 @@ Welcome to the Dplug Wiki!
 
 - [Continuous Integration with GitLab](Gitlab-CI) _More advanced CI, covering AAX and macOS._
 
-- [The DSP Asset Store](//github.com/AuburnSounds/Dplug/blob/master/DSP_Asset_Store.md) _For selling out (or buying) DSP code._
-
 
 ## Technical
 
