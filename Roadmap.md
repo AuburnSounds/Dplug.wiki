@@ -10,6 +10,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - sign Windows DLL
 - macOS installer shoulnd't need Rosetta installed
 - support AAX arm64 (waiting for pro tools)
+- understand why LDC 1.30 regress in speed
 
 ## Finishing features (Medium priority)
 - finish fixing Wren + arm64
