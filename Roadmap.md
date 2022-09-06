@@ -6,10 +6,18 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2022
 
+## Platform support (Top priority!)
+- sign Windows DLL
+- macOS installer shoulnd't need Rosetta installed
+- support AAX arm64 (waiting for pro tools)
+
+## Finishing features (Medium priority)
+- finish fixing Wren + arm64
+
 - finish MIDI output 
     => OK, is missing AUv2
-- support AAX arm64 (waiting for pro tools)
-- finish fixing Wren + arm64
+
+## Future features (Low priority)
 - DPI support macOS
 - work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
