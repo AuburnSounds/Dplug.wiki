@@ -18,7 +18,11 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - finish MIDI output 
     => OK, is missing AUv2
 
-## Future features (Low priority)
+## Critical features
+
+- VST3 MIDI CC
+
+## Future features (Low priority, but important)
 - DPI support macOS
 - work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
