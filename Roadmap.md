@@ -8,7 +8,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 ## Platform support (Top priority!)
 - sign Windows DLL (antivirus annoys users of D software)
-- macOS installer shoulnd't need Rosetta installed
+- ~~macOS installer shoulnd't need Rosetta installed~~
 - support AAX arm64 (waiting for pro tools)
 - understand why LDC 1.30 regress in speed
 
@@ -27,4 +27,5 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
 - separate image library from Dplug => `gamut`
+- is it possible to create a preset browser inside a plugin?
 
