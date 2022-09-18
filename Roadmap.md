@@ -29,4 +29,5 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
   * that needs working `AudioBuffer`
 - separate image library from Dplug => `gamut`
 - is it possible to create a preset browser inside a plugin?
+- putting whatever you want in a chunk (key/value state?)
 
