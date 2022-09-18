@@ -14,6 +14,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - MOTU Digital Performer 9.5
 - Magix Music Maker 27
 - Mixbus32c 6
+- Mulab 9.0.27
 - OBS Studio 25
 - Qtractor 
 - Renoise 3.1.0
