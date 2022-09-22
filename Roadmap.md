@@ -10,7 +10,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - macOS Ventura
 - ~~sign Windows DLL (antivirus annoys users of D software)~~
 - ~~macOS installer shoulnd't need Rosetta installed~~
-- support AAX arm64 (waiting for pro tools)
+- ~~support AAX arm64~~ => waiting for pro tools M1 to exist in the first place
 - understand why LDC 1.30 regress in speed
 
 ## Finishing features (Medium priority)
