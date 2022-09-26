@@ -7,11 +7,11 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 # 2022
 
 ## Platform support (Top priority!)
-- macOS Ventura => waiting for Ventura to be released
+- [ ] macOS Ventura => waiting for Ventura to be released
 - [x] ~~sign Windows DLL (antivirus annoys users of D software)~~
 - [x] ~~macOS installer shoulnd't need Rosetta installed~~
 - ~~support AAX arm64~~ => waiting for pro tools M1 to exist in the first place
-- understand why LDC 1.30 regress in speed
+- [x] ~~understand why LDC 1.30 regress in speed~~ => #703
 
 ## Finishing features (Medium priority)
 - finish fixing Wren + arm64
