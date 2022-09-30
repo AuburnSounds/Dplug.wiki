@@ -23,7 +23,7 @@ Configuration options are created as a last resort strategy. **Every configurati
 
 # Pending Dplug's Options
 
-These options will be the default in the future. You can define the futureXXX version identifier to get the future behaviour in advance.
+These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
 
 ## `MouseDrag`
