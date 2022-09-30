@@ -30,7 +30,7 @@ These options will be the default in the future. You can define the futureXXX ve
 
 **Name:** `futureMouseDrag` or `legacyMouseDrag` **WARNING: see https://github.com/AuburnSounds/Dplug/issues/710**
 
-**Goal:** During a drag operation, you can still highlight other widgets. `MouseDrag` fixes a number of oddities concerning selection of widgets.
+**Goal:** Currently, during a drag operation, you can still highlight other widgets. `MouseDrag` fixes a number of oddities concerning selection of widgetsn and other widgets won't be highlightable while dragging.
 
 **Introduced in:** Dplug v12
 
