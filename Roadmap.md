@@ -12,9 +12,10 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [x] ~~macOS installer shoulnd't need Rosetta installed~~
 - ~~support AAX arm64~~ => waiting for pro tools M1 to exist in the first place => #704
 - [x] ~~understand why LDC 1.30 regress in speed~~ => #703
+- [ ] Support cloud signing on Windows => #712
 
 ## Finishing features (Medium priority)
-- finish fixing Wren + arm64
+- finish fixing Wren + arm64 => #711, #669
 
 - finish MIDI output 
     => OK, is missing AUv2
