@@ -15,7 +15,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [ ] Support cloud signing on Windows => #712
 
 ## Finishing features (Medium priority)
-- finish fixing Wren + arm64 => #711, #669
+- ~~finish fixing Wren + arm64~~ => #711, #669
 
 - finish MIDI output 
     => OK, is missing AUv2
