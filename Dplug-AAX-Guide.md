@@ -105,6 +105,7 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
       "keyPassword-windows": "enter here your certificate private key password, or !PROMPT",
       OR
       "developerIdentity-windows": "Cloud signing. Enter here your certicate name in the Certificate Manager certmgr.msc"
+      "certThumbprint-windows": "20 byte footprint that you can find in certmgr.msc",
 
       "developerIdentity-osx": "enter here your Apple Dev ID for Mac, such as \"H7DW761TY2\" (use your own)",
       "wrapConfigGUID": "enter here the desired PACE Central wrap configuration GUID"
