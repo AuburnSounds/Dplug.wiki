@@ -43,7 +43,7 @@ The windows installer uses the following fields in `plugin.json`
 ```
 Optional 150x57 BMP image to use in the installer. **This image has to be saved with MSPaint else it won't be displayed.**
 
-## Code-signing with a private key file (.p12)
+## Code-signing with a private .p12 key file (eg: Sectigo)
 
 ```json
 --- plugin.json ---
@@ -62,7 +62,13 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 "keyPassword-windows": "$MY_CERT_PASSWORD", 
 ```
 
-## Code-signing with a cloud signing method
+## Code-signing with a cloud signing method (eg: Certum)
+
+```json
+--- plugin.json ---
+"developerIdentity-windows": "name of certificate", 
+```
+This is the name of the certificate in your `certmgr.msc`. When present, this overrides `"keyFile-windows"` which is then unused.
 
 
 # Mac installer
