@@ -100,8 +100,12 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
   ```json
       "iLokAccount": "enter here your iLok account",
       "iLokPassword": "enter here your iLok password, or !PROMPT",
+
       "keyFile-windows": "enter here your certificate .pfx file",
       "keyPassword-windows": "enter here your certificate private key password, or !PROMPT",
+      OR
+      "developerIdentity-windows": "Cloud signing. Enter here your certicate name in the Certificate Manager certmgr.msc"
+
       "developerIdentity-osx": "enter here your Apple Dev ID for Mac, such as \"H7DW761TY2\" (use your own)",
       "wrapConfigGUID": "enter here the desired PACE Central wrap configuration GUID"
   ```
