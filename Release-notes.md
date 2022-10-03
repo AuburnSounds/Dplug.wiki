@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v12.8 (04th Oct 2022) 
+- Dplug v12.8 (4th Oct 2022) 
     - **NEW** Support for codesigning "in the cloud" on Windows, including choosing the timestamp server URL.
 
 - Dplug v12.7 (27th May 2022) 
