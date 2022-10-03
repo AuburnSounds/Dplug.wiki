@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v12.8 (04th Oct 2022) 
+    - **NEW** Support for codesigning "in the cloud" on Windows, including choosing the timestamp server URL.
+
 - Dplug v12.7 (27th May 2022) 
     - **NEW** Read support for the [QOI image format](https://qoiformat.org/). This can be helpful when large transparent PNG are too expensive.
 
@@ -19,8 +22,9 @@
   * **NEW** MIDI output support (WIP, it works except Audio Unit).
 
 - Dplug v12.3 (6th Jan 2022)
-  * **NEW** Add a limited form of Wren scripting support. 
+  * **NEW** Add a limited form of Wren scripting support.
     Read [Making a Scriptable UI](https://github.com/AuburnSounds/Dplug/wiki/Making-a-Scriptable-UI) for details.
+    Use v12.8+ for Wren arm64 support.
   * **NEW** `wav-compare` can output a spectrogram of an audio difference.
   * `double` support for the FFT and `FFTAnalyzer`. 
 
