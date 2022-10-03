@@ -127,6 +127,14 @@ One disadvantage of using @nogc is that much of the standard library is off limi
 Note that template functions have their attributes inferred most of the time: https://p0nce.github.io/d-idioms/#Automatic-attribute-inference-for-function-templates
 
 
+## C runtime traps
+
+**Beware of the C locale!**
+In a plugin, the host could change the C locale. It is therefore a trap to call `printf`/`scanf`/`strtod`/`atof` and friends directly!
+See `dplug.core.string` for alternatives to parse numbers.
+When printing numbers, there is no solution yet.
+
+
 ## CTFE
 An exception to these rules is when using CTFE(Compile-Time Function Evaluation).  Since the D runtime is available during compile time, it is possible to use every feature using the GC: `new`, heap closures, array literals, GC slices, etc.
 
