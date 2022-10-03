@@ -43,6 +43,8 @@ The windows installer uses the following fields in `plugin.json`
 ```
 Optional 150x57 BMP image to use in the installer. **This image has to be saved with MSPaint else it won't be displayed.**
 
+## Code-signing with a private key file (.p12)
+
 ```json
 --- plugin.json ---
 "keyFile-windows": "../path/to/cert.p12", 
@@ -59,6 +61,8 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 --- plugin.json ---
 "keyPassword-windows": "$MY_CERT_PASSWORD", 
 ```
+
+## Code-signing with a cloud signing method
 
 
 # Mac installer
