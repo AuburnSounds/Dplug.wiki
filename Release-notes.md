@@ -2,6 +2,9 @@
 
 - Dplug v12.8 (4th Oct 2022) 
     - **NEW** Support for codesigning "in the cloud" on Windows, including choosing the timestamp server URL.
+      - Key `"developerIdentity-windows"` in `plugin.json` selects a certificate from its name, it can replace `"keyFile-windows"`.
+      - Key `"certThumbprint-windows"` in `plugin.json` selects certificate from its footprint, it can replace `"keyFile-windows"` (only for AAX).
+      - Key `"timestampServerURL-windows"` uses a given RFC3161 timestamp server URL. (optional)
 
 - Dplug v12.7 (27th May 2022) 
     - **NEW** Read support for the [QOI image format](https://qoiformat.org/). This can be helpful when large transparent PNG are too expensive.
