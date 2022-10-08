@@ -6,6 +6,7 @@
       - `"developerIdentity-windows"` selects a certificate from its name, overrides `"keyFile-windows"`. _(only when cloud signing)_
       - `"certThumbprint-windows"` selects certificate from its footprint, overrides `"keyFile-windows"`. _(only for AAX when cloud signing)_
       - `"timestampServerURL-windows"` uses a given RFC3161 timestamp server URL. _(recommended)_
+    - Better behaviour of `onMouseWheel` on macOS: only ever send -1 or 1 as wheel offset, which fares better in an app.
 
 - Dplug v12.7 (27th May 2022) 
     - **NEW** Read support for the [QOI image format](https://qoiformat.org/). This can be helpful when large transparent PNG are too expensive.
