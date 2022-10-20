@@ -1,6 +1,19 @@
 ### Release notes
 
 - Dplug v13.0 (WIP) _Supported LDC >= 1.28 and <= 1.30_
+    - **BREAKING** `UIElement.onMouseClick` return a `Click` enum instead of a `bool`.
+      ```d
+      /// Result of `onMouseClick`, was the mouse click handled?
+      enum Click
+      {
+          handled,   /// click handled, no drag.
+          startDrag, /// click handled AND it start new drag. (previously: true)
+          unhandled  /// click not handeld, pass it around.   (previously: false)
+      }
+      ```
+       * replace `return true;` by `return Click.startDrag;` in your own widgets `onMouseOver` callback.
+       * replace `return false;` by `return Click.unhandled;` in your own widgets `onMouseOver` callback.
+
     - **BREAKING** Option `futureZOrder` is now default. Use `legacyZOrder` version identifier to revert to the old behaviour.
         Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - **BREAKING** No more need to build a FFT if your plugin doesn't use one. Everything related to FFT is now in `dplug:fft`.
