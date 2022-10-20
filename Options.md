@@ -116,17 +116,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 **What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so **all existing automation will break**. Use `legacyAUHighResolutionParameters` if you have existing products and don't want an incompatible version right now.
 
 
-## `BlinnPhong`
 
-**Name:** `futureBlinnPhong` or `legacyBlinnPhong`
-
-**Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Bliin-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
-
-**Introduced in:** Dplug v9
-
-**Made default in:** Dplug v10
-
-**What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
 
 
 ## `MouseOver`
@@ -146,6 +136,22 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 # Removed Dplug options
 
 _These options are the default, and the possibility to go legacy has been removed. If you really do need the former behaviour, use a former Dplug version._
+
+
+## `BlinnPhong`
+
+**Name:** `futureBlinnPhong` or `legacyBlinnPhong`
+
+**Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Bliin-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
+
+**Introduced in:** Dplug v9
+
+**Made default in:** Dplug v10
+
+**Choice removed in:** Dplug v13
+
+**What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
+
 
 ## `PBRNormals`
 
