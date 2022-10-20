@@ -1,6 +1,8 @@
 ### Release notes
 
 - Dplug v13.0 (WIP) _Supported LDC >= 1.28 and <= 1.30_
+    - **BREAKING** Option `futureZOrder` is now default. Use `legacyZOrder` version identifier to revert to the old behaviour.
+        Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - **BREAKING** No more need to build a FFT if your plugin doesn't use one. Everything related to FFT is now in `dplug:fft`.
        * `dplug:dsp` doesn't depend upon `dplug:fft` anymore, **but** `dplug:fft` now depends upon `dplug:dsp`.
        * `minimumPhaseImpulse` and `tempBufferSizeForMinPhase` moved to `dplug:fft`, since it uses a FFT to do so.
