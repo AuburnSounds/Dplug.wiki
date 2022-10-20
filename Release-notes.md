@@ -8,6 +8,8 @@
        * `minimumPhaseImpulse` and `tempBufferSizeForMinPhase` moved to `dplug:fft`, since it uses a FFT to do so.
        * `fft.d` moved to `dplug:fft`
        * `FIR!T.makeMinimumPhase()` has been removed
+    - **BREAKING** Option `legacyMouseOver` removed. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
+    - **BREAKING** Option `legacyBlinnPhong` removed. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - Name `BuiltinComplex!T` is deprecated, import `std.complex` and use name `Complex!T`, which is the same.
 
 ***
