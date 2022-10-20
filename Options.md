@@ -17,7 +17,9 @@ The vehicle for this is **D version identifiers**, that can be provided to DUB u
 > ```
 > to get the new behaviour for mouse-over.
 
-Configuration options are created as a last resort strategy. **Every configuration option is breaking**, they exist to let you upgrade behaviour at your own pace, or to avoid breaking plug-in user sessions. This page is the reference to know what they are and if you need to take action.
+Configuration options are created as a last resort strategy. **Every configuration option is breaking** (either the UI or sessions), they exist to let you upgrade behaviour at your own pace, or to avoid breaking plug-in user sessions. This page is the reference to know what they are and if you need to take action.
+
+If the project is using a very old Dplug, consider going through each Dplug majors one by one.
 
 
 
