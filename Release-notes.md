@@ -1,5 +1,14 @@
 ### Release notes
 
+- Dplug v13.0 (WIP) _Supported LDC >= 1.28 and <= 1.30_
+    - **BREAKING** No more need to build a FFT if your plugin doesn't use one. Everything related to FFT is now in `dplug:fft`.
+       * `dplug:dsp` doesn't depend upon `dplug:fft` anymore, **but** `dplug:fft` now depends upon `dplug:dsp`.
+       * `minimumPhaseImpulse` and `tempBufferSizeForMinPhase` moved to `dplug:fft`, since it uses a FFT to do so.
+       * `fft.d` moved to `dplug:fft`
+       * `FIR!T.makeMinimumPhase()` has been removed
+
+***
+
 - Dplug v12.8 (4th Oct 2022) 
     - **NEW** Support for codesigning "in the cloud" on Windows, including choosing the timestamp server URL.
       New `plugin.json` keys:
