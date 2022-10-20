@@ -48,6 +48,12 @@ These options will be the default in the future. You can define the `futureXXX` 
 **Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking. **WARNING: this is quite tricky to test for, you should try multiple instances and avoid `futureMouseDrag` until you get time for testing.**
 
 
+
+# Accepted Dplug's Options
+
+_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
+
+
 ## `VST2Chunks`
 
 **Name:** `futureVST2Chunks` or `legacyVST2Chunks`
@@ -55,21 +61,15 @@ These options will be the default in the future. You can define the `futureXXX` 
 **Goal:** Historically Dplug made the mistake of not using VST 2.4 chunks from the get go. Hosts save parameter values themselves.
 Lack of chunks prevents saving arbitrary internal data in addition to parameters. Using chunks allows new types of plugins (samplers, convolution...) that required more data than provided by parameters. Fixing this does not improve the situation of parameters with regards to remapping, and it's not clear for removing/adding them. `VST2Chunks` does not yet introduce a new chunk format that would allow for internal custom state.
 
-`futureVST2Chunks` enable VST2 chunks. `legacyVST2Chunks` leave them disabled, which is the original behaviour.
+`futureVST2Chunks` enable VST2 chunks. `legacyVST2Chunks` leave them disabled, which is the original behaviour. Please use `legacyVST2Chunks` if you upgraded to Dplug v13, were not using `futureVST2Chunks` already, and do not provide a new major of your product.
 
 **Introduced in:** Dplug v10
 
-**Made default in:** ???
+**Made default in:** Dplug v13
 
 **What is breaking?**: 
-   * **WARNING** When this option is enabled, you will need a `presetbank` tool built with Dplug v12.7.1 or superior. 
-   * User sessions will break for the VST 2.4 format. This is VERY disrupting for the user, and you should not attempt to use chunks without providing an incompatible MAJOR version of your product.
-
-
-# Accepted Dplug's Options
-
-_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
-
+   * **User sessions will break for the VST 2.4 format.** This is VERY disrupting for the user, and you should not attempt to use chunks without providing an incompatible MAJOR version of your product.
+   * **WARNING** When this option is enabled, and if you use host presets, you will need a `presetbank` tool built with Dplug v12.7.1 or superior.
 
 ## `ZOrder`
 
