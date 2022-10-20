@@ -142,7 +142,7 @@ _These options are the default, and the possibility to go legacy has been remove
 
 **Name:** `futureBlinnPhong` or `legacyBlinnPhong`
 
-**Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Bliin-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
+**Goal:** `PassSpecularLight` was using the Phong algorithm for specular highlight, but the Blinn-Phong algorithm is more commonly used, as it avoids a class of artifacts. The actual difference in graphics quality is very limited.
 
 **Introduced in:** Dplug v9
 
