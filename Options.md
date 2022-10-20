@@ -48,22 +48,6 @@ These options will be the default in the future. You can define the `futureXXX` 
 **Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking. **WARNING: this is quite tricky to test for, you should try multiple instances and avoid `futureMouseDrag` until you get time for testing.**
 
 
-## `ZOrder`
-
-**Name:** `futureZOrder` or `legacyZOrder`
-
-**Goal:** Precedently, widgets with identical z-order were ordered depending on their position in the children list. [The first widget added being given preference](https://github.com/AuburnSounds/Dplug/issues/652). This is accidental, and contrary to what HTML and SVG do (subsequent elements are considered above). 
-
-`futureZOrder` fixes the Z order, but might be breaking . `legacyZOrder` leave the original, unintuitive equal Z order resolution.
-
-**Introduced in:** Dplug v12
-
-**Made default in:** Not yet default.
-
-**What is breaking?**: 
-   * The new Z-order behaviour give preference to later widgets, reversing the scan order of children. It could break plugins unknowingly reliant on this bug.   
-     **Test your products by enabling the new behaviour, then check you can select every widget.**
-
 ## `VST2Chunks`
 
 **Name:** `futureVST2Chunks` or `legacyVST2Chunks`
@@ -85,6 +69,23 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 # Accepted Dplug's Options
 
 _These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
+
+
+## `ZOrder`
+
+**Name:** `futureZOrder` or `legacyZOrder`
+
+**Goal:** Precedently, widgets with identical z-order were ordered depending on their position in the children list. [The first widget added being given preference](https://github.com/AuburnSounds/Dplug/issues/652). This is accidental, and contrary to what HTML and SVG do (subsequent elements are considered above). 
+
+`futureZOrder` fixes the Z order, but might be breaking . `legacyZOrder` leave the original, unintuitive equal Z order resolution.
+
+**Introduced in:** Dplug v12
+
+**Made default in:** Dplug v13
+
+**What is breaking?**: 
+   * The new Z-order behaviour give preference to later widgets, reversing the scan order of children. It could break plugins unknowingly reliant on this bug.   
+     **Test your products by enabling the new behaviour, then check you can click on every widget correctly.** Else use `legacyZOrder` if you don't have time to test.
 
 
 ## `MouseCursor`
