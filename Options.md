@@ -116,7 +116,9 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 **What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so **all existing automation will break**. Use `legacyAUHighResolutionParameters` if you have existing products and don't want an incompatible version right now.
 
 
+# Removed Dplug options
 
+_These options are the default, and the possibility to go legacy has been removed. If you really do need the former behaviour, use a former Dplug version._
 
 
 ## `MouseOver`
@@ -129,13 +131,11 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 **Made default in:** Dplug v9
 
+**Choice removed in:** Dplug v13
+
 **What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
 
 **Take-away**: **Check your UIs** when upgrading to Dplug v9, or use `legacyMouseOver`.
-
-# Removed Dplug options
-
-_These options are the default, and the possibility to go legacy has been removed. If you really do need the former behaviour, use a former Dplug version._
 
 
 ## `BlinnPhong`
