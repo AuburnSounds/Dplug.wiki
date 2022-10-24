@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v13.0 (WIP) _Supported LDC >= 1.28 and <= 1.30_
+- Dplug v13.0 (24th Oct 2022)  _Supported LDC >= 1.28 and <= 1.30_
     - **BREAKING** `UIElement.onMouseClick` return a `Click` enum instead of a `bool`.
       ```d
       /// Result of `onMouseClick`, was the mouse click handled?
