@@ -11,6 +11,7 @@
           unhandled  /// click not handeld, pass it around.   (previously: false)
       }
       ```
+      To keep the exact same behaviour:
        * replace `return true;` by `return Click.startDrag;` in your own widgets `onMouseOver` callback.
        * replace `return false;` by `return Click.unhandled;` in your own widgets `onMouseOver` callback.
 
