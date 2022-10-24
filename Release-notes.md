@@ -14,6 +14,34 @@
        * replace `return true;` by `return Click.startDrag;` in your own widgets `onMouseOver` callback.
        * replace `return false;` by `return Click.unhandled;` in your own widgets `onMouseOver` callback.
 
+    - **NEW and BREAKING** `IParameterListener` has changed to be able to display parameter hints without clicking.
+      ```d
+      void onBeginParameterHover(Parameter sender){}   // This parameter is newly hovered by mouse (mouseOver).
+      void onEndParameterHover(Parameter sender){}     // This parameter stopped being hovered by mouse (mouseOver).
+      ```
+      This breaks ALL widgets implementing `IParameterListener` directly.
+      
+      Additionally, widgets that want to tell a parameter can be modified MAY implement this with balanced calls to:
+      ```d
+      Parameter.beginParamHover()
+      Parameter.endParamHover()
+      ```
+      This is similar to `beginParamEdit`/`endParamEdit` but for parameter hovering.  
+      Typically the best place for this is `onMouseEnter`/`onMouseExit`, such as:
+      ```d
+      override void onMouseEnter()
+      {
+          _param.beginParamHover();
+      }
+      override void onMouseExit()
+      {
+          _param.endParamHover();
+      }
+      ```
+      _(Using the `futureMouseDrag` option is recommended in this case, to avoid the "mouseover" element changing while dragging.)_
+      > However if you plan to ever use `onBeginParameterHover`/`onEndParameterHover` for displaying parameters values 
+      > in your plug-in, this stuff is not useful.
+
     - **BREAKING** Option `futureZOrder` is now default. Use `legacyZOrder` version identifier to revert to the old behaviour.
         Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - **BREAKING** No more need to build a FFT if your plugin doesn't use one. Everything related to FFT is now in `dplug:fft`.
