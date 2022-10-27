@@ -17,8 +17,8 @@
 
     - **NEW and BREAKING** `IParameterListener` has changed to be able to display parameter hints without clicking.
       ```d
-      void onBeginParameterHover(Parameter sender){}   // This parameter is newly hovered by mouse (mouseOver).
-      void onEndParameterHover(Parameter sender){}     // This parameter stopped being hovered by mouse (mouseOver).
+      override void onBeginParameterHover(Parameter sender){}   // This parameter is newly hovered by mouse (mouseOver).
+      override void onEndParameterHover(Parameter sender){}     // This parameter stopped being hovered by mouse (mouseOver).
       ```
       This breaks ALL widgets implementing `IParameterListener` directly.
       
