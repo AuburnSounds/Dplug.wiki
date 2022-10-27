@@ -14,6 +14,8 @@
       To keep the exact same behaviour:
        * replace `return true;` by `return Click.startDrag;` in your own widgets `onMouseOver` callback.
        * replace `return false;` by `return Click.unhandled;` in your own widgets `onMouseOver` callback.
+       * **Do not use `Click.handled` when just porting to v13**, this can break your widgets dangerous.  
+         Prefer safe mechanical translation with `Click.startDrag` and `Click.unhandled` only, for now.
 
     - **NEW and BREAKING** `IParameterListener` has changed to be able to display parameter hints without clicking.
       ```d
@@ -39,6 +41,7 @@
           _param.endParamHover();
       }
       ```
+      **But you can do it later, depending on your hover display needs.**
       _(Using the `futureMouseDrag` option is recommended in this case, to avoid the "mouseover" element changing while dragging.)_
       > However if you plan to ever use `onBeginParameterHover`/`onEndParameterHover` for displaying parameters values 
       > in your plug-in, this stuff is not useful.
