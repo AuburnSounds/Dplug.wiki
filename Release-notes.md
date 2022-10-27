@@ -53,6 +53,7 @@
     - **BREAKING** Option `legacyMouseOver` removed. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - **BREAKING** Option `legacyBlinnPhong` removed. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - Name `BuiltinComplex!T` is deprecated, import `std.complex` and use name `Complex!T`, which is the same.
+    - Parameter dragging is likely to be smoother thanks to the [#718](https://github.com/AuburnSounds/Dplug/issues/718) fix.
 
 ***
 
