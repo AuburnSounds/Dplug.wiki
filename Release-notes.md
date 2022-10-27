@@ -46,6 +46,9 @@
       > However if you plan to ever use `onBeginParameterHover`/`onEndParameterHover` for displaying parameters values 
       > in your plug-in, this stuff is not useful.
 
+    - **BREAKING** Option `futureVST2Chunks` is now default. Use `legacyVST2Chunks` version identifier to revert to the old behaviour.
+        Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details. **This breaks user session, BE CAREFUL.**
+
     - **BREAKING** Option `futureZOrder` is now default. Use `legacyZOrder` version identifier to revert to the old behaviour.
         Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
     - **BREAKING** No more need to build a FFT if your plugin doesn't use one. Everything related to FFT is now in `dplug:fft`.
