@@ -1,6 +1,8 @@
 ### Release notes
 
 - Dplug v13.0 (24th Oct 2022)  _Supported LDC >= 1.28 and <= 1.30_
+    - **NEW** macOS Ventura support. Plug-ins made with Dplug v12 will, for the time being, work on Ventura, 
+      but this received one additional "future-proof" fix with AU validation.
     - **BREAKING** `UIElement.onMouseClick` returns a `Click` enum instead of a `bool`.
       ```d
       /// Result of `onMouseClick`, was the mouse click handled?
