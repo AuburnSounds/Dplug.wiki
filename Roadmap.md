@@ -7,7 +7,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 # 2022
 
 ## Platform support (Top priority!)
-- [x] ~~macOS Ventura => waiting for Ventura to be released~~ => auvaltool -oop fails, but not sure if serious. Works in Logic/Garageband
+- [x] ~~macOS Ventura => waiting for Ventura to be released~~ => OK
 - [x] ~~sign Windows DLL (antivirus annoys users of D software)~~
 - [x] ~~macOS installer shoulnd't need Rosetta installed~~
 - [ ] support AAX arm64 => waiting for pro tools M1 to exist in the first place => now they do => #704
