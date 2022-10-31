@@ -14,6 +14,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [x] ~~understand why LDC 1.30 regress in speed~~ => #703
 - [x] ~~Support cloud signing on Windows~~ => #712
 - [x] ~~Dplug v13~~ => #681
+- [ ] Fix REAPER resize on macOS => #708
 
 ## Finishing features (Medium priority)
 - ~~finish fixing Wren + arm64~~ => #711, #669
