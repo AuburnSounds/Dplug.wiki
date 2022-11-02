@@ -16,7 +16,7 @@
       To keep the exact same behaviour:
        * replace `return true;` by `return Click.startDrag;` in your own widgets `onMouseOver` callback.
        * replace `return false;` by `return Click.unhandled;` in your own widgets `onMouseOver` callback.
-       * **Do not use `Click.handled` when just porting to v13**, this can break your widgets dangerous.  
+       * **Do not use `Click.handled` when just porting to v13**, this may break existing widget logic since `onStartDrag`/`onStopDrag` won't be called.    
          Prefer safe mechanical translation with `Click.startDrag` and `Click.unhandled` only, for now.
 
     - **NEW and BREAKING** `IParameterListener` has changed to be able to display parameter hints without clicking.
