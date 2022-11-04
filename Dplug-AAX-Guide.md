@@ -111,7 +111,7 @@ AAX plug-ins must be codesigned to run in the regular Pro Tools®.
       "wrapConfigGUID": "enter here the desired PACE Central wrap configuration GUID"
   ```
 
-  **IT IS HIGHLY RECOMMENDED THAT YOU USE !PROMPT FOR PASSWORDS**.
+  **IT IS HIGHLY RECOMMENDED THAT YOU DON'T USE CLEAR-TEXT PASSWORDS IN PLUGIN.JSON**.
 
 - Because getting certified is long, on Windows you can create a self-signed **temporary** certificate with the SSL.com manager software. Don't use it for final builds.
 
