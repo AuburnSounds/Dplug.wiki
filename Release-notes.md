@@ -1,6 +1,13 @@
 ### Release notes
 
-- Dplug v13.0 (24th Oct 2022)  _Supported LDC >= 1.28 and <= 1.30_
+- Dplug v13.1 (5th Nov 2022)
+    - **NEW** AAX Universal Binary 2 support. You can now produce AAX UB2 with a x86_64 `dplug-build` and EDEN SDK 5.6+.
+      * It is unclear if this M1-compatible EDEN works in earlier Protools or Rosetta Protools.
+      * If Protools has scanning problems, remove the AAX from `/Library/Application\ Support/Avid/Audio/Plug-Ins` and reinstall it.
+    - A bit sharper and faster image resizing, with "Magic Kernel Sharp 2013 86%" kernel instead of Lanczos3. This improves
+        the quality of resized things, especially PBR and at 0.5x size.
+
+- Dplug v13.0 (24th Oct 2022)  _Supported LDC >= 1.28 and <= 1.30, recommended to go v13.1 directly_
     - **NEW** macOS Ventura support. Plug-ins made with Dplug v12 will, for the time being, work on Ventura, 
       but this received one additional "future-proof" fix with AU validation.
     - **BREAKING** `UIElement.onMouseClick` returns a `Click` enum instead of a `bool`.
