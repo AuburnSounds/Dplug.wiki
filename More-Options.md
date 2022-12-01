@@ -12,6 +12,9 @@ They are implemented as `version` identifiers, like the other Dplug Options.
 - **Usage:** 
   In your `dub.json` add `"Dplug_ProfileUI"` to the list of version identifiers.
 
+  Now the UI context holds a `traceProfiler()` object that can record events, and does so by default.
+  Every event is recorded for the duration of the session.
+
   In your UI destructor, put this line:
 
   ```d
