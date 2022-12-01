@@ -1,0 +1,23 @@
+The Dplug Pptions in this page are not breaking, and not intended for introducing breaking changes.  
+They basically change the behaviour of Dplug, are not transitional, and are often used as an aid in development.
+
+They are implemented as `version` identifiers, like the other Dplug Options.
+
+
+
+## `version(Dplug_ProfileUI)`
+
+- **Goal:** Produce a flame graph to benchmark your UI.
+
+- **Usage:** 
+  In your `dub.json` add `"Dplug_ProfileUI"` to the list of version identifiers.
+
+  In your UI destructor, put this line:
+
+  ```d
+  version(Dplug_ProfileUI)
+  {
+      context.traceProfiler.saveToFile(`/home/myuser/plugin-trace.json`);
+  }
+  ```
+  This JSON file can be open in `chrome://tracing/` to explore visually the UI CPU consumption.
