@@ -67,6 +67,8 @@ Welcome to the Dplug Wiki!
 
 - [Continuous Integration with GitLab](Gitlab-CI) _More advanced CI, covering AAX and macOS._
 
+- [More Options](More-Options) _Dplug Options that are not meant for breaking changes._
+
 
 ## Technical
 
