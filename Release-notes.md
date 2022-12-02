@@ -52,7 +52,7 @@
       > in your plug-in, this stuff is not useful.
 
     - **BREAKING** Option `futureVST2Chunks` is now default. Use `legacyVST2Chunks` version identifier to revert to the old behaviour.
-        Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details. **This breaks user session, BE CAREFUL.**
+        Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details. **This breaks user sessions, BE CAREFUL.**
 
     - **BREAKING** Option `futureZOrder` is now default. Use `legacyZOrder` version identifier to revert to the old behaviour.
         Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.
