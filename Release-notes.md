@@ -48,7 +48,7 @@
       ```
       **But you can do it later, depending on your hover display needs.**
       _(Using the `futureMouseDrag` option is recommended in this case, to avoid the "mouseover" element changing while dragging.)_
-      > However if you plan to ever use `onBeginParameterHover`/`onEndParameterHover` for displaying parameters values 
+      > However if you do not plan to ever use `onBeginParameterHover`/`onEndParameterHover` for displaying parameters values 
       > in your plug-in, this stuff is not useful.
 
     - **BREAKING** Option `futureVST2Chunks` is now default. Use `legacyVST2Chunks` version identifier to revert to the old behaviour.
