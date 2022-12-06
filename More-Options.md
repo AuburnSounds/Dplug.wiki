@@ -20,6 +20,7 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   ```d
   version(Dplug_ProfileUI)
   {
+      import dplug.core.file;
       writeFile(`/home/myuser/plugin-trace.json`, context.profiler.toBytes());
       browseNoGC("https://ui.perfetto.dev/"); // A webtool to read that trace
   }
