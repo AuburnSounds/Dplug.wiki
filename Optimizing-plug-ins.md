@@ -7,6 +7,11 @@ _How to optimize plugins reliably?_
 
 ## Optimizing UI (Windows)
 
+**Use the [integrated UI trace profiler](More-Options) and watch it first.**
+
+
+### Older method:
+
 **STEP 1**
 Choose a sampling profiler of your choice:
 
