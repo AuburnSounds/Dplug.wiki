@@ -1,8 +1,8 @@
 ### Release notes
 
 - Dplug v13.1 (6th Dec 2022)
-    - Dplug can now profile its UI performance and output a JSON in [Trace Event Format](https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview). The implementation uses thread-locals for less synchronization.
-      Follow this tutorial here: https://github.com/AuburnSounds/Dplug/wiki/More-Options
+    - **NEW** Dplug can now profile its UI performance and output a JSON in [Trace Event Format](https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview). The implementation uses thread-locals for less synchronization.
+      Follow [this tutorial](https://github.com/AuburnSounds/Dplug/wiki/More-Options) to know how to use `Dplug_ProfileUI`.
 
 - Dplug v13.0 (24th Oct 2022)  _Supported LDC >= 1.28 and <= 1.30, recommended to go v13.0.4+ directly_
     - **NEW** macOS Ventura support. Plug-ins made with Dplug v12 will, for the time being, work on Ventura, 
