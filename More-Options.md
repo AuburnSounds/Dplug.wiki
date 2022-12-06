@@ -20,7 +20,8 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   ```d
   version(Dplug_ProfileUI)
   {
-      context.traceProfiler.saveToFile(`/home/myuser/plugin-trace.json`);
+      writeFile(`/home/myuser/plugin-trace.json`, context.profiler.toBytes());
+      browseNoGC("https://ui.perfetto.dev/"); // A webtool to read that trace
   }
   ```
   This JSON file can be open in `chrome://tracing/` to explore visually the UI CPU consumption.
