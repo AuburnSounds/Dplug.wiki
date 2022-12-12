@@ -2,7 +2,7 @@
 
 - Dplug v13.2 (12th Dec 2022)
     - **NEW** Dplug now support infinite plugin tail sizes, and `float.infinity` is the new default return value for `tailSizeInSeconds()`.  
-      It is the only correct value for synths, and effects that can generate sound from MIDI. The previous default of 2 seconds was a trap.  
+      It is the only correct value for synths, and effects that can generate sound. The previous default of 2 seconds was a trap.  
       As said in the [Plug-in Launch Checklist](Plug-in-launch-checklist), it is highly advised to choose a deliberate value for your `tailSizeInSecond()` override.
 
 - Dplug v13.1 (6th Dec 2022)
