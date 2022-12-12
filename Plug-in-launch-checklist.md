@@ -16,7 +16,8 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Did you test your plug-in in a real song?
 - [ ] Did you send the plug-in to QAs?
 - [ ] Would the plug-in be useful to you? To the QAs?
-- [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one!
+- [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one!  
+      _Caution, as it is very easy to grossly underestimate this value._
 - [ ] Have you checked reported latency with the `latency-check` tool?
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 - [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
