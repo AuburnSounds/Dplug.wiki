@@ -1,5 +1,10 @@
 ### Release notes
 
+- Dplug v13.2 (12th Dec 2022)
+    - **NEW** Dplug now support infinite plugin tail sizes, and `float.infinity` is the new default return value for `tailSizeInSeconds()`.  
+      It is the only correct value for synths and effects that can generate sound from MIDI. The previous default of 2 seconds was a trap.  
+      As said in the [Plug-in Launch Checklist](Plug-in-launch-checklist), it is highly advised to choose a deliberate value for your `tailSizeInSecond()` override.
+
 - Dplug v13.1 (6th Dec 2022)
     - **NEW** Dplug can now profile its UI performance and output a JSON in [Trace Event Format](https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview). The implementation uses thread-locals for less synchronization.
       Follow [this tutorial](https://github.com/AuburnSounds/Dplug/wiki/More-Options) to know how to use `Dplug_ProfileUI`.
