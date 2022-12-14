@@ -1,5 +1,19 @@
 ### Release notes
 
+- Dplug v13.3 (14th Dec 2022)
+    - **NEW** Fixed Z Order API:
+      The `setZOrder()` call is being replaced by the equivalent `.zOrder` property.
+      ```d
+      myUIElement.zOrder = 9; // Equivalent to myUIElement.setZOrder(9); both syntax available for now
+      ```      
+      - `.zOrder` is now available from Wren.
+      - `setDirtyWhole` is called, if the Z order of a widget changes.
+
+      > _**Reminder**: Z order defines priority for being drawn on top, receiving mouse clicks, etc. . The higher, the higher the priority._  
+      > (Warning: This priority is only parent-local for mouse. Also Raw widget are always on top of PBR widgets regardless of Z.)  
+      > _All `UIElement` start their life with a zOrder of value 0._  
+      > When Z order is left unspecified, widgets are drawn in `addChild` order.      
+
 - Dplug v13.2 (12th Dec 2022)
     - **NEW** Dplug now support infinite plugin tail sizes, and `float.infinity` is the new default return value for `tailSizeInSeconds()`.  
       It is the only correct value for synths, and effects that can generate sound. The previous default of 2 seconds was a trap.  
