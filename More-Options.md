@@ -1,4 +1,4 @@
-The Dplug Pptions in this page are not breaking, and not intended for introducing breaking changes.  
+The Dplug Options in this page are **not** breaking, and **not intended for introducing breaking changes**.  
 They basically change the behaviour of Dplug, are not transitional, and are often used as an aid in development.
 
 They are implemented as `version` identifiers, like the other Dplug Options.
