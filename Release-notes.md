@@ -1,5 +1,9 @@
 ### Release notes
 
+- Dplug v13.4 (6th Jan 2023)
+    - **NEW** Support for QOIX file format. 
+      `dplug:graphics` is now relying on `gamut` [package](https://dplug.org/tutorials/Dplug%20Tutorials%209%20-%20Introducing%20the%20Gamut%20image%20library.pdf). Only used for file loading, for now.
+
 - Dplug v13.3 (14th Dec 2022)
     - **NEW** Fixed Z Order API:
       The `setZOrder()` call is being replaced by the equivalent `.zOrder` property.
