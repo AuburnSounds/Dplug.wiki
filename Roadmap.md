@@ -7,30 +7,30 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 # 2023
 
 ## Finishing features (Medium priority)
-- finish MIDI output 
+- [ ] finish MIDI output 
     => OK, is missing AUv2
 
 ## Critical features
-- VST3 MIDI CC
+- [ ] VST3 MIDI CC
 
 ## Future features (Low priority, but important)
-- DPI support macOS
-- work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
+- [ ] DPI support macOS
+- [ ] work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
-- is it possible to create a preset browser inside a plugin? yes, but not easy
-- putting whatever you want in a chunk (key/value state?)
-- chunk upgrade?
+- [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
+- [ ] putting whatever you want in a chunk (key/value state?)
+- [ ] chunk upgrade?
 
 
 
 ## Future features (Low priority, but important)
-- DPI support macOS
-- work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
+- [ ] DPI support macOS
+- [ ] work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
-- separate image library from Dplug => `gamut`
-- is it possible to create a preset browser inside a plugin? yes, but not easy
-- putting whatever you want in a chunk (key/value state?)
-- chunk upgrade?
+- [ ] separate image library from Dplug => `gamut`
+- [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
+- [ ] putting whatever you want in a chunk (key/value state?)
+- [ ] chunk upgrade?
 
 
 # 2022
