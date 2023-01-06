@@ -46,8 +46,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [x] ~~Fix REAPER resize on macOS~~ => #708
 
 ## Finishing features (Medium priority)
-- ~~finish fixing Wren + arm64~~ => #711, #669
+- [x] ~~finish fixing Wren + arm64~~ => #711, #669
 
 ## Future features (Low priority, but important)
-- ~~separate image library from Dplug => `gamut`~~
+- [x] ~~separate image library from Dplug => `gamut`~~
 
