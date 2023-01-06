@@ -31,6 +31,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
 - [ ] putting whatever you want in a chunk (key/value state?)
 - [ ] chunk upgrade?
+- [x] ~~QOIX support~~
 
 
 # 2022
