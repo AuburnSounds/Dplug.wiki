@@ -27,7 +27,6 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [ ] DPI support macOS
 - [ ] work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
-- [ ] separate image library from Dplug => `gamut`
 - [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
 - [ ] putting whatever you want in a chunk (key/value state?)
 - [ ] chunk upgrade?
