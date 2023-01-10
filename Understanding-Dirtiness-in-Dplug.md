@@ -147,3 +147,85 @@ class UIContext
 - [x] using widgets flags, avoid useless calls to `onDrawRaw`
 - [x] using widget flags, avoid useless calls to `onDrawPBR`
 - [x] Later: remove the Physical channel which is now useless
+
+
+
+# Pseudo-code as of 2022
+
+```
+Need to distangle this mess at one point:
+
+PSEUDOCODE OF WINDOW
+
+    onResize();
+
+    loop:
+        recomputeDirtyRectangle();
+        if (getDirtyRectangle != nothing)
+            then onDraw();
+
+    onResize();
+
+    loop:
+    recomputeDirtyRectangle();
+    if (getDirtyRectangle != nothing)
+        onDraw();
+
+PSEUDOCODE OF GRAPHICS:
+
+    // if true, it means the whole resize buffer and accompanying black
+    // borders should be redrawn at the next onDraw
+    bool _redrawBlackBordersAndResizedArea;
+
+    // if true, it means the whole resize buffer and accompanying black
+    // borders should be reported as dirty at the next recomputeDirtyAreas, and until
+    // it is drawn.
+    bool _reportBlackBordersAndResizedAreaAsDirty;        
+
+
+    /// Render the window in software in the buffer previously returned by `onResized`.
+    /// At the end of this function, the whole buffer should be a valid, coherent UI.
+    ///
+    /// recomputeDirtyAreas() MUST have been called before this is called.
+    /// The pixel format cannot change over the lifetime of the window.
+    ///
+    /// `onDraw` guarantees the pixels to be in the format requested by `pf`, and it also
+    /// guarantees that the alpha channel will be filled with 255.
+    onDraw
+        * by contract, make sure things in _rectsToUpdateDisjointedRaw and _rectsToUpdateDisjointedPBR 
+          right now will be redrawn
+
+        * redraw the UI, puts it in _rectsToResizeDisjointed. 
+          Refait les bordures noires, et copie toute l'UI, si _redrawBlackBordersAndResizedArea == true
+
+    /// The drawing area size has changed.
+    /// Always called at least once before onDraw.
+    /// Returns: the location of the full rendered framebuffer.
+    onResized(logical size)
+        * if logical size (the size the DAW gives us) has changed:
+              then _reportBlackBordersAndResizedAreaAsDirty = true
+        * if user size (the internal size of UI within the plugin) has changed:
+              then insert a full dirty PBR rectangle in _rectsToUpdateDisjointedPBR and 
+              call recomputePurelyDerivedRectangles(). Ahem...
+  
+    recomputeDirtyAreas
+        * pull everything that is in the global UI dirty list, puts those rects in
+          _rectsToUpdateDisjointedRaw and _rectsToUpdateDisjointedPBR
+          call recomputePurelyDerivedRectangles()
+
+    recomputePurelyDerivedRectangles()
+        * make sure that _rectsToUpdateDisjointedRaw and _rectsToUpdateDisjointedPBR are still valid
+          valid (a bit strange...)
+        * purely derived   = _rectsToUpdateDisjointedRaw,  // The rectangles we engaged ourselves on redrawing
+                             _rectsToUpdateDisjointedPBR,  // The rectangles we engaged ourselves on redrawing
+                             _rectsToCompositeDisjointed   // The areas that must be effectively re-composited.
+                             _rectsToDisplayDisjointed     // The areas that must be effectively redisplayed, which also mean the Raw layer is redrawn.
+                             _rectsToResizeDisjointed     // The areas that must be effectively redisplayed, in logical space (like _userArea).
+        * if _reportBlackBordersAndResizedAreaAsDirty == true
+            then _redrawBlackBordersAndResizedArea = true
+
+    getDirtyRectangle
+        * if _reportBlackBordersAndResizedAreaAsDirty == true:
+              then report the whole area to be dirty
+              else it's just the union of _rectsToResize
+```
