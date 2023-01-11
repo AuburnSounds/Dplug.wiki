@@ -10,6 +10,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2
+- [ ] Live + resize + macOS crash (#754)
 
 ## Critical features
 - [ ] VST3 MIDI CC
@@ -26,7 +27,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 
 # 2022
 
-_Retrospective: We didn't finish all items at all, but the early year had very significant changes like Wren coming in, more people using Dplug than ever, and many small stuff. Platform support increased thanks to AAX UB, Rosetta-less installers, DLL signing, cloud signing. Resize is still not finished (Live + macOS resize crash), this is super hard. We also got better graphics, like the resize quality. Created an image codec for future PBR knobs and improve load speed, but JPEG still king for most details. The Windows installer not having DPI support is annoying, and a bit ugly. Also, Dplug now has its own Discord server to separate from the busy D server, the Wasteland was created (governance + code sharing), the Tutorial series now has 13 entries._
+_Retrospective: We didn't finish all items at all, but the early year had very significant changes like Wren coming in, more people using Dplug than ever, and many small stuff. Platform support increased thanks to AAX UB, Rosetta-less installers, DLL signing, cloud signing. Resize is still not finished (Live + macOS resize crash), this is super hard. We also got better graphics, like the resize quality. Created an image codec for future PBR knobs and improve load speed, but JPEG still king for most details. The Windows installer not having DPI support is annoying, and a bit ugly. Also, Dplug now has its own Discord server to separate from the busy D server, the Wasteland was created (governance + code sharing), the Tutorial series now has 13 entries. End of year is on quality target with open issues being 1/10 of closed issues._
 
 ## Platform support (Top priority!)
 - [x] ~~macOS Ventura => waiting for Ventura to be released~~ => OK
