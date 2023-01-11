@@ -6,6 +6,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2023
 
+_I think that beyond those items, the general focus should be on fixing the architecture: audio buffers, audio processors, state variables saved into chunks (possible this year), buses (hard, could be progressive transition though). Memory safety was always just nice to have but it's entirely possible to design to have more of it, `@safe` and `@trusted` are not that hard._
+
 ## Finishing features (Medium priority)
 - [ ] finish MIDI output 
     => OK, is missing AUv2
