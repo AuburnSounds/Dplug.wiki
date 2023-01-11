@@ -27,6 +27,8 @@ _I think that beyond those items, the general focus should be on fixing the arch
 
 # 2022
 
+_Retrospective: We didn't finish all items at all, but the early year had very significant changes like Wren coming in, more people using Dplug than ever, and many small stuff. Platform support increased thanks to AAX UB, Roseta-less installers, DLL signing, cloud signing. Resize is still not finished (Live + macOS resize crash), this is super hard._
+
 ## Platform support (Top priority!)
 - [x] ~~macOS Ventura => waiting for Ventura to be released~~ => OK
 - [x] ~~sign Windows DLL (antivirus annoys users of D software)~~
