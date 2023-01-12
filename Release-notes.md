@@ -3,6 +3,9 @@
 - Dplug v13.4 (6th Jan 2023)
     - **NEW** Support for QOIX file format. 
       `dplug:graphics` is now relying on `gamut` [package](https://dplug.org/tutorials/Dplug%20Tutorials%209%20-%20Introducing%20the%20Gamut%20image%20library.pdf). Only used for file loading, for now.
+    - **NEW** Ability for widgets to signal they should not be drawn in parallel with other widgets.
+      Allows them to invoke the graphics threadpool in `onDrawRaw`/`onDrawPBR`, see [commit](https://github.com/AuburnSounds/Dplug/commit/a3453dbc2364aafc60cebbf505b63b122fffb1eb) for details. For example, the PBR backgrounds are now resized in parallel.
+    - The graphics threadpool now has 3 threads maximum, instead of 2 maximum. This improves visual latency at the cost of total CPU usage.
 
 - Dplug v13.3 (14th Dec 2022)
     - **NEW** Fixed Z Order API:
