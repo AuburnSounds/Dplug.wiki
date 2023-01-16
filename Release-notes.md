@@ -6,6 +6,15 @@
     - **NEW** Ability for widgets to signal they should not be drawn in parallel with other widgets.
       Allows them to invoke the graphics threadpool in `onDrawRaw`/`onDrawPBR`, see [commit](https://github.com/AuburnSounds/Dplug/commit/a3453dbc2364aafc60cebbf505b63b122fffb1eb) for details. For example, the PBR backgrounds are now resized in parallel.
     - The graphics threadpool now has 3 threads maximum, instead of 2 maximum. This improves visual latency at the cost of total CPU usage.
+    - **NEW** `dplug-build` can build and package plugins from any directory now with the new `--root` flag.  
+
+      **Example:** 
+      `$ dplug-build --root /my/path/to/product` builds the plug-in in /my/path/to/product, from anywhere.
+
+      > _However, **you will need to update your paths** passed to the linker in `dub.json` as you'll see:_  
+      > _`ld: can't open -exported_symbols_list file: source/module-vst2.lst`_  
+      > _In that case, replace that path by: `"$PACKAGE_DIR/source/module-vst2.lst"` in your `dub.json`._  
+      > _Those pathes exist for symbol stripping (important for binary size). See examples in doubt._
 
 - Dplug v13.3 (14th Dec 2022)
     - **NEW** Fixed Z Order API:
