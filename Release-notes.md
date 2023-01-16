@@ -7,6 +7,7 @@
       Allows them to invoke the graphics threadpool in `onDrawRaw`/`onDrawPBR`, see [commit](https://github.com/AuburnSounds/Dplug/commit/a3453dbc2364aafc60cebbf505b63b122fffb1eb) for details. For example, the PBR backgrounds are now resized in parallel.
     - The graphics threadpool now has 3 threads maximum, instead of 2 maximum. This improves visual latency at the cost of total CPU usage.
     - **NEW** `dplug-build` can build and package plugins from any directory now with the new `--root` flag.  
+      You don't need to be in the same directory anymore!
 
       **Example:** 
       `$ dplug-build --root /my/path/to/product` builds the plug-in in /my/path/to/product, from anywhere.
