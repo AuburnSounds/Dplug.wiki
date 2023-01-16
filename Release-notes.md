@@ -10,7 +10,7 @@
       You don't need to be in the same directory anymore!
 
       **Example:** 
-      `$ dplug-build --root /my/path/to/product` builds the plug-in in /my/path/to/product, from anywhere.
+      `$ dplug-build --root /my/path/to/product` builds the plug-in in `/my/path/to/product`.
 
       > _However, **you will need to update your paths** passed to the linker in `dub.json` as you'll see:_  
       > _`ld: can't open -exported_symbols_list file: source/module-vst2.lst`_  
