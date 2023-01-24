@@ -22,7 +22,6 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   {
       import dplug.core.file;
       writeFile(`/home/myuser/plugin-trace.json`, context.profiler.toBytes());
-      browseNoGC("https://ui.perfetto.dev/"); // A webtool to read that trace
   }
   ```
   This JSON file can be open in [https://ui.perfetto.dev/](https://ui.perfetto.dev/) or `chrome://tracing/` to explore visually the UI CPU consumption.
