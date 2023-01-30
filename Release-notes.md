@@ -1,6 +1,7 @@
 ### Release notes
 
-- Dplug v13.4 (6th Jan 2023)
+- Dplug v13.4 (6th Jan 2023) _Supported LDC >= 1.28 and <= 1.31_
+    - **NEW** Support for LDC 1.31. With the new DUB it embeds, **you cannot build plugins DLL just with `dub` on Windows anymore**. For this use case, use a newer `dplug-build` which will set the right `DFLAGS`. You also need to remove `$schema` and `comment` from `dub.json`.
     - **NEW** Support for QOIX file format. 
       `dplug:graphics` is now relying on `gamut` [package](https://dplug.org/tutorials/Dplug%20Tutorials%209%20-%20Introducing%20the%20Gamut%20image%20library.pdf). Only used for file loading, for now.
     - **NEW** Ability for widgets to signal they should not be drawn in parallel with other widgets.
