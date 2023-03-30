@@ -1,5 +1,10 @@
 ### Release notes
 
+- Dplug v13.5 (30th Mar 2023) _Supported LDC >= 1.28 and <= 1.31
+    - **NEW** Support for programmatic .QB voxel export of the PBR buffers and final render. 
+      This allows to get a 3D model of your PBR plug-in, out of the 2D G-buffers.
+      See the `distort` example for usage example. Programmatic PNG screenshot also possible.
+
 - Dplug v13.4 (6th Jan 2023) _Supported LDC >= 1.28 and <= 1.31_
     - **NEW** Support for LDC 1.31. With the new DUB it embeds, **you cannot build plugins DLL just with `dub` on Windows anymore**. For this use case, use a newer `dplug-build` which will set the right `DFLAGS`. You also need to remove `"$schema"` and `"comment"` from `dub.json`.
     - **NEW** Support for QOIX file format. 
