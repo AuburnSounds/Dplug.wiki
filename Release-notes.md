@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v13.5 (30th Mar 2023) _Supported LDC >= 1.28 and <= 1.31
+- Dplug v13.5 (30th Mar 2023) _Supported LDC >= 1.28 and <= 1.31_
     - **NEW** Support for programmatic .QB voxel export of the PBR buffers and final render. 
       This allows to get a 3D model of your PBR plug-in, out of the 2D G-buffers.
       See the `distort` example for usage example. Programmatic PNG screenshot also possible.
