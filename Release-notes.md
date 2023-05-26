@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v13.6 (26th May 2023) _Supported LDC >= 1.28 and <= 1.32_
+    - **NEW** `dplug-build` now supports both `dub.json` and `dub.sdl` recipe files for your plug-in projects.
+
 - Dplug v13.5 (30th Mar 2023) _Supported LDC >= 1.28 and <= 1.31_
     - **NEW** Support for programmatic .QB voxel export of the PBR buffers and final render. 
       This allows to get a 3D model of your PBR plug-in, out of the 2D G-buffers.
