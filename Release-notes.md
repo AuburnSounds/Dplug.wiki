@@ -1,5 +1,9 @@
 ### Release notes
 
+- Dplug v13.7 (21th June 2023) _Supported LDC >= 1.28 and <= 1.32_
+    - **NEW** `UIImageKnob` now supports another format for textured PBR knobs. The legacy format continues to exist for now, but the newer one
+      should allow easier authoring and more efficient draw, for nicer knobs. See `imageknob.d` for details.
+
 - Dplug v13.6 (26th May 2023) _Supported LDC >= 1.28 and <= 1.32_
     - **NEW** `dplug-build` now supports both `dub.json` and `dub.sdl` recipe files for your plug-in projects.
 
