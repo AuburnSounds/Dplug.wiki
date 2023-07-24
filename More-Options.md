@@ -25,3 +25,14 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   }
   ```
   This JSON file can be open in [https://ui.perfetto.dev/](https://ui.perfetto.dev/) or `chrome://tracing/` to explore visually the UI CPU consumption.
+
+
+
+## `version(Dplug_MouseWheelOutsideWindow)`
+
+- **Goal:** (Windows only) Hook the mouse callback so that you can **use mouse wheel while dragging outside of the plugin window boundaries**. This is most useful for eg. EQ plugins where you would want to use mouse wheel while dragging a point out of the plugin window.  
+  This option is Windows-only, it is ignored on Linux and macOS, where such a thing always works.
+  Dragging + mouse wheel inside the plugin window doesn't need that option.
+
+- **Usage:** 
+  In your `dub.json` add `"Dplug_MouseWheelOutsideWindow"` to the list of version identifiers.
