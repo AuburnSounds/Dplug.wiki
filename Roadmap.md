@@ -21,8 +21,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 - [ ] work towards `AudioProcessor` (it will become `dplug:host` main abstraction too)
   * that needs working `AudioBuffer`
 - [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
-- [ ] putting whatever you want in a chunk (key/value state?)
-- [ ] chunk upgrade, could this work?
+- [x] putting whatever you want in a chunk (key/value state?) => https://github.com/AuburnSounds/Dplug/issues/352
 - [x] ~~QOIX support~~
 
 
