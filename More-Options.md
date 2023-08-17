@@ -1,5 +1,6 @@
 The Dplug Options in this page are **not** breaking, and **not intended for introducing breaking changes**.  
 They basically change the behaviour of Dplug, are not transitional, and are often used as an aid in development.
+The `Dplug_xxx` options are part of the API and will not be removed.
 
 They are implemented as `version` identifiers, like the other Dplug Options.
 
