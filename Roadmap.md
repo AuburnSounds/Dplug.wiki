@@ -14,7 +14,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 
 ## Critical features
 - [ ] VST3 MIDI CC
-- [ ] Finish futureBinState in LV2 (and for VSTHost/Orion in VST2)
+- [ ] Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)
 
 ## Future features (Low priority, but important)
 - [ ] DPI support macOS
@@ -23,6 +23,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 - [ ] is it possible to create a preset browser inside a plugin? yes, but not easy
 - [x] putting whatever you want in a chunk (key/value state?) => https://github.com/AuburnSounds/Dplug/issues/352
 - [x] ~~QOIX support~~
+- [x] Enhanced PBR rotating knobs (UIImageKnob)
 
 
 # 2022
