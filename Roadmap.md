@@ -46,3 +46,16 @@ _Retrospective: We didn't finish all items at all, but the early year had very s
 ## Future features (Low priority, but important)
 - [x] ~~separate image library from Dplug => `gamut`~~
 
+
+
+**Long-term strategy**
+Dplug would need:
+- a WebASM compatible runtime
+- a good color abstraction
+- a good font abstraction
+- a good audio buffers abstraction 
+- a good abstraction for VFS
+- a good abstraction for I/O
+- a fixed Vec (memory usage)
+- a good abstraction for an audio processor
+
