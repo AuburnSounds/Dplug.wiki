@@ -8,8 +8,10 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Audacity (some problems on macOS)
 - Avid Protools 11, 12, 2018, 2022
 - Bitwig Studio 1, 3
+- Cakewalk
 - Carla 1.9.7
 - Cockos REAPER 4, 5, 6
+- GigPerformer
 - Image-Line FL Studio 12, 20
 - MOTU Digital Performer 9.5
 - Magix Music Maker 27
@@ -22,7 +24,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Sony ACID Pro 7.0e
 - SoundBridge 1.07
 - Steinberg Cubase 8, 9, 9.5, 10, 11, 12
-- Studio One 3, 4, 5
+- Studio One 3, 4, 5, 6
 - Synapse Audio Orion 8.6
 - Sensomusic Usine HollyHock 3+
 - Vienna Ensemble Pro 6+
