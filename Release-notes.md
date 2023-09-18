@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v13.7 (21th June 2023) _Supported LDC >= 1.28 and <= 1.34_
+- Dplug v13.7 (21th June 2023) _Supported LDC >= 1.28 and <= 1.34_ **(Use <= 1.31, see #797)**
     - **NEW** `UIImageKnob` now supports another format for textured PBR knobs. The legacy format continues to exist for now, but the newer one
       should allow easier authoring and more efficient draw, for nicer knobs. See `imageknob.d` for details.
 
