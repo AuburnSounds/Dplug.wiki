@@ -1,6 +1,11 @@
 ### Release notes
 
-- Dplug v13.7 (21th June 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid #801**
+- Dplug v13.8 (23th Oct 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid #801**
+    - **NEW** `notarytool`-based notarization that replaces the legacy deprecated notarization with `altool`.
+      The old notarization method is still available with a new `dplug-build --legacy-notarization` flag, but this method will be deprecated on 1st Nov 2023 by Apple.
+      Please update your `dplug-build` to use the newer method.
+
+- Dplug v13.7 (21th June 2023) _Supported LDC >= 1.28 and <= 1.34_
     - **NEW** `UIImageKnob` now supports another format for textured PBR knobs. The legacy format continues to exist for now, but the newer one
       should allow easier authoring and more efficient draw, for nicer knobs. See `imageknob.d` for details.
 
