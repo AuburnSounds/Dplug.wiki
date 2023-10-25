@@ -21,6 +21,7 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Have you checked reported latency with the `latency-check` tool?
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 - [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
+- [ ] (for an effect plug-in) Does your plugin support 1-1 or 1-2? Else Logic users may have trouble finding it to instantiate.
 - [ ] (for a new plug-in) Are you using all the newest `futureXXX` Options? This will help maintenance later. (See [Options](Options))
 
 ## Performance
