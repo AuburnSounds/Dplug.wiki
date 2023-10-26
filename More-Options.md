@@ -4,7 +4,12 @@ The `Dplug_xxx` options are part of the API and will not be removed.
 
 They are implemented as `version` identifiers, like the other Dplug Options.
 
+## `version(Dplug_NoMouseCursor)`
 
+- **Goal:** Ignore everything regarding mouse cursors and keep them untouched.
+- **Usage:** 
+  In your `dub.json` add `"Dplug_NoMouseCursor"` to the list of version identifiers.
+  Now, it's as if Dplug plug-ins don't touch mouse cursors at all, like before the feature was implemented.
 
 ## `version(Dplug_ProfileUI)`
 
