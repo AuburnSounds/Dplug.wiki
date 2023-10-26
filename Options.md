@@ -92,7 +92,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 ## `MouseCursor`
 
-**Name:** `futureMouseCursor` or `legacyMouseCursor`
+**Name:** `futureMouseCursor` or `legacyMouseCursor` (**NEW** [`Dplug_NoMouseCursor`](https://github.com/AuburnSounds/Dplug/wiki/More-Options#versiondplug_nomousecursor) is an alias for `legacyMouseCursor`)
 
 **Goal:** With the new mouse cursors, windowing will poll the mouse cursor required by graphics and will change it using OS calls. Previously, there were no mouse cursor change which is worse for the UX.
 
