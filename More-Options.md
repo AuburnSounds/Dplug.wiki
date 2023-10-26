@@ -9,7 +9,7 @@ They are implemented as `version` identifiers, like the other Dplug Options.
 - **Goal:** Ignore everything regarding mouse cursors and keep them untouched.
 - **Usage:** 
   In your `dub.json` add `"Dplug_NoMouseCursor"` to the list of version identifiers.
-  Now, it's as if Dplug plug-ins don't touch mouse cursors at all, like before the feature was implemented.
+  Mouse cursor won't be touched at all.
 
 ## `version(Dplug_ProfileUI)`
 
