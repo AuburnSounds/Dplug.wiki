@@ -1,5 +1,14 @@
 ### Release notes
 
+- Dplug v14.0 (**WIP** ??? Oct 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid #801**
+    - **BREAKING** `dplug:host` API had to change to be `nothrow @nogc` like the rest of Dplug. See [this commit](https://github.com/AuburnSounds/Dplug/commit/b29b788f3084a1808545c1516f36e19591e596ce) for details.  
+      Only `dplug:host` users are affected.
+    - **BREAKING** All deprecated things removed, such as rare draw functions, smoothers, StackAllocator...
+
+
+***
+
+
 - Dplug v13.8 (23th Oct 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid #801**
     - **NEW** `notarytool`-based notarization that replaces the legacy deprecated notarization with `altool`.
       The old notarization method is still available with a new `dplug-build --legacy-notarization` flag, but this method will be deprecated on 1st Nov 2023 by Apple.
