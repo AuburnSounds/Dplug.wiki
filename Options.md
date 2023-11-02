@@ -28,6 +28,26 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
 
+## `BinState`
+
+**Name:** `futureBinState` or `legacyBinState`
+
+**Goal:** Allows a plug-in to have an internal state, saved and restored by the host, beyond having `Parameter`. This is meant for sound samples, savetables, file paths, or arbitrary data in general. If `BinState` is used, the plugin must implement two new callbacks:
+  * `saveState`
+  * `restoreState`
+that respectibelt emit or parse an extra chunk of arbitrary state data.
+
+**Introduced in:** Dplug v14
+
+**Made default in:** Not default yet.
+
+**What is breaking?**:
+  Plug-in with and without `BinState` are supposed to be incompatible.
+  Normally going with `BinState` should not break sessions made with a plugin without `BinState`, but this hasn't been tested very much. Once you begin to save extra chunks of data, you can't opt out of `BinState`.
+
+**Take-away**: Read the documentation of `Client.saveState` and `Client.loadState` and be mdinful of concurrency.
+
+
 ## `MouseDrag`
 
 **Name:** `futureMouseDrag` or `legacyMouseDrag`
