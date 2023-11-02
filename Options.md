@@ -35,7 +35,8 @@ These options will be the default in the future. You can define the `futureXXX` 
 **Goal:** Allows a plug-in to have an internal state, saved and restored by the host, beyond having `Parameter`. This is meant for sound samples, savetables, file paths, or arbitrary data in general. If `BinState` is used, the plugin must implement two new callbacks:
   * `saveState`
   * `restoreState`
-that respectibelt emit or parse an extra chunk of arbitrary state data.
+
+Those two callbacks respectively emit or parse an extra chunk of arbitrary binary state. This binary state must be plain old data, portable (defined endianness), and not contain pointers.
 
 **Introduced in:** Dplug v14
 
