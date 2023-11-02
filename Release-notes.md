@@ -1,6 +1,7 @@
 ### Release notes
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
+    - **NEW** Option `futureBinState` has been introduced. It allows saving arbitrary state in sessions, with a lot of caveats. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#binstate) for details.
     - **BREAKING** `dplug:host` API had to change to be `nothrow @nogc` like the rest of Dplug. See [this commit](https://github.com/AuburnSounds/Dplug/commit/b29b788f3084a1808545c1516f36e19591e596ce) for details.  
       Only `dplug:host` users are affected.
     - **BREAKING** Parsing or emitting bytes with `dplug.core.binrange` is now done with error codes rather than throwing exceptions. Dplug is now free of exceptions (except in `tools/`).
