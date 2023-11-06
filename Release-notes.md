@@ -12,7 +12,7 @@
         - Runtime Sections has been removed, it never really worked anyway.
         - `dplug.core.stackallocator` has been removed, it wasn't used anywhere.
 
-_Tools aside, the main Dplug libraries are now devoid of exceptions (no more `throw mallocNew!Exception`), and are now fully `nothrow @nogc`._
+_Tools aside, the main Dplug libraries are now devoid of exceptions (no more `throw mallocNew!Exception`), and are now fully `nothrow @nogc`. For the sake of an eventual portability issue, you are encourage not to throw exceptions yourself._
 
 
 ***
