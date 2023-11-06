@@ -221,6 +221,13 @@ https://forum.dlang.org/group/learn
  * _(for LDC 1.24 only)_ You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
 
 
+### "What can I put in `plugin.json`?"
+
+- It is possible to start a project without a `plugin.json` and work from there using `dplug-build` errors.
+- Most people copy/paste from an example and work from there.
+
+See `plugin.json` schema [here](https://github.com/AuburnSounds/Dplug/blob/master/plugin-schema.json) for all allowed keys.
+
 ### "I don't manage to build with LDC" (Windows)
 
 Use any of the following methods:
