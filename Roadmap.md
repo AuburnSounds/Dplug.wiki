@@ -14,7 +14,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 
 ## Critical features
 - [ ] VST3 MIDI CC
-- ~~[x] Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~
+- [x] ~~Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~
 
 ## Future features (Low priority, but important)
 - [ ] DPI support macOS
