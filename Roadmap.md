@@ -13,8 +13,8 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 - [ ] Live + resize + macOS crash (#754)
 
 ## Critical features
-- [ ] VST3 MIDI CC
-- [x] ~~Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~
+- [x] ~~VST3 MIDI CC~~ v14.0.3
+- [x] ~~Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~ v14.0.2
 
 ## Future features (Low priority, but important)
 - [ ] DPI support macOS
