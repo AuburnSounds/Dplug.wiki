@@ -1,6 +1,7 @@
 ### Release notes
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
+    - **NEW** Updated notarization method to use `notarytool`
     - **NEW** Option `futureVST3MIDICC` has been introduced. This allows proper support of MIDI CC, Channel Pressure and Pitch Bend messages in VST3. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#vst3midicc) for details.
     - **NEW** Option `futureBinState` has been introduced. It allows saving arbitrary state in sessions, with a lot of caveats. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#binstate) for details.
     - **NEW** Vec!T allocation scheme smarter, more like `std::vector`. New methods `.capacity` and `.shrinkToFit` for `Vec!T`.
