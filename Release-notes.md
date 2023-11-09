@@ -1,8 +1,8 @@
 ### Release notes
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
-    - **NEW** Option `futureVST3MIDICC` has been introduced. This allows proper support of MIDI CC, Channel Pressure and Pitch Bend messages in VST3.
-    - **NEW** Option `futureBinState` has been introduced. It allows saving arbitrary state in sessions, with a lot of caveats. Read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#binstate) for details.
+    - **NEW** Option `futureVST3MIDICC` has been introduced. This allows proper support of MIDI CC, Channel Pressure and Pitch Bend messages in VST3. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#vst3midicc) for details.
+    - **NEW** Option `futureBinState` has been introduced. It allows saving arbitrary state in sessions, with a lot of caveats. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#binstate) for details.
     - **NEW** Vec!T allocation scheme smarter, more like `std::vector`. New methods `.capacity` and `.shrinkToFit` for `Vec!T`.
     - **BREAKING** `dplug:host` API had to change to be `nothrow @nogc` like the rest of Dplug. See [this commit](https://github.com/AuburnSounds/Dplug/commit/b29b788f3084a1808545c1516f36e19591e596ce) for details.  
       Only `dplug:host` users are affected.
