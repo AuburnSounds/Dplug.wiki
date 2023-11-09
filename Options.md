@@ -32,7 +32,7 @@ These options will be the default in the future. You can define the `futureXXX` 
 
 **Name:** `futureVST3MIDICC` or `legacyVST3MIDICC`
 
-**Goal:** Allow MIDI Pitch Bend, Channel Pressure, and Control Change in VST3 plugins that can receive MIDI.
+**Goal:** Allow MIDI Pitch Bend, Channel Pressure, and Control Change in VST3 plugins that can receive MIDI, which is essential for synths.
 
 **Introduced in:** Dplug v14
 
