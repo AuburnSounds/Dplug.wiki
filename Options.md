@@ -38,8 +38,9 @@ These options will be the default in the future. You can define the `futureXXX` 
 
 **Made default in:** Not default yet.
 
-**What is breaking?**:
+**What is breaking?**
   Plug-in will expose 2080 fake parameters to the host, in order to support VST3 MIDI CC in the traditional way.
+  Yes, this is how everyone is doing it.  
   Adding parameters like that is a bit risky, also is changing the number of MIDI input channels from 1 to 16.
   So this is considered **BREAKING** for user sessions, for lack of extensive testing.
 
@@ -60,7 +61,7 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
 
 **Made default in:** Not default yet.
 
-**What is breaking?**:
+**What is breaking?**
   Plug-in with and without `BinState` are supposed to be incompatible.
   Normally going with `BinState` should not break sessions made with a plugin without `BinState`, but this hasn't been tested very much. Once you begin to save extra chunks of data, you can't opt out of `BinState`.
 
@@ -77,7 +78,7 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
 
 **Made default in:** Not default yet.
 
-**What is breaking?**:
+**What is breaking?**
   
   A few oddities are fixed at once:
   - During a mouse drag operation, the `isDragged` widget receives `onMouseDrag` but not `onMouseMove` (previously: it would receive both).
@@ -108,7 +109,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 **Made default in:** Dplug v13
 
-**What is breaking?**: 
+**What is breaking?**
    * **User sessions will break for the VST 2.4 format.** This is VERY disrupting for the user, and you should not attempt to use chunks without providing an incompatible MAJOR version of your product.
    * **WARNING** When this option is enabled, and if you use host presets, you will need a `presetbank` tool built with Dplug v12.7.1 or superior.
 
@@ -124,7 +125,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 **Made default in:** Dplug v13
 
-**What is breaking?**: 
+**What is breaking?**
    * The new Z-order behaviour give preference to later widgets, reversing the scan order of children. It could break plugins unknowingly reliant on this bug.   
      **Test your products by enabling the new behaviour, then check you can click on every widget correctly.** Else use `legacyZOrder` if you don't have time to test.
 
@@ -139,7 +140,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 **Made default in:** Dplug v10
 
-**What is breaking?**: 
+**What is breaking?** 
    * Mouse cursor is now changing, and this needs to be checked on existing products. In doubt, use `legacyMouseCursor`.
    * Widgets need to use the `UIElement.setCursorWhenDragged(MouseCursor cursor)` and `UIElement.setCursorWhenMouseOver(MouseCursor cursor)` to have the proper cursor set in operation. Check the implementation of `dplug.gui.context.UIContext.getCurrentMouseCursor()` to see the selection algorithm.
 
