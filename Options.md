@@ -44,7 +44,7 @@ These options will be the default in the future. You can define the `futureXXX` 
   Adding parameters like that is a bit risky, also is changing the number of MIDI input channels from 1 to 16.
   So this is considered **BREAKING** for user sessions, for lack of extensive testing.
 
-**Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enable is indifferent.
+**Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
 
 
 ## `BinState`
