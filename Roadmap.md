@@ -19,7 +19,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 ## Future features (Low priority, but important)
 - [ ] DPI support macOS
 - [ ] work towards `IOStream` (needed for AudioBuffer)
-- [x] putting whatever you want in a chunk (key/value state?) => https://github.com/AuburnSounds/Dplug/issues/352
+- [x] ~~putting whatever you want in a chunk~~ => https://github.com/AuburnSounds/Dplug/issues/352
 - [x] ~~QOIX support~~
 - [x] ~~Enhanced PBR rotating knobs (UIImageKnob)~~
 
