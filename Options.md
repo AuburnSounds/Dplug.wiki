@@ -155,7 +155,7 @@ Lack of chunks prevents saving arbitrary internal data in addition to parameters
 
 **Made default in:** Dplug v10
 
-**What is breaking?**: AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so **all existing automation will break**. Use `legacyAUHighResolutionParameters` if you have existing products and don't want an incompatible version right now.
+**What is breaking?** AU wont check if `kAudioUnitParameterFlag_IsHighResolution` flag changed, so **all existing automation will break**. Use `legacyAUHighResolutionParameters` if you have existing products and don't want an incompatible version right now.
 
 
 # Removed Dplug options
@@ -175,7 +175,7 @@ _These options are the default, and the possibility to go legacy has been remove
 
 **Choice removed in:** Dplug v13
 
-**What is breaking?**: The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
+**What is breaking?** The fix force to be more correct with partially overlapping widgets, that do not disambiguate yet with `contains` and/or zOrder. If you don't, widget that were expecting to get `isMouseOver` might not get it because some incorrect, possibly invisible widget is overlapping them. The fix is usually to override `contains` for the invisible widget that takes `isMouseOver` for itself wrongly. 
 
 **Take-away**: **Check your UIs** when upgrading to Dplug v9, or use `legacyMouseOver`.
 
@@ -192,7 +192,7 @@ _These options are the default, and the possibility to go legacy has been remove
 
 **Choice removed in:** Dplug v13
 
-**What is breaking?**: Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
+**What is breaking?** Very small visual change in PBR plug-ins, on specular highlights. Small change in luminosity of the specular pass too.
 
 
 ## `PBRNormals`
@@ -207,4 +207,4 @@ _These options are the default, and the possibility to go legacy has been remove
 
 **Choice removed in:** Dplug v12
 
-**What is breaking?**: Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed. Enable the use of rotating depth textures in PBR. This is also much slower if you have large PBR layer updates and the underlying surface isn't flat (Note: it is fast since v12).
+**What is breaking?** Small visual change in PBR plug-ins. Things will look a bit more schematic and detailed. Enable the use of rotating depth textures in PBR. This is also much slower if you have large PBR layer updates and the underlying surface isn't flat (Note: it is fast since v12).
