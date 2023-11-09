@@ -27,5 +27,6 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Studio One 3, 4, 5, 6
 - Synapse Audio Orion 8.6
 - Sensomusic Usine HollyHock 3+
+- Universal Audio LUNA 11.0
 - Vienna Ensemble Pro 6+
 - Waveform 11
