@@ -27,7 +27,6 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
-
 ## `BinState`
 
 **Name:** `futureBinState` or `legacyBinState`
@@ -47,6 +46,26 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
   Normally going with `BinState` should not break sessions made with a plugin without `BinState`, but this hasn't been tested very much. Once you begin to save extra chunks of data, you can't opt out of `BinState`.
 
 **Take-away**: Read the documentation of `Client.saveState` and `Client.loadState` in [`client.d`](https://github.com/AuburnSounds/Dplug/blob/master/client/dplug/client/client.d) and be wary of concurrency. This is a treacherous API right now.
+
+
+
+
+## `VST3MIDICC`
+
+**Name:** `futureVST3MIDICC` or `legacyVST3MIDICC`
+
+**Goal:** Allow MIDI Pitch Bend, Channel Pressure, and Control Change in VST3 plugins that can receive MIDI.
+
+**Introduced in:** Dplug v14
+
+**Made default in:** Not default yet.
+
+**What is breaking?**:
+  Plug-in will expose 2080 fake parameters to the host, in order to support VST3 MIDI CC in the traditional way.
+  Adding parameters like that is a bit risky, also is changing the number of MIDI input channels from 1 to 16.
+  So this is considered **BREAKING** for user sessions, for lack of extensive testing.
+
+**Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enable is indifferent.
 
 
 ## `MouseDrag`
