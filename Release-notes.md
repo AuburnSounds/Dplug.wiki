@@ -7,7 +7,7 @@
     - **NEW** Vec!T allocation scheme smarter, more like `std::vector`. New methods `.capacity` and `.shrinkToFit` for `Vec!T`.
     - **BREAKING** `dplug:host` API had to change to be `nothrow @nogc` like the rest of Dplug. See [this commit](https://github.com/AuburnSounds/Dplug/commit/b29b788f3084a1808545c1516f36e19591e596ce) for details.  
       Only `dplug:host` users are affected.
-    - **BREAKING** Parsing or emitting bytes with `dplug.core.binrange` is now done with error codes rather than throwing exceptions. Dplug is now free of exceptions (except in `tools/`). This might make your code not compiler, but doesn't break code silently.
+    - **BREAKING** Parsing or emitting bytes with `dplug.core.binrange` is now done with error codes rather than throwing exceptions. Dplug is now free of exceptions (except in `tools/`). Ancient signatures will fail to compile, but won't silently fail.
     - **BREAKING** All deprecated things removed, such as:
         - Rare `dplug.graphics.draw` functions have been removed.
         - `dplug.dsp.smooth` has been removed.
