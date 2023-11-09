@@ -54,6 +54,6 @@ Dplug would need:
 - a good audio buffers abstraction 
 - a good abstraction for VFS
 - a good abstraction for I/O
-- a fixed Vec (memory usage)
+- ~~a fixed Vec (memory usage)~~
 - a good abstraction for an audio processor
 
