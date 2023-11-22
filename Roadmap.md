@@ -11,6 +11,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2
 - [ ] Live + resize + macOS crash (#754)
+- [ ] DPI support in Windows NSIS installer
 
 ## Critical features
 - [x] ~~VST3 MIDI CC~~ v14.0.3
