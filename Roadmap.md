@@ -15,11 +15,12 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 ## Critical features
 - [x] ~~VST3 MIDI CC~~ v14.0.3
 - [x] ~~Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~ v14.0.2
+- [ ] Issue #687, rsrc
 
 ## Future features (Low priority, but important)
 - [x] ~~FL Studio format support~~ v14.1.1
 - [ ] DPI support macOS
-- [ ] work towards `IOStream` (needed for AudioBuffer)
+- [x] ~~work towards `IOStream` (needed for AudioBuffer)~~ => no time for this
 - [x] ~~putting whatever you want in a chunk~~ => https://github.com/AuburnSounds/Dplug/issues/352
 - [x] ~~QOIX support~~
 - [x] ~~Enhanced PBR rotating knobs (UIImageKnob)~~
