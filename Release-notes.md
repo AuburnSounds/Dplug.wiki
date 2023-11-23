@@ -7,6 +7,7 @@
       - NSIS installer can install and uninstall a plug-in inside FLStudio install directory.
       - See Distort and Clip It examples for how to use the `FLP` format.
       - Known Bugs: Can't get some input MIDI like Channel Bend.
+      - Some read: [FLP Implementation Notes](https://github.com/AuburnSounds/Dplug/wiki/FLP-Implementation-Notes).
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
     - **NEW** Updated notarization method to use `notarytool`.
