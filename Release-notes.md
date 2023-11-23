@@ -5,8 +5,11 @@
       - **Licence situation currently unknown, do not use yet.**   
       - Currently a x86_64-only, Windows-only format.  
       - NSIS installer can install and uninstall a plug-in inside FLStudio install directory.
-      - See Distort and Clip It examples for how to use the `FLP` format.
-      - Known Bugs: Can't get some input MIDI like Channel Bend.
+      - See Distort and Clip It examples for how to use the `FLP` format.  
+        In short:
+        1. Add `"dplug:flp"` in your `"dependencies"` in `dub.json`
+        2. Add a new configuration whose name begin with `"FLP"` with the version identifier `"FLP"`
+        3. Update your dplug-build to the latest, use `dplug-build -c <confname>` to build a FLP bundle.
       - Some read: [FLP Implementation Notes](https://github.com/AuburnSounds/Dplug/wiki/FLP-Implementation-Notes).
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
