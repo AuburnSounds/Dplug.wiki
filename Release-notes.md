@@ -11,6 +11,7 @@
         2. Add a new configuration whose name begin with `"FLP"` with the version identifier `"FLP"`
         3. Update your dplug-build to the latest, use `dplug-build -c <confname>` to build a FLP bundle.
       - Some read: [FLP Implementation Notes](https://github.com/AuburnSounds/Dplug/wiki/FLP-Implementation-Notes).
+   - **NEW** `canvas.fillRule(FillRule.evenOdd);` and `canvas.fillRule(FillRule.nonZero);` (default).
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
     - **NEW** Updated notarization method to use `notarytool`.
