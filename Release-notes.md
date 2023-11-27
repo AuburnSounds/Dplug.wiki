@@ -12,7 +12,7 @@
         3. Update your dplug-build to the latest, use `dplug-build -c <confname>` to build a FLP bundle.
       - Some read: [FLP Implementation Notes](https://github.com/AuburnSounds/Dplug/wiki/FLP-Implementation-Notes).
    - **NEW** `canvas.fillRule(FillRule.evenOdd);` and `canvas.fillRule(FillRule.nonZero);` (default).
-   - **NEW** `canvas.globalCompositeOperation = CompositeOperation.{sourceOver|add|subtract};`.  
+   - **NEW** `canvas.globalCompositeOperation = CompositeOperation.{sourceOver|add|subtract|lighter|lighten|darken};`.  
      Default blend mode is `sourceOver`, also the fastest and only option available before. Other blend modes won't skip holes in paths.
 
 - Dplug v14.0 (1st Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
