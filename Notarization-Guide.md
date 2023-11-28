@@ -22,14 +22,16 @@ Add 3 keys to your `plugin.json`.
 
   - `vendorAppleID` is your Apple ID identifier, used for notarization services:
   - `appSpecificPassword-altool` is the App Specific Password created with the method in Step 3, for `altool`.
-  - `appSpecificPassword-stapler` is the App Specific Password created with the method in Step 3, for `stapler`. The two passwords can eventually be the same if configured that way.
+  - _(deprecated)_ `appSpecificPassword-stapler` is the App Specific Password created with the method in Step 3, for `stapler`. The two passwords can eventually be the same if configured that way.
 
   **Example:**
   ```json
       "vendorAppleID": "my-contact@wittyaudio.com",
-      "appSpecificPassword-altool": "zegz-tyui-azpr-soln",
-      "appSpecificPassword-stapler": "zegz-tyui-azpr-soln",
+      "appSpecificPassword-altool": "zegz-tyui-azpr-soln"
   ```
+
+> **Alternatively,** you can use a single `"keychainProfile-osx"` key in you `plugin.json` that replaces the above 3 keys. This will use the `--keychain-profile` flag.
+
 
 **Step 4**
 
