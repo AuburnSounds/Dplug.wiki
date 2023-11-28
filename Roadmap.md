@@ -16,7 +16,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 ## Critical features
 - [x] ~~VST3 MIDI CC~~ v14.0.3
 - [x] ~~Finish futureBinState ("State Stage 1") in LV2 (and for VSTHost/Orion in VST2)~~ v14.0.2
-- [ ] Issue #687, rsrc
+- [x] ~~Issue #687, rsrc => was fixed on Apple side~~
 
 ## Future features (Low priority, but important)
 - [x] ~~FL Studio format support~~ v14.1.1
