@@ -43,7 +43,7 @@ Welcome to the Dplug Wiki!
 
 - [Making a Scriptable UI](Making-a-Scriptable-UI)
 
-- [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to make a Mac installer._
+- [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to an installer._
 
 - [Dplug Notarization Guide](Notarization-Guide) _If you want to notarize that Mac installer._
 
