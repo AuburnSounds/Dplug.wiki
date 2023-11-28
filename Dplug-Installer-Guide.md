@@ -41,7 +41,12 @@ The windows installer uses the following fields in `plugin.json`
 --- plugin.json ---
 "windowsInstallerHeaderBmp": "../path/to/header.bmp", 
 ```
-Optional 150x57 BMP image to use in the installer. **This image has to be saved with MSPaint else it won't be displayed.**
+Optional `150 x 57` pixels BMP image to use in the installer. That header image has special requirements. 🎉 
+   - Either exported with MSPaint as a `.bmp`
+   - Or exported as a 24-bit (or 8-bit indexed) `.bmp` with GIMP, **without colorspace information** (see Compatibility options). 
+   - Preferably in a "pixel art" style.  
+     In non-100% DPI, the header image will get resized with nearest-neighbour sampling by the installer.  
+     There is no known fix unfortunately.
 
 ## Choice A: Code-signing with a private .p12 key file (eg: Sectigo)
 
