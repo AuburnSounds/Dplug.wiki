@@ -35,7 +35,7 @@ These options will be the default in the future. You can define the `futureXXX` 
 
 **Goal:** Avoid incorrect "white halos" in PBR UIs, have prettier glowing Emissive with a more modern look that allows more hues.
 
-**Introduced in:** Dplug v14
+**Introduced in:** Dplug v14.1.6
 
 **Made default in:** Not default yet.
 
