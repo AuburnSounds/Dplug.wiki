@@ -27,23 +27,6 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
-## `VST3MIDICC`
-
-**Name:** `futureVST3MIDICC` or `legacyVST3MIDICC`
-
-**Goal:** Allow MIDI Pitch Bend, Channel Pressure, and Control Change in VST3 plugins that can receive MIDI, which is essential for synths.
-
-**Introduced in:** Dplug v14
-
-**Made default in:** Not default yet.
-
-**What is breaking?**
-  Plug-in will expose 2080 fake parameters to the host, in order to support VST3 MIDI CC in the traditional way.
-  Yes, this is how everyone is doing it.  
-  Adding parameters like that is a bit risky, also is changing the number of MIDI input channels from 1 to 16.
-  So this is considered **BREAKING** for user sessions, for lack of extensive testing.
-
-**Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
 
 
 ## `PBREmissive`
@@ -67,6 +50,26 @@ These options will be the default in the future. You can define the `futureXXX` 
 In particular:
  - the main issue is that your UI may be more saturated than it was, and look toyish.
  - the larger potential highlights might need a larger value for `setUpdateMargin`.
+
+
+
+## `VST3MIDICC`
+
+**Name:** `futureVST3MIDICC` or `legacyVST3MIDICC`
+
+**Goal:** Allow MIDI Pitch Bend, Channel Pressure, and Control Change in VST3 plugins that can receive MIDI, which is essential for synths.
+
+**Introduced in:** Dplug v14
+
+**Made default in:** Not default yet.
+
+**What is breaking?**
+  Plug-in will expose 2080 fake parameters to the host, in order to support VST3 MIDI CC in the traditional way.
+  Yes, this is how everyone is doing it.  
+  Adding parameters like that is a bit risky, also is changing the number of MIDI input channels from 1 to 16.
+  So this is considered **BREAKING** for user sessions, for lack of extensive testing.
+
+**Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
 
 
 ## `BinState`
