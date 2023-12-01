@@ -27,7 +27,6 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
-
 ## `VST3MIDICC`
 
 **Name:** `futureVST3MIDICC` or `legacyVST3MIDICC`
@@ -45,6 +44,29 @@ These options will be the default in the future. You can define the `futureXXX` 
   So this is considered **BREAKING** for user sessions, for lack of extensive testing.
 
 **Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
+
+
+## `PBREmissive`
+
+**Name:** `futurePBREmissive` or `legacyPBREmissive`
+
+**Goal:** Avoid incorrect "white halos" in PBR UIs, have prettier glowing Emissive with a more modern look that allows more hues.
+
+**Introduced in:** Dplug v14
+
+**Made default in:** Not default yet.
+
+**What is breaking?**
+  - **Linear Space Emissive:** The Emissive pass will use blue noise and linear RGB samples to draw prettier glowing things. This is an improvement in visual quality in all cases.  
+    However, highlights get more saturated than before.
+  - **Tone-mapping:** Final colors above 1.0f will use a simple luma-based tonemapping to extend the dynamic range, which gives the graphics a more relaxed feeling. This can be tuned. Colors under 1.0f don't get affected.
+  - Diffuse mipmap above level 0 will be in fake-linear RGB (actually: squared sRGB) which gives Emissive highlights a more correct and saturated look instead of washing the colors out. So, `Mipmap` contract has changed, but normally you aren't using `dplug.graphics.mipmap.Mipmap` yourself.
+  - **Nothing breaks if you're not using PBR (or Mipmaps).**
+
+**Take-away**: You can unlock superior PBR graphics that looks less dated, more relaxed, and more expressive. However, for existing UI it's not an automatic win and needs some kind of rework to avoid destroying a particular look.  
+In particular:
+ - the main issue is that your UI may be more saturated than it was, and look toyish.
+ - the larger potential highlights might need a larger value for `setUpdateMargin`.
 
 
 ## `BinState`
