@@ -15,8 +15,7 @@ _This page gathers all you need to know to properly support the widest array of 
    * Build with Xcode 12.2 to Xcode 14.
    * Use Dplug v14.2 or later to have the `--compiler-x86_64` flag. Else, build all with LDC 1.28/1.29.
    * Use Catalina to Sonoma as build platform.
-   * Use `intel-intrinsics` v1.11.16+ for better speed.
-   * Do not use more than SSE3 instructions.
+   * Do not enable AVX instructions or later instructions. Going above SSE3 is dangerous.
 
 
 ## Target requirements
