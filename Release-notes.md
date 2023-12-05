@@ -1,6 +1,8 @@
 ### Release notes
 
-- Dplug v14.1 (21th Nov 2023) _Supported LDC >= 1.28 and <= 1.34_ **1.28 strongly recommended to avoid Issue #801**
+- Dplug v14.1 (21th Nov 2023) _Supported LDC >= 1.28 and <= 1.34_
+    - **NEW** The [macOS Compatibility Advice](https://github.com/AuburnSounds/Dplug/wiki/macOS-Compatibility-Advice) page has been introduced. Following the recommendation there,
+      you can have optimal customer coverage.
     - **NEW** Option `futurePBREmissive` has been introduced. This allows better graphics in PBR. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#pbremissive) for details.
     - **NEW** Support for the FL Studio plug-in format (aka `FLP`).
       - **Licence situation currently unknown, do not use yet.**   
