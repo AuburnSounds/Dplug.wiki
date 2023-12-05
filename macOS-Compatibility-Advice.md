@@ -10,7 +10,7 @@ _This page gathers all you need to know to properly support the widest array of 
 
 ## Aggregated Advice for maximum coverage
 - **Currently recommended:** LDC 1.33 for `arm64` and LDC 1.28.0 or 1.29.1 for `x86_64`.
-   * Using the `dplug-build --compiler-x86_64`flag to use two different compilers.
+   * Using the `dplug-build --compiler-x86_64` flag to use two different compilers.
    * Build on Xcode 12.2 to Xcode 14.
 
 - **macOS 14 Sonoma**
