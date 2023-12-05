@@ -11,8 +11,8 @@ _This page gathers all you need to know to properly support the widest array of 
 ## Aggregated Advice for maximum coverage
 
 - **Currently recommended:** 
-   * LDC 1.28 to 1.35 Universal package for `arm64` 
-   * LDC 1.28/1.29 `x86_64` package or 1.29.1 for `x86_64`.
+   * LDC 1.28 to 1.35 for `arm64` 
+   * LDC 1.28/1.29 for `x86_64`.
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build on Xcode 12.2 to Xcode 14.
    * Use Dplug v14.2 or later.
