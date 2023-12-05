@@ -44,19 +44,23 @@ _These are the individual constraints per macOS version. The intersection of whi
   * **As a target:** Starting with Catalina, software should be notarized to avoid a warning.
   * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), and hence frequently recommended for compatibility.
 
-- **macOS 10.14 Mojave**
+- **macOS 10.14 Mojave** _September 24, 2018_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * **As a target:** Starting with Mojave, software should be codesigned to avoid a warning. 
   * **As a build platform:** Don't use anything <= 10.14 to release macOS software, else you can't have `arm64` support.
 
-- **macOS 10.13 Catalina**
+- **macOS 10.13 High Sierra** _September 25, 2017_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
 
-- **macOS 10.12 Catalina**
+- **macOS 10.12 Sierra** _September 20, 2016_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
 
-- **macOS 10.11 Catalina** (and below)
+- **macOS 10.11 El Capitan** _September 30, 2015_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * Unknown status, some customer report it works, others don't.
+
+- **macOS 10.10 Yosemite** _July 24, 2014_
+  * **As a target:** Unknown, this is forgotten knowledge.
+  * Unknown status.
 
 
