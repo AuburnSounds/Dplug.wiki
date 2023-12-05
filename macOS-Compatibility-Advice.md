@@ -1,5 +1,3 @@
-# macOS Compatibility Advice
-
 _This page gathers all you need to know to properly support the widest array of macOS customer setup._
 
 ## General Advice
