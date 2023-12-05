@@ -10,7 +10,7 @@ _This page gathers all you need to know to properly support the widest array of 
 
 - **Currently recommended:** _Last Update: 5th Dec 2023_ 
    * LDC 1.28 to 1.35 for `arm64` for macOS 12.0+ support.
-   * LDC 1.28/1.29 for `x86_64` for macOS 10.15.
+   * LDC 1.28/1.29 for `x86_64` for macOS 10.15 or earlier.
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build with Xcode 12.2 to Xcode 14.
    * Use Dplug v14.2 or later to have the `--compiler-x86_64` flag. Else, build all with LDC 1.28/1.29.
@@ -39,23 +39,23 @@ _This page gathers all you need to know to properly support the widest array of 
 
 - **macOS 10.15 Catalina**  
   * **As a target:** Xcode <= 14.
-  * **As a target:** LDC >= 1.28.
+  * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * **As a target:** Starting with Catalina, software should be notarized to avoid a warning.
   * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), and hence frequently recommended for compatibility.
 
 - **macOS 10.14 Mojave**
-  * **As a target:** LDC >= 1.28.
+  * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * **As a target:** Starting with Mojave, software should be codesigned to avoid a warning. 
   * **As a build platform:** Don't use anything <= 10.14 to release macOS software, else you can't have `arm64` support.
 
 - **macOS 10.13 Catalina**
-  * **As a target:** LDC >= 1.28.
+  * **As a target:** LDC >= 1.28, LDC <= 1.29.
 
 - **macOS 10.12 Catalina**
-  * **As a target:** LDC >= 1.28.
+  * **As a target:** LDC >= 1.28, LDC <= 1.29.
 
 - **macOS 10.11 Catalina** (and below)
-  * **As a target:** LDC == 1.28 or LDC == 1.29.
+  * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * Unknown status, some customer report it works, others don't.
 
 
