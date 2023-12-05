@@ -3,7 +3,7 @@ _This page gathers all you need to know to properly support the widest array of 
 ## General Advice
 - DO Support both `x86_64` and `arm64` architecture. _You can use different `--compiler` and `--compiler-x86_64` for both._
 - DO support the Audio Unit format and Logic.
-- DO create a macOS `--installer` else you won't see macOS sales.
+- DO create a macOS `--installer`.
 - DON'T target macOS with DMD.
 
 ## Aggregated Advice for maximum coverage
