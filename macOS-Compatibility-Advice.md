@@ -20,6 +20,8 @@ _This page gathers all you need to know to properly support the widest array of 
 
 ## Target requirements
 
+_These are the individual constraints per macOS version. The intersection of which gives the above recommendations._
+
 - **macOS 14 Sonoma**
   * **As a target:** Xcode >= 12.2.
   * **As a target:** LDC >= 1.28.
