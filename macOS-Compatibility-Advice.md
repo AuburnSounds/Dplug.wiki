@@ -9,12 +9,14 @@ _This page gathers all you need to know to properly support the widest array of 
 ## Aggregated Advice for maximum coverage
 
 - **Currently recommended:** _Last Update: 5th Dec 2023_ 
-   * LDC 1.28 to 1.35 for `arm64`.
-   * LDC 1.28/1.29 for `x86_64`.
+   * LDC 1.28 to 1.35 for `arm64` for macOS 12.0+ support.
+   * LDC 1.28/1.29 for `x86_64` for macOS 10.15.
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build with Xcode 12.2 to Xcode 14.
    * Use Dplug v14.2 or later to have the `--compiler-x86_64` flag. Else, build all with LDC 1.28/1.29.
    * Use Catalina to Sonoma as build platform.
+   * Use `intel-intrinsics` v1.11.16+ for better speed.
+   * Do not use more than SSE3 instructions.
 
 
 ## Target requirements
