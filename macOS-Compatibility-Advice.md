@@ -16,39 +16,44 @@ _This page gathers all you need to know to properly support the widest array of 
    * Use Dplug v14.2 or later to have the `--compiler-x86_64` flag. Else, build all with LDC 1.28/1.29.
    * Use Catalina to Sonoma as build platform.
 
+
+## Target requirements
+
 - **macOS 14 Sonoma**
-  * Can't be targeted before Xcode 12.2.
-  * Can't be targeted before LDC 1.28.
-  * Software should be notarized to avoid a warning.
+  * **As a target:** Xcode >= 12.2.
+  * **As a target:** LDC >= 1.28.
 
 - **macOS 13 Ventura**
-  * Can't be targeted before Xcode 12.2.
-  * Can't be targeted before LDC 1.28.
-  * Software should be notarized to avoid a warning.
+  * **As a target:** Xcode >= 12.2.
+  * **As a target:** LDC >= 1.28.
 
 - **macOS 12 Monterey**
-  * Can't be targeted before Xcode 12.2.
-  * Software should be notarized to avoid a warning.
+  * **As a target:** Xcode >= 12.2.
+  * **As a target:** LDC >= 1.28.
 
 - **macOS 11 Big Sur**
-  * Can't be targeted before Xcode 12.2.
-  * Software should be notarized to avoid a warning.
+  * **As a target:** Xcode >= 12.2.
+  * **As a target:** LDC >= 1.28.
 
 - **macOS 10.15 Catalina**  
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35.
-  * Software should be notarized to avoid a warning.
-  * **As a build platform:** Lowest macOS that can target `arm64` (can run XCode 12).
+  * **As a target:** Xcode <= 14.
+  * **As a target:** LDC >= 1.28.
+  * **As a target:** Starting with Catalina, software should be notarized to avoid a warning.
+  * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), and hence frequently recommended for compatibility.
 
-- **macOS 10.14 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35.
-  * Starting with Catalina, software should be codesigned to avoid a warning. 
+- **macOS 10.14 Mojave**
+  * **As a target:** LDC >= 1.28.
+  * **As a target:** Starting with Mojave, software should be codesigned to avoid a warning. 
+  * **As a build platform:** Don't use anything <= 10.14 to release macOS software, else you can't have `arm64` support.
 
 - **macOS 10.13 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35.
+  * **As a target:** LDC >= 1.28.
 
 - **macOS 10.12 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35.
+  * **As a target:** LDC >= 1.28.
 
-- **macOS 10.11 Catalina**
-  * Target `x86_64` arch with LDC 1.28 or LDC 1.29.
+- **macOS 10.11 Catalina** (and below)
+  * **As a target:** LDC == 1.28 or LDC == 1.29.
   * Unknown status, some customer report it works, others don't.
+
+
