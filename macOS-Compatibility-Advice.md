@@ -2,16 +2,20 @@
 
 _This page gathers all you need to know to properly support the widest array of macOS customer setup._
 
-## General
+## General Advice
 - DO Support both `x86_64` and `arm64` architecture. _You can use different --compiler for both._
 - DO support the Audio Unit format and Logic.
 - DO create a macOS `--installer` else you won't see macOS sales.
 - DON'T target macOS with DMD.
 
 ## Aggregated Advice for maximum coverage
-- **Currently recommended:** LDC 1.33 for `arm64` and LDC 1.28.0 or 1.29.1 for `x86_64`.
-   * Using the `dplug-build --compiler-x86_64` flag to use two different compilers.
+
+- **Currently recommended:** 
+   * LDC 1.28 to 1.35 Universal package for `arm64` 
+   * LDC 1.28/1.29 `x86_64` package or 1.29.1 for `x86_64`.
+   * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build on Xcode 12.2 to Xcode 14.
+   * Use Dplug v14.2 or later.
 
 - **macOS 14 Sonoma**
   * Can't be targeted before Xcode 12.2.
@@ -25,7 +29,6 @@ _This page gathers all you need to know to properly support the widest array of 
 
 - **macOS 12 Monterey**
   * Can't be targeted before Xcode 12.2.
-  * no particular constraint.
   * Software should be notarized to avoid a warning.
 
 - **macOS 11 Big Sur**
@@ -33,18 +36,18 @@ _This page gathers all you need to know to properly support the widest array of 
   * Software should be notarized to avoid a warning.
 
 - **macOS 10.15 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35 _(untested after)_
+  * Target `x86_64` arch with LDC 1.28 to LDC 1.29"'"'
   * Software should be notarized to avoid a warning.
 
 - **macOS 10.14 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35 _(untested after)_
+  * Target `x86_64` arch with LDC 1.28 to LDC 1.29
   * Starting with Catalina, software should be codesigned to avoid a warning. 
 
 - **macOS 10.13 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35 _(untested after)_
+  * Target `x86_64` arch with LDC 1.28 to LDC 1.29
 
 - **macOS 10.12 Catalina**
-  * Target `x86_64` arch with LDC 1.28 to LDC 1.35 _(untested after)_
+  * Target `x86_64` arch with LDC 1.28 to LDC 1.29
 
 - **macOS 10.11 Catalina**
   * Target `x86_64` arch with LDC 1.28 or LDC 1.29. 
