@@ -46,17 +46,21 @@ _These are the individual constraints per macOS version. The intersection of whi
 
 - **macOS 10.14 Mojave** _(released September 24, 2018)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
+  * **As a target:** Xcode <= 14.
   * **As a target:** Starting with Mojave, software should be codesigned to avoid a warning. 
   * **As a build platform:** Don't use anything <= 10.14 to release macOS software, else you can't have `arm64` support.
 
 - **macOS 10.13 High Sierra** _(released September 25, 2017)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
+  * **As a target:** Xcode <= 14.
 
 - **macOS 10.12 Sierra** _(released September 20, 2016)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
+  * **As a target:** Xcode <= 14.
 
 - **macOS 10.11 El Capitan** _(released September 30, 2015)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
+  * Unknown Xcode requirement.
   * Unknown status, some customer report it works, others don't.
 
 - **macOS 10.10 Yosemite** _(released July 24, 2014)_
