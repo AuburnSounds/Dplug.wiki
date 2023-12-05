@@ -20,7 +20,7 @@ _This page gathers all you need to know to properly support the widest array of 
 
 ## Target requirements
 
-_These are the individual constraints per macOS version. The intersection of which gives the above recommendations._
+_These are the individual constraints per macOS version. The intersection of which gives the above recommendations. This only lists the known constraints, and some of them were forgotten along the years._
 
 - **macOS 14 Sonoma** _(released 26 September 2023)_
   * **As a target:** Xcode >= 12.2.
