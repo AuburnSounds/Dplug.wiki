@@ -29,6 +29,8 @@ Welcome to the Dplug Wiki!
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
+- [macOS Compatibility Advice](https://github.com/AuburnSounds/Dplug/wiki/macOS-Compatibility-Advice)
+
 - [Debugging plug-ins](Debugging-plug-ins)
 
 - [Optimizing plug-ins](Optimizing-plug-ins)
