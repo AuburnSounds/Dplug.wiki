@@ -23,25 +23,25 @@ _This page gathers all you need to know to properly support the widest array of 
 _These are the individual constraints per macOS version. The intersection of which gives the above recommendations. This only lists the known constraints, and some of them were forgotten along the years._
 
 - **macOS 14 Sonoma** _(released 26 September 2023)_
-  * **As a target:** Xcode >= 12.2.
+  * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
 
 - **macOS 13 Ventura** _(released October 24, 2022)_
-  * **As a target:** Xcode >= 12.2.
+  * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
 
 - **macOS 12 Monterey** _(released October 25, 2021)_
-  * **As a target:** Xcode >= 12.2.
+  * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
 
 - **macOS 11 Big Sur** _(released November 12, 2020)_
-  * **As a target:** Xcode >= 12.2.
+  * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
 
 - **macOS 10.15 Catalina** _(released October 7, 2019)_
-  * **As a target:** Xcode <= 14.
+  * **As a target:** Xcode >= 13, Xcode <= 14.
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
-  * **As a target:** Starting with Catalina, software should be notarized to avoid a warning.
+  * **As a target:** Starting with Catalina, software should be notarized to avoid a warning. **Notarization with `notarytool` requires Xcode 13.0+ (Monterey).**
   * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), and hence frequently recommended for compatibility.
 
 - **macOS 10.14 Mojave** _(released September 24, 2018)_
