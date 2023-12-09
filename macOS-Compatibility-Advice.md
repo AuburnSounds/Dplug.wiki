@@ -33,6 +33,7 @@ _These are the individual constraints per macOS version. The intersection of whi
 - **macOS 12 Monterey** _(released October 25, 2021)_
   * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
+  * **As a build platform:** First OS that can run Xcode >= 13.
 
 - **macOS 11 Big Sur** _(released November 12, 2020)_
   * **As a target:** Xcode >= 13.
@@ -41,8 +42,8 @@ _These are the individual constraints per macOS version. The intersection of whi
 - **macOS 10.15 Catalina** _(released October 7, 2019)_
   * **As a target:** Xcode >= 13, Xcode <= 14.
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
-  * **As a target:** Starting with Catalina, software should be notarized to avoid a warning. **Notarization with `notarytool` requires Xcode 13.0+ (Monterey).**
-  * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), and hence frequently recommended for compatibility.
+  * **As a target:** Starting with Catalina, software should be notarized to avoid a warning. And since Nov 2023, **notarization with `notarytool` requires Xcode 13.0+ (Monterey).**
+  * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), but cannot notarize anymore other than copying the `notarytool` executable.
 
 - **macOS 10.14 Mojave** _(released September 24, 2018)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
