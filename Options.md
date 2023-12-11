@@ -50,6 +50,7 @@ These options will be the default in the future. You can define the `futureXXX` 
 In particular:
  - the main issue is that your UI may be more saturated than it was, and look toyish.
  - the larger potential highlights might need a larger value for `setUpdateMargin`.
+As such, it is heavily recommended to check the new look with a large display.
 
 
 
