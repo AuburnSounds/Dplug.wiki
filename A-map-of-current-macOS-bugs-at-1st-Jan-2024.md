@@ -27,8 +27,8 @@
 
 ### Issue #790
   - Link: https://github.com/AuburnSounds/Dplug/issues/790
-  - Confirmed: no. And not reproduced, either on 10.14 or 13.6.
-  - Behaviour: 
+  - Confirmed: no. And not reproduced, either on 10.14 or 13.6. So it's not really about macOS version.
+  - Behaviour: crashes, probably.
   - Seen on: 
     - **macOS** == 10.15 and a v12?
     - **daw =** Live 10
