@@ -1,13 +1,14 @@
-### Issue #741
+### Issue #741 (main one)
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes.
-  - Behaviour: crash on resize.
+  - Behaviour: crash on resize or instantiation.
   - Explanation: Related to CGImageCreate within a mouse handler.
   - Seen on:
     - **macOS** == 10.14 and most likely < 11.0
     - **daw =** Live 10 or 11 I think
     - **plugin =** Graillon 2.6 but not 2.7 (no CGImageCreate in 2.6)
     Probably DAW and format independent, some formats masks the issue.
+    Crash less likely to happen in VST2 than AU.
 
   - **Note:** easy way out would be to enable the older rendering if macOS 10.15 detected.
   However, the stack trace goes from mouse handler to resize, which is unclean.
@@ -23,3 +24,12 @@
     - **plugin =** Graillon 2.7
     Hypothesis is that it needs Intel macOS.
   - **Note:** a friend had crash on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
+
+### Issue #790
+  - Link: https://github.com/AuburnSounds/Dplug/issues/790
+  - Confirmed: no. And not reproduced, either on 10.14 or 13.6.
+  - Behaviour: 
+  - Seen on: 
+    - **macOS** == 10.15 and a v12?
+    - **daw =** Live 10
+    - **plugin =** probably Graillon 2.7
