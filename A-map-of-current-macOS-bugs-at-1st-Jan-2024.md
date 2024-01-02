@@ -69,4 +69,11 @@ There is one or two very polymorphic bug in Mac support.
     - **daw =** == Live 10.1.43
     - **plugin =** Graillon 2.7
 
-
+### Issue #761
+  - Link: https://github.com/AuburnSounds/Dplug/issues/761
+  - Confirmed: not tested.
+  - Behaviour: Crash on load, or later.
+  - Seen on:
+    - **macOS** == 10.14
+    - **daw =** == Studio One 6.0.2.91029
+    - **plugin =** Graillon 2.7 in VST3 or AU, but not in VST2
