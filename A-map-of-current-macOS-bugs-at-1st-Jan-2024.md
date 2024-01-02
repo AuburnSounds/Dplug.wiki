@@ -22,3 +22,4 @@
     - **daw =** Live 10
     - **plugin =** Graillon 2.7
     Hypothesis is that it needs Intel macOS.
+  - **Note:** a friend had crah on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
