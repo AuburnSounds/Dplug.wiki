@@ -1,4 +1,6 @@
-### Issue #741 (main one)
+There is one or two very polymorphic bug in Mac support.
+
+### Issue #741
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes.
   - Behaviour: crash on resize or instantiation.
