@@ -2,6 +2,7 @@ There is one or two very polymorphic bug in Mac support.
 
 ## Summary
 
+My gut feeling that there is one CoreGraphics issue in macOS, and it's increased in presence of other plugins using CoreGraphics.
 
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
