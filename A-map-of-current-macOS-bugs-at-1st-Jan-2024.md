@@ -33,3 +33,12 @@
     - **macOS** == 10.15 and a v12?
     - **daw =** Live 10
     - **plugin =** probably Graillon 2.7
+### Issue #774
+  - Link: https://github.com/AuburnSounds/Dplug/issues/774
+  - Confirmed: not tested. Customer say downgrade did fail, probably because you can't downgrade a macOS bundle...
+  - Behaviour: crash.
+  - Seen on:
+    - **macOS** == 10.15.7
+    - **daw =** Logic 10.6
+    - **plugin =** Graillon 2.7
+
