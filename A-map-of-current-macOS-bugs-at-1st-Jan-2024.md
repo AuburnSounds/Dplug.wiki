@@ -6,6 +6,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 
 - it's always Graillon, and anytime a user (successfully) downgrade to 2.6 from 2.7 it works
   * the main difference being that CoreGraphics is used in that case.
+- Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
 ### Issue #741 (Dec 7, 2022)
