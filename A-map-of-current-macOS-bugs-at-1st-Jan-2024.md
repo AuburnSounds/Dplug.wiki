@@ -22,7 +22,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 
   - **Note:** easy way out would be to enable the older rendering if macOS 10.15 detected.
   However, the stack trace goes from mouse handler to resize, which is unclean.
-  I'm not that sure if same bug as the others.
+  I'm not 100% sure if same bug as the others, but likely.
 
 
 ### Issue #761 (Mar 1, 2023)
