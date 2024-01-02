@@ -6,9 +6,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
-
-
-### Issue #741
+### Issue #741 (Dec 7, 2022)
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes.
   - Behaviour: crash on resize or instantiation.
@@ -22,8 +20,55 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 
   - **Note:** easy way out would be to enable the older rendering if macOS 10.15 detected.
   However, the stack trace goes from mouse handler to resize, which is unclean.
+  I'm not that sure if same bug as the others.
 
-### Issue #806
+
+### Issue #761 (Mar 1, 2023)
+  - Link: https://github.com/AuburnSounds/Dplug/issues/761
+  - Confirmed: not tested.
+  - Behaviour: Crash on load, or later.
+  - Seen on:
+    - **macOS** == 10.14
+    - **daw =** == Studio One 6.0.2.91029
+    - **plugin =** Graillon 2.7 in VST3 or AU, but not in VST2
+
+### Issue #769 (Apr 18, 2023)
+  - Link: https://github.com/AuburnSounds/Dplug/issues/769
+  - Confirmed: not tested.
+  - Behaviour: crash on load, or later.
+  - Seen on:
+    - **macOS** == 13.3.1
+    - **daw =** == Live 10.1.43
+    - **plugin =** Graillon 2.7
+
+### Issue #772 (Jun 14, 2023)
+  - Link: https://github.com/AuburnSounds/Dplug/issues/772
+  - Confirmed: not tested.
+  - Behaviour: crash.
+  - Seen on:
+    - **macOS** == 12.6.6
+    - **daw =** == Cubase 12 Pro
+    - **plugin =** Graillon 2.7
+
+### Issue #774 (Jun 19, 2023)
+  - Link: https://github.com/AuburnSounds/Dplug/issues/774
+  - Confirmed: not tested. Customer say downgrade did fail, probably because you can't downgrade a macOS bundle...
+  - Behaviour: crash.
+  - Seen on:
+    - **macOS** == 10.15.7
+    - **daw =** Logic 10.6
+    - **plugin =** Graillon 2.7
+
+### Issue #790 (Aug 28, 2023)
+  - Link: https://github.com/AuburnSounds/Dplug/issues/790
+  - Confirmed: no. And not reproduced, either on 10.14 or 13.6. So it's not really about macOS version.
+  - Behaviour: crashes, probably.
+  - Seen on: 
+    - **macOS** == 10.15 and a v12?
+    - **daw =** Live 10
+    - **plugin =** probably Graillon 2.7
+
+### Issue #806 (Oct 20, 2023)
   - Link: https://github.com/AuburnSounds/Dplug/issues/806
   - Confirmed: no.
   - Behaviour: crash on instance. 
@@ -34,47 +79,3 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
     - **plugin =** Graillon 2.7
     Hypothesis is that it needs Intel macOS.
   - **Note:** a friend had crash on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
-
-### Issue #790
-  - Link: https://github.com/AuburnSounds/Dplug/issues/790
-  - Confirmed: no. And not reproduced, either on 10.14 or 13.6. So it's not really about macOS version.
-  - Behaviour: crashes, probably.
-  - Seen on: 
-    - **macOS** == 10.15 and a v12?
-    - **daw =** Live 10
-    - **plugin =** probably Graillon 2.7
-### Issue #774
-  - Link: https://github.com/AuburnSounds/Dplug/issues/774
-  - Confirmed: not tested. Customer say downgrade did fail, probably because you can't downgrade a macOS bundle...
-  - Behaviour: crash.
-  - Seen on:
-    - **macOS** == 10.15.7
-    - **daw =** Logic 10.6
-    - **plugin =** Graillon 2.7
-
-### Issue #772
-  - Link: https://github.com/AuburnSounds/Dplug/issues/772
-  - Confirmed: not tested.
-  - Behaviour: crash.
-  - Seen on:
-    - **macOS** == 12.6.6
-    - **daw =** == Cubase 12 Pro
-    - **plugin =** Graillon 2.7
-
-### Issue #769
-  - Link: https://github.com/AuburnSounds/Dplug/issues/769
-  - Confirmed: not tested.
-  - Behaviour: crash on load, or later.
-  - Seen on:
-    - **macOS** == 13.3.1
-    - **daw =** == Live 10.1.43
-    - **plugin =** Graillon 2.7
-
-### Issue #761
-  - Link: https://github.com/AuburnSounds/Dplug/issues/761
-  - Confirmed: not tested.
-  - Behaviour: Crash on load, or later.
-  - Seen on:
-    - **macOS** == 10.14
-    - **daw =** == Studio One 6.0.2.91029
-    - **plugin =** Graillon 2.7 in VST3 or AU, but not in VST2
