@@ -53,4 +53,16 @@ There is one or two very polymorphic bug in Mac support.
     - **daw =** == Cubase 12 Pro
     - **plugin =** Graillon 2.7
 
+### Issue #769
+  - Link: https://github.com/AuburnSounds/Dplug/issues/769
+  - Confirmed: not tested.
+  - Behaviour: crash on load, or later.
+  - Seen on:
+    - **macOS** == 13.3.1
+    - **daw =** == Live 10.1.43
+    - **plugin =** Graillon 2.7
 
+
+
+Related link:
+- https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
