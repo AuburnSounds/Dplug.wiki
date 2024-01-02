@@ -4,6 +4,8 @@ There is one or two very polymorphic bug in Mac support.
 
 My gut feeling that there is one CoreGraphics issue in macOS, and it's increased in presence of other plugins using CoreGraphics.
 
+- it's always Graillon, and anytime a user (successfully) downgrade to 2.6 from 2.7 it works
+  * the main difference being that CoreGraphics is used in that case.
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
 ### Issue #741 (Dec 7, 2022)
