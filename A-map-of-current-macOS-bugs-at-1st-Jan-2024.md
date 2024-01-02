@@ -42,3 +42,13 @@
     - **daw =** Logic 10.6
     - **plugin =** Graillon 2.7
 
+### Issue #772
+  - Link: https://github.com/AuburnSounds/Dplug/issues/772
+  - Confirmed: not tested.
+  - Behaviour: crash.
+  - Seen on:
+    - **macOS** == 12.6.6
+    - **daw =** == Cubase 12 Pro
+    - **plugin =** Graillon 2.7
+
+
