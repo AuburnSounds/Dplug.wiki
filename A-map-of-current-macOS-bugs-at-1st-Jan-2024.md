@@ -1,5 +1,12 @@
 There is one or two very polymorphic bug in Mac support.
 
+## Summary
+
+
+- Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
+
+
+
 ### Issue #741
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes.
@@ -63,6 +70,3 @@ There is one or two very polymorphic bug in Mac support.
     - **plugin =** Graillon 2.7
 
 
-
-Related link:
-- https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
