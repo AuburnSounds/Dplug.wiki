@@ -31,8 +31,8 @@ For legal reasons Dplug cannot ship with the proprietary *VST2_SDK*. Instead the
 
 **System-wide:** Replace `[System.EnvironmentVariableTarget]::User` with `[System.EnvironmentVariableTarget]::Machine`.
 
-> There's also a fancy GUI for that.
-> See: http://lmgtfy.com/?s=d&q=windows+environment+variable+gui
+> **Tip** There's also a fancy GUI for that.
+> Check out the "Advanced" tab in `sysdm.cpl` ("System Properties"), there’s a "Environment Variables…" button that opens the graphical editor.
 
 ### Setting an environment variable in Linux using Bash
 
