@@ -5,6 +5,7 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
 
 - any plugin should be affected, that use CoreGraphics
   * the main difference being that CoreGraphics is used in that case.
+- seen in the wild with Panagement and Graillon
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
   (Only repro is in #741 itself)
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
