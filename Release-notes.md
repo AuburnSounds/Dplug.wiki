@@ -8,7 +8,6 @@
 - Dplug v14.1 (21th Nov 2023) _Supported LDC >= 1.28 and <= 1.34_
     - **NEW** Option `futurePBREmissive` has been introduced. This allows better graphics in PBR. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#pbremissive) for details.
     - **NEW** Support for the FL Studio plug-in format (aka `FLP`).
-      - **Licence situation currently unknown, do not use yet.**   
       - Currently a x86_64-only, Windows-only format.  
       - NSIS installer can install and uninstall a plug-in inside FLStudio install directory.
       - See Distort and Clip It examples for how to use the `FLP` format.  
