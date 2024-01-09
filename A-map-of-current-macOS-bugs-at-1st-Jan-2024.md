@@ -11,7 +11,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 
 ### Issue #741 (Dec 7, 2022)
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
-  - Confirmed: yes.
+  - Confirmed: yes, repro on 10.14 but not 10.15.7
   - Behaviour: crash on resize or instantiation.
   - Explanation: Related to CGImageCreate within a mouse handler.
   - Seen on:
@@ -20,10 +20,6 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
     - **plugin =** Graillon 2.6 but not 2.7 (no CGImageCreate in 2.6)
     Probably DAW and format independent, some formats masks the issue.
     Crash less likely to happen in VST2 than AU.
-
-  - **Note:** easy way out would be to enable the older rendering if macOS 10.15 detected.
-  However, the stack trace goes from mouse handler to resize, which is unclean.
-  I'm not 100% sure if same bug as the others, but likely.
 
 
 ### Issue #761 (Mar 1, 2023)
