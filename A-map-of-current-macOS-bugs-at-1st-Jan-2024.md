@@ -1,8 +1,7 @@
 There is one or two very polymorphic bug in Mac support.
 
 ## Summary
-
-My gut feeling that there is one CoreGraphics issue in macOS, and it's increased in presence of other plugins using CoreGraphics.
+My newer gut feeling is that we have drawRect happening on a mouseMove event and it leads to a race condition with width/height of _wfb and NSDataProvider. CIImage would be "masking that", and now CoreGraphics does more extensive number of bytes validation probably because of a security update.
 
 - any plugin should be affected, that use CoreGraphics
   * the main difference being that CoreGraphics is used in that case.
