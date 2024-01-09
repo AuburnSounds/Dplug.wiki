@@ -9,7 +9,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
-### Issue #741 (Dec 7, 2022)
+### Issue #741 (Dec 7, 2022) => **closed as obsolete**
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes, repro on 10.14 but not 10.15.7
   - Behaviour: crash on resize or instantiation.
