@@ -9,6 +9,7 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
   (Only repro is in #741 itself)
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
+- a problem is that Catalina 10.15 doesn't have the same number of CGRect when calling drawRect vs 10.14, so it may or not affect outcome.
 
 ### Issue #741 (Dec 7, 2022) => **closed as obsolete**
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
