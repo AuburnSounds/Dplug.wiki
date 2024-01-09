@@ -79,6 +79,15 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
     Hypothesis is that it needs Intel macOS.
   - **Note:** a friend had crash on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
 
+### Issue #834.C (11 Oct 2023) 
+   - Link: https://github.com/AuburnSounds/Dplug/issues/834
+   - Confirmed: not tested
+   - Behaviour: crash on resize.
+   - Seen on: 
+     - **macOS** == 10.13 (High Sierra) 
+     - **daw =** Vienna Ensemble Pro Server (???)
+     - **plugin =** Inner Pitch
+     - **format =** ???
 
 ### Issue #834.B (21 Oct 2023) 
    - Link: https://github.com/AuburnSounds/Dplug/issues/834
