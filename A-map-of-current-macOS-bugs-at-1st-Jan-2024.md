@@ -22,7 +22,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
     Crash less likely to happen in VST2 than AU.
 
 
-### Issue #761 (Mar 1, 2023)
+### Issue #761 (Mar 1, 2023) => closed as no-repro
   - Link: https://github.com/AuburnSounds/Dplug/issues/761
   - Confirmed: not tested.
   - Behaviour: Crash on load, or later.
