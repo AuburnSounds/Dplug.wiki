@@ -7,6 +7,7 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
 - any plugin should be affected, that use CoreGraphics
   * the main difference being that CoreGraphics is used in that case.
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
+  (Only repro is in #741 itself)
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
 
 ### Issue #741 (Dec 7, 2022) => **closed as obsolete**
