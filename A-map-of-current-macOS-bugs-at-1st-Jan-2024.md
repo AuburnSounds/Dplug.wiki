@@ -78,3 +78,22 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
     - **plugin =** Graillon 2.7
     Hypothesis is that it needs Intel macOS.
   - **Note:** a friend had crash on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
+
+
+### Issue #834.B (15 dec 2023) 
+   - Link: https://github.com/AuburnSounds/Dplug/issues/834
+   - Confirmed: not tested
+   - Seen on: 
+     - **macOS** == 12.xxx (Monterey) 
+     - **daw =** Live 11
+     - **plugin =** Panagement (probably 2.5.1)
+     - **format =** VST3
+
+### Issue #834.A (15 dec 2023) 
+   - Link: https://github.com/AuburnSounds/Dplug/issues/834
+   - Confirmed: not tested
+   - Seen on: 
+     - **macOS** == 12.xxx (Monterey) 
+     - **daw =** Live 11
+     - **plugin =** Panagement (probably 2.5.1)
+     - **format =** VST3
