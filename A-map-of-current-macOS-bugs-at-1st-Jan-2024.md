@@ -95,6 +95,6 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
    - Confirmed: not tested
    - Seen on: 
      - **macOS** == 12.xxx (Monterey) 
-     - **daw =** Live 11
+     - **daw =** Live 11.3.10
      - **plugin =** Panagement (probably 2.5.1)
      - **format =** "I can use my VST3 plugin fine, but it keeps crashing with VST2 or AU."
