@@ -3,7 +3,7 @@ There is one or two very polymorphic bug in Mac support.
 ## Summary
 My newer gut feeling is that we have drawRect happening on a mouseMove event and it leads to a race condition with width/height of _wfb and NSDataProvider. CIImage would be "masking that", and now CoreGraphics does more extensive number of bytes validation probably because of a security update.
 
-- seen in the wild with Panagement and Graillon, and not with Distort.
+- seen in the wild with Panagement and Graillon.
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
   (Only repro is in #741 itself)
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081
