@@ -80,14 +80,14 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
   - **Note:** a friend had crash on instancing but create by iZotope plugins (when viewed through Console), and wrongly attributed it to Lens.
 
 
-### Issue #834.B (15 dec 2023) 
+### Issue #834.B (21 Oct 2023) 
    - Link: https://github.com/AuburnSounds/Dplug/issues/834
    - Confirmed: not tested
    - Seen on: 
-     - **macOS** == 12.xxx (Monterey) 
+     - **macOS** == 12.7 (Monterey) 
      - **daw =** Live 11
      - **plugin =** Panagement (probably 2.5.1)
-     - **format =** VST3
+     - **format =** VST3 instantied on top of VST2
 
 ### Issue #834.A (15 dec 2023) 
    - Link: https://github.com/AuburnSounds/Dplug/issues/834
@@ -96,4 +96,4 @@ My gut feeling that there is one CoreGraphics issue in macOS, and it's increased
      - **macOS** == 12.xxx (Monterey) 
      - **daw =** Live 11
      - **plugin =** Panagement (probably 2.5.1)
-     - **format =** VST3
+     - **format =** "I can use my VST3 plugin fine, but it keeps crashing with VST2 or AU."
