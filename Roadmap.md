@@ -4,9 +4,22 @@ This is the current state of Dplug's priorities as seen by Dplug contributors.
 Note that product roadmap sometimes takes priority for Dplug contributors. There is no firm guarantee every listed item will get worked on. It is open source, you can work on it too.
 
 
+# 2024
+
+_It's time to pay our debt? I think that beyond those items, the general focus should be on fixing the architecture: audio buffers, audio processors, state variables saved into chunks (possible this year), buses (hard, could be progressive transition though). Memory safety was always just nice to have but it's entirely possible to design to have more of it, `@safe` and `@trusted` are not that hard._
+
+# 2024
+
+## Finishing features (Medium priority)
+- [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
+- [ ] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
+
 # 2023
 
 _It's time to pay our debt? I think that beyond those items, the general focus should be on fixing the architecture: audio buffers, audio processors, state variables saved into chunks (possible this year), buses (hard, could be progressive transition though). Memory safety was always just nice to have but it's entirely possible to design to have more of it, `@safe` and `@trusted` are not that hard._
+
+
+_Retrospective: We didn't finish all items. Good Architecture takes a whole lot of time and doesn't really benefit Dplug users in short time frames, so it needs to be very long term instead of costing this much. Buses needs to be possible. Managed to put FL plugin format in, a new format takes about 3 weeks.
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2
@@ -20,7 +33,7 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 
 ## Future features (Low priority, but important)
 - [x] ~~FL Studio format support~~ v14.1.1
-- [ ] DPI support macOS
+- [x] DPI support macOS => wasn't done, and not sure why no one asked for that for Auburn
 - [x] ~~work towards `IOStream` (needed for AudioBuffer)~~ => no time for this
 - [x] ~~putting whatever you want in a chunk~~ => https://github.com/AuburnSounds/Dplug/issues/352
 - [x] ~~QOIX support~~
