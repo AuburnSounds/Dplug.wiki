@@ -8,7 +8,7 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
 - Would explain the huge variability in OS, formats, DAW, and lack of repro at times.
   (Only repro is in #741 itself)
 - bug seems to come in macOS update from Nov22, to be fixed approximately a year later.
-- Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081 Need to validate that workaround.
+- Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081 Need to validate that workaround => yes, that works
 - a problem is that Catalina 10.15 doesn't have the same number of CGRect when calling drawRect vs 10.14, so it may or not affect outcome.
 
 ### Issue #741 (Dec 7, 2022) => repro then no repro
