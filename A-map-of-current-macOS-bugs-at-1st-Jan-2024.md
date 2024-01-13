@@ -1,13 +1,4 @@
 
-### Issue #769 (Apr 18, 2023)
-  - Link: https://github.com/AuburnSounds/Dplug/issues/769
-  - Confirmed: not tested.
-  - Behaviour: crash on load, or later.
-  - Seen on:
-    - **macOS** == 13.3.1
-    - **daw =** == Live 10.1.43
-    - **plugin =** Graillon 2.7
-
 ### Issue #772 (Jun 14, 2023)
   - Link: https://github.com/AuburnSounds/Dplug/issues/772
   - Confirmed: not tested.
