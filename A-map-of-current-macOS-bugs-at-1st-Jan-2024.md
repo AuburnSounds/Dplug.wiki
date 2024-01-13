@@ -11,7 +11,7 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
 - Related? https://github.com/juce-framework/JUCE/commit/b66f78bacff656fbb0dcf7f86d74567443de8081 Need to validate that workaround => yes, that works
 - a problem is that Catalina 10.15 doesn't have the same number of CGRect when calling drawRect vs 10.14, so it may or not affect outcome.
 
-### Issue #741 (Dec 7, 2022) => repro then no repro
+### Issue #741 (Dec 7, 2022) => fixed
   - Link: https://github.com/AuburnSounds/Dplug/issues/741
   - Confirmed: yes, repro on 10.14 but not 10.15.7
   - Behaviour: crash on resize or instantiation.
@@ -24,7 +24,7 @@ My newer gut feeling is that we have drawRect happening on a mouseMove event and
     Crash less likely to happen in VST2 than AU.
 
 
-### Issue #761 (Mar 1, 2023) => no-repro
+### Issue #761 (Mar 1, 2023) => confirmed dupe of #741
   - Link: https://github.com/AuburnSounds/Dplug/issues/761
   - Confirmed: not tested.
   - Behaviour: Crash on load, or later.
