@@ -14,6 +14,9 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
 - [ ] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
 
+## Future features
+- [ ] Buses, channel layouts and sidechain
+
 # 2023
 
 _It's time to pay our debt? I think that beyond those items, the general focus should be on fixing the architecture: audio buffers, audio processors, state variables saved into chunks (possible this year), buses (hard, could be progressive transition though). Memory safety was always just nice to have but it's entirely possible to design to have more of it, `@safe` and `@trusted` are not that hard._
