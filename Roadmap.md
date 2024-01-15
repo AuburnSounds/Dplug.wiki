@@ -8,7 +8,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
-- [ ] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
+- [x] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
 
 ## Future features
 - [ ] Buses, channel layouts and sidechain
