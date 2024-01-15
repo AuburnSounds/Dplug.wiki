@@ -22,8 +22,8 @@ _It's time to pay our debt? I think that beyond those items, the general focus s
 _Retrospective: We didn't finish all items. Good Architecture takes a whole lot of time and doesn't really benefit Dplug users in short time frames, so it needs to be very long term instead of costing this much. Buses needs to be possible. Managed to put FL plugin format in, a new format takes about 3 weeks.
 
 ## Finishing features (Medium priority)
-- [ ] MIDI output for AUv2
-- [ ] Live + resize + macOS crash (#754)
+- [x] ~~MIDI output for AUv2~~ => post-poned in case it's useful
+- [x] ~~Live + resize + macOS crash (#754)~~ => done early January
 - [x] ~~DPI support in Windows NSIS installer~~
 
 ## Critical features
