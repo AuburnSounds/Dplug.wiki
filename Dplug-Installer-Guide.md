@@ -123,6 +123,9 @@ Timestamps are always used, that key is only useful to override the default time
 - Requesting new certificate from Apple require to generate a new `.certSigningRequest` through `Keychain Access.app`.  
   Follow this tutorial: https://stackoverflow.com/questions/12126496/how-to-obtain-certificate-signing-request
 
+> **Pro-tip:** **Do a `.p12` backup of your "Developer ID Application" and "Developer ID Installer" certificates.** Open Keychain Access application, and right-clicking on a certificate to create a `.p12` file. Because Apple limits the number of certificates you can generate.
+
+
 ## Example
 A dplug-build invocation for a final installer could simply be:
 
