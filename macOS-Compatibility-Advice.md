@@ -3,7 +3,8 @@ _This page gathers all you need to know to properly support the widest array of 
 ## General Advice
 - DO Support both `x86_64` and `arm64` architecture. _You can use different `--compiler` and `--compiler-x86_64` for both._
 - DO support the Audio Unit v2 format (Logic is very popular).
-- DO create a macOS `--installer`.
+- DO create a macOS [installer](https://github.com/AuburnSounds/Dplug/wiki/Dplug-Installer-Guide).
+- DO use [notarization](https://github.com/AuburnSounds/Dplug/wiki/Notarization-Guide).
 - DON'T target macOS with DMD.
 
 ## Aggregated Advice for maximum coverage
