@@ -10,7 +10,7 @@ _Basically our weakness is lack of extensive support for higher channel count an
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
-- [x] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
+- [x] Remaining macOS crashes. I think this needs to be "Dplug-winter"-breaking since this can be heavily disrupting to the bottom-line.
 
 ## Future features
 - [ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?
