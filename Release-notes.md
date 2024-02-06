@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v14.2 (5th Dec 2023)
+- Dplug v14.2 (5th Dec 2023) _Supported LDC >= 1.28 and <= 1.36_
     - **NEW** The [macOS Compatibility Advice](https://github.com/AuburnSounds/Dplug/wiki/macOS-Compatibility-Advice) page has been introduced. This is a summing up of the various constraints for optimal customer coverage.
     - **NEW** `dplug-build` can use a different compiler for x86_64 builds with the `--compiler-x86_64` flag.  
       That allows mixed compilers in Universal Builds.
