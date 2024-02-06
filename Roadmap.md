@@ -11,7 +11,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 - [x] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
 
 ## Future features
-- [ ] Buses, channel layouts and sidechain
+- [ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?
+- [ ] I'd like to adopt the layout model of Flutter. `reflow` semantics would be a bit different. This needs not to break anything.
 
 # 2023
 
