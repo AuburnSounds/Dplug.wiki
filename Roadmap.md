@@ -6,6 +6,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2024
 
+_Basically our weakness is lack of extensive support for higher channel count and buses and sidechain. But also that it's not really easy to make complicated UI with the existing layout system, which is not compositional._
+
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
 - [x] #741 macOS crashes. This was introduced and fixed by Apple in the course of one year, but cause many disruptions.
