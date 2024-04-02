@@ -12,7 +12,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Carla 1.9.7
 - Cockos REAPER 4, 5, 6
 - GigPerformer
-- Image-Line FL Studio 12, 20
+- Image-Line FL Studio 12, 20, 21
 - MOTU Digital Performer 9.5
 - Magix Music Maker 27
 - Mixbus32c 6
