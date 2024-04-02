@@ -5,7 +5,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Adobe Audition CC
 - Apple Logic Pro 9, 10.5, 10.6, 10.7
 - Ardour 5, 6
-- Audacity (some problems on macOS)
+- Audacity 3.3
 - Avid Protools 11, 12, 2018, 2022
 - Bitwig Studio 1, 3
 - Cakewalk
