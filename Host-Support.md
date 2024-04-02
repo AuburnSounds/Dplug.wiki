@@ -1,6 +1,6 @@
 Dplug-powered plug-ins are known to work in the following Desktop hosts:
 
-- Ableton Live 8, 9, 10, 11
+- Ableton Live 8, 9, 10, 11, 12
 - Acoustica Mixcraft 8
 - Adobe Audition CC
 - Apple Logic Pro 9, 10.5, 10.6, 10.7
