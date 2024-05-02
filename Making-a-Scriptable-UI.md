@@ -40,6 +40,18 @@ Here is what you can do from Wren: _(as of Dplug v12.3)_
       ($"_inputSlider").litTrailDiffuse = RGBA.new(151, 119, 255, 100)
   }
   ```
+- **Set/get visibility** of a `UIElement`:
+  ```wren
+  static reflow() { 
+      ($"_slider").visibility = false
+  }
+  ```
+- **Set/get Z-order** of a `UIElement`:
+  ```wren
+  static reflow() { 
+      ($"_slider").zOrder = 4
+  }
+  ```
 - Plus everything you can normally do in [Wren](https://wren.io/).
 
 ---
