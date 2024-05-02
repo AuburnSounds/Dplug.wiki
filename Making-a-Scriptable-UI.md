@@ -73,7 +73,7 @@ Add the `dplug:wren-support` sub-package as a dependency to you `dub.json`.
 ```json
 "dependencies":
 {
-    "dplug:dsp": "~>12.3"
+    "dplug:wren-support": "~>12.3"
 }
 ```
 
