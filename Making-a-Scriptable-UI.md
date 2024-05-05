@@ -68,6 +68,7 @@ This is a Dplug-specific Wren API implemented in the `dplug:wren-support` sub-pa
 ---
 
 ### Limitations (as of Dplug v12.3)
+- **You need to expose to Wren the final, concrete used `class` not only the base class.** Even if the base class has the `@ScirptProperty` of interest. This is because Wren has no knowledge of what classes are in a hierarchy, and only see the runtime type. The properties are iterated and repeated for each subclass.
 - You can **not** create a `UIElement` (or any kind of D object) from script. 
   You will still need to create widgets in D code, and call `addChild` manually.
 - `@ScriptExport` classes must derive from `UIElement`.
