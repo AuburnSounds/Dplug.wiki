@@ -24,10 +24,13 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   In your UI destructor, put this line:
 
   ```d
-  version(Dplug_ProfileUI)
+  ~this()
   {
-      import dplug.core.file;
-      writeFile(`/home/myuser/plugin-trace.json`, context.profiler.toBytes());
+      version(Dplug_ProfileUI)
+      {
+          import dplug.core.file;
+          writeFile(`/home/myuser/plugin-trace.json`, context.profiler.toBytes());
+      }
   }
   ```
   This JSON file can be open in [https://ui.perfetto.dev/](https://ui.perfetto.dev/) or `chrome://tracing/` to explore visually the UI CPU consumption.
