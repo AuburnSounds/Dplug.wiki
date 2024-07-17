@@ -91,7 +91,7 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
   Plug-in with and without `BinState` are supposed to be incompatible.
   Normally going with `BinState` should not break sessions made with a plugin without `BinState`, but this hasn't been tested very much. Once you begin to save extra chunks of data, you can't opt out of `BinState`.
 
-**Take-away**: Read the documentation of `Client.saveState` and `Client.loadState` in [`client.d`](https://github.com/AuburnSounds/Dplug/blob/master/client/dplug/client/client.d) and be wary of concurrency. This is a treacherous API right now.
+**Take-away**: Read the documentation of `Client.saveState` and `Client.loadState` in [`client.d`](https://github.com/AuburnSounds/Dplug/blob/master/client/dplug/client/client.d) and be wary of concurrency. This is a treacherous API right now. Also look at the `examples/distort` to see how to use the new callbacks.
 
 
 ## `MouseDrag`
