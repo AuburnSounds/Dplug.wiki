@@ -27,7 +27,21 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
+## `VST3FolderWindows`
 
+**Name:** `futureVST3FolderWindows` or `legacyVST3FolderWindows`
+
+**Goal:** Follow the VST3 specification and best practices, and avoid single file VST3 binaries on Windows.
+
+**Introduced in:** Dplug v14.4.0
+
+**Made default in:** Not default yet.
+
+**What is breaking?** 
+  - This breaks user sessions and **should only be enabled for new plug-ins (or a new major version).** 
+  - Installing such a plugin on-top of will make the host found both, and there were no investigation as to which host may find the right plug-in, this is probably host-dependent.
+
+**Take-away**: Enable this for new plug-ins and/or new major versions.
 
 ## `PBREmissive`
 
