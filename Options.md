@@ -39,7 +39,7 @@ These options will be the default in the future. You can define the `futureXXX` 
 
 **What is breaking?** 
   - This breaks user sessions and **should only be enabled for new plug-ins (or a new major version).** 
-  - Installing such a plugin on-top of will make the host found both, and there were no investigation as to which host may find the right plug-in, this is probably host-dependent.
+  - Installing such a plugin on-top of one without the option is undefined behaviour. There were no investigation as to which host may find the right plug-in, this is probably host-dependent.
   - No effect for other OS.
 
 **Take-away**: Enable this for new plug-ins and/or new major versions.  
