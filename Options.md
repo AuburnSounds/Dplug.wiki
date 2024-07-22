@@ -43,7 +43,7 @@ These options will be the default in the future. You can define the `futureXXX` 
   - No effect for other OS.
 
 **Take-away**: Enable this for new plug-ins and/or new major versions.  
-               Update your dub recipe, and **rebuild `dplug-build` on Windows** to use `futureVST3FolderWindows`._
+               Update your dub recipe, and **rebuild `dplug-build` on Windows** to use `futureVST3FolderWindows`.
 
 
 ## `PBREmissive`
