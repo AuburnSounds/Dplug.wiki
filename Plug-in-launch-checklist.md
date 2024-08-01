@@ -23,6 +23,13 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
 - [ ] (for an effect plug-in) Does your plugin support 1-1 or 1-2? Else Logic users may have trouble finding it to instantiate.
 - [ ] (for a new plug-in) Are you using all the newest `futureXXX` Options? This will help maintenance later. (See [Options](Options))
+- [ ] Typical failure points in plugins:
+      - [ ] Not working in macOS 10.12 to 10.14
+      - [ ] Crashing when augmenting buffer size from 64 to higher.
+      - [ ] Not launching on Linux
+      - [ ] Not launching on Rosetta
+      - [ ] Not launching on arm64
+      - [ ] Not launching on Windows 32-bit (if needed)
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
