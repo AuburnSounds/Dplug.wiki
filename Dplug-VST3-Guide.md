@@ -83,10 +83,4 @@ Use the VST3-compatible image in your documentation, binary distributions, and a
 
 ### Should I sign a VST3 distribution agreement with Steinberg?
 
-Yes, if you want to distribute VST3 plug-ins.
-
-
-### Reimplementing `dplug:vst3` without looking at it doesn't seem easy.
-
-Not my problem.
-
+Yes, if you want to distribute VST3 plug-ins. Do it.
