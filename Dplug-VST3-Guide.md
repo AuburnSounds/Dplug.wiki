@@ -1,8 +1,7 @@
 How to build VST3 plug-ins with Dplug?
 ======================================
 
-_This write-up describes the steps required to build a private VST3 plug-in using Dplug._
-_Whether or not Dplug is GPLv3 compatible is unknown. It's advised not to distribute such a plug-in._
+_This write-up describes the steps required to build a VST3 plug-in using Dplug._
 
 ## Step 1. Modifying `dub.json`
 
@@ -55,7 +54,7 @@ Build with the right configuration:
 $ dplug-build -c VST3-GOLD-EDITION
 ```
 
-**Such a VST3 cannot be distributed.**
+**Such a VST3 cannot be distributed before you get an agreement and accept the `dplug:vst3` licence.**
 
 
 How to distribute VST3 plug-ins with Dplug?
@@ -64,13 +63,9 @@ How to distribute VST3 plug-ins with Dplug?
 _This write-up describes the steps required to release a commercial VST3 plug-in using Dplug._
 
 
-## Step 1. Make your own Dplug VST3 client
+## Step 1. Read and accept the `dplug:vst3` licence
 
-From the Steinberg original VST3 SDK, create a `dplug:vst3` equivalent following the Proprietary License option.
-Keep this modified SDK private.
-
-Use a path-based dependency to use it.
-**You can't look at the GPLv3 `dplug:vst3`.**
+`dplug:vst3` has a dual-licence that mirrors the one in the VST3 SDK.
 
 ## Step 2. VST3 Distribution Agreement
 
