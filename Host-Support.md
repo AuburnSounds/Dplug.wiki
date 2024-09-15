@@ -18,6 +18,7 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Mixbus32c 6
 - Mulab 9.0
 - OBS Studio 25
+- ocenaudio 3.14.2
 - Qtractor 
 - Renoise 3.1.0
 - Rogue Amoeba Audio Hijack 3.5.6
