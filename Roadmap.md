@@ -13,9 +13,10 @@ _Basically our weakness is lack of extensive support for higher channel count an
 - [x] Remaining macOS crashes. I think this needs to be "Dplug-winter"-breaking since this can be heavily disrupting to the bottom-line.
 
 ## Future features
-- [ ] ability to use redub in dplug-build
+- [x] ability to use redub in dplug-build
 - [ ] Easier Faust integration. dplug-build support .dsp, parameter updates, perhaps UI
 - [ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?
+- [ ] CLAP, since it will be in JUCE and FLStudio it changes everything
 - [ ] I'd like to adopt the layout model of Flutter. `reflow` semantics would be a bit different. This needs not to break anything.
 
 # 2023
