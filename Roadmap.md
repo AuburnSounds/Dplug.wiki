@@ -17,8 +17,9 @@ _Basically our weakness is lack of extensive support for higher channel count an
 - [ ] Easier Faust integration. dplug-build support .dsp, parameter updates, perhaps UI
 - [ ] Port of canvas_ity, for another canvas API tat can do more but more slowly
 - [ ] CLAP, since it will be in JUCE and FLStudio it changes everything
-- ~~[ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?~~
-- ~~[ ] I'd like to adopt the layout model of Flutter. `reflow` semantics would be a bit different. This needs not to break anything.~~
+- [ ] Need to improve compat: AUv3 and Windows arm64
+- ~~[ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?~~ POSTPONED
+- ~~[ ] I'd like to adopt the layout model of Flutter. `reflow` semantics would be a bit different. This needs not to break anything.~~ POSTPONED
 
 # 2023
 
