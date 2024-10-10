@@ -5,7 +5,7 @@ _This page gathers all you need to know to properly support the widest array of 
 - DO support the Audio Unit v2 format (Logic is very popular).
 - DO create a macOS [installer](https://github.com/AuburnSounds/Dplug/wiki/Dplug-Installer-Guide).
 - DO use [notarization](https://github.com/AuburnSounds/Dplug/wiki/Notarization-Guide).
-- DON'T target macOS with DMD.
+- DON'T target macOS with DMD. Use LDC!
 
 ## Aggregated Advice for maximum coverage
 
