@@ -15,7 +15,7 @@ _This page gathers all you need to know to properly support the widest array of 
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build with Xcode 13 to Xcode 14. **Xcode 15 is untested yet.**
    * Use Dplug **v14.3** or later to have the `--compiler-x86_64` flag and various macOS fixes. Else, build all with LDC 1.28/1.29.
-   * Use Catalina to Sonoma as build platform.
+   * Use Monterey to Sonoma as build platform.
    * Do not enable AVX instructions or later instructions. Going above SSE3 is dangerous.
 
 
