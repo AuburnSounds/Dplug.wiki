@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v14.5 (15th Oct 2024) _Supported LDC >= 1.28 and <= 1.36_
+    - **NEW** Package `canvasity` provides a new canvas option in addition to `dplug:canvas`. See [Issue 860](https://github.com/AuburnSounds/Dplug/issues/860) for details. `distort` example updated to showcase usage.
+
 - Dplug v14.4 (22th Jul 2024) _Supported LDC >= 1.28 and <= 1.36_
     - **NEW** Option `futureVST3FolderWindows` has been introduced. This follows the VST3 specification better. See [Options](https://github.com/AuburnSounds/Dplug/wiki/Options#pbremissive) for details.  
 
