@@ -75,5 +75,45 @@ In your `dub.json`/`dub.sdl`, add either `dplug:canvas` or `canvasity` as depend
    ```
 
 ## 5. Features
-        
+
+| Feature | `dplug:canvas`  | `canvasity` |
+| ------------- | ------------- | ------------- |
+| Identifier  | `Canvas` | `Canvasity` |
+| Licence | `BSL-1.0` | `ISC` |
+| Speed  | ✅ | ❌ |
+| Backing format | `ImageRef!RGBA`, `ImageRef!L16` | Any Gamut `Image` |
+| `nothrow @nogc` | ✅ | ✅ |
+| Amortized allocations | ✅ | ✅ |
+| No exceptions | ✅ | ✅ |
+| `.beginPath()` | ✅ | ✅ |
+| `.closePath()` | ✅ | ✅ |
+| `.moveTo()` | ✅ | ✅ |
+| `.lineTo()` | ✅ | ✅ |
+| `.bezierCurveTo()` | ✅ | ✅ |
+| `.quadraticCurveTo()` | ✅ | ✅ |
+| `.arc()` | ✅ | ✅ |
+| `.rect()` | ✅ | ✅ |
+| `.arcTo()` | ✅ | ✅ |
+| `.rotate()` | ✅ | ✅ |
+| `.scale()` | ✅ | ✅ |
+| `.fill()` | ✅ | ✅ |
+| `.clearRect()` | ❌ | ✅ |
+| `.fillRect()` | ✅ | ✅ |
+| `.fillStyle` | ✅ | ✅ |
+| `.fillText` | ❌ | ❌ |
+| `.fillRule` | ✅ | ❌ |
+| `.stroke()` | ❌ | ✅ |
+| `.strokeStyle` | ❌ | ✅ |
+| `.strokeText` | ❌ | ❌ |
+| `.lineJoin` | ❌ | ✅ |
+| `.lineCap` | ❌ | ✅ |
+| Trapezoidal AA | ❌ | ✅ |
+| Gradient support | ✅ | ❌ _(FUTURE)_ |
+| Gamma-aware | ❌ | ✅ (brightness of result could differ a lot) |
+| CSS colors | ✅ | ✅ |
+| string constants | Partial | ✅ |
+| `.globalAlpha` | ❌ | ✅ |
+| `.globalCompositeOperation` | `source-over` `add` `lighter` `subtract` `lighten` `darken` | `source-in` `copy` `source-out` `destination-in` `destination-atop` `add` `lighter` `destination-over` `destination-out` `source-atop` `source-over` `xor` |
+| `.save` | ✅ | ✅ |
+| `.restore` | ✅ | ✅ |
 
