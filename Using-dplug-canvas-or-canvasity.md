@@ -117,3 +117,9 @@ In your `dub.json`/`dub.sdl`, add either `dplug:canvas` or `canvasity` as depend
 | `.save` | ✅ | ✅ |
 | `.restore` | ✅ | ✅ |
 
+## 6. Best possible quality with `canvasity`, outside of Dplug
+
+If you're using `canvasity` outside of Dplug context, here is how to get the absolute best visual quality:
+  - use a `PixelType.rgbaf32` backing buffer
+  - Use the `CanvasOptions` and choose the best quality options
+  - add dithering  to output when converting back to 8-bit, see original `canvas_ity.h`
