@@ -1,4 +1,4 @@
-# Using `dplug:canvas` or `canvasiry`
+# Using `dplug:canvas` or `canvasity`
 
 
 Here is a tutorial for using:
