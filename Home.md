@@ -46,6 +46,8 @@ Welcome to the Dplug Wiki!
 
 - [Making a Scriptable UI](Making-a-Scriptable-UI)
 
+- [Using `dplug:canvas` or `canvasity`](Using-dplug-canvas-or-canvasity)
+
 - [Dplug Installer Guide](Dplug-Installer-Guide) _If you want to an installer._
 
 - [Dplug Notarization Guide](Notarization-Guide) _If you want to notarize that Mac installer._
