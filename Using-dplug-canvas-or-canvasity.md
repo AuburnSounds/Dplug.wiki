@@ -81,7 +81,7 @@ In your `dub.json`/`dub.sdl`, add either `dplug:canvas` or `canvasity` as depend
 | Identifier  | `Canvas` | `Canvasity` |
 | Licence | `BSL-1.0` | `ISC` |
 | Speed  | ✅ | ❌ |
-| Backing format | `ImageRef!RGBA`, `ImageRef!L16` | Any Gamut `Image` |
+| Backing format | `ImageRef!RGBA` | Any Gamut `Image` |
 | `nothrow @nogc` | ✅ | ✅ |
 | Amortized allocations | ✅ | ✅ |
 | No exceptions | ✅ | ✅ |
