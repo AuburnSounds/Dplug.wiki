@@ -113,6 +113,10 @@ In your `dub.json`/`dub.sdl`, add either `dplug:canvas` or `canvasity` as depend
 | Gamma-aware | ❌ | ✅ (brightness of result could differ a lot) |
 | CSS colors | ✅ | ✅ |
 | string constants | Partial | ✅ |
+| `.shadowBlur` | ❌ | ✅ |
+| `.setLineDash` | ❌ | ✅ |
+| `.lineWidth` | ❌ | ✅ |
+| `.clip` | ❌ | ✅ |
 | `.globalAlpha` | ❌ | ✅ |
 | `.globalCompositeOperation` | `source-over` `add` `lighter` `subtract` `lighten` `darken` | `source-in` `copy` `source-out` `destination-in` `destination-atop` `add` `lighter` `destination-over` `destination-out` `source-atop` `source-over` `xor` |
 | `.save` | ✅ | ✅ |
