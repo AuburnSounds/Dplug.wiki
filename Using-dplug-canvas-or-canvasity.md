@@ -2,8 +2,8 @@
 
 
 Here is a tutorial for using:
-- Either the `dplug:canvas`package (Canvas object),
-- Or the `canvasity` package (`Canvasity` object).
+- Either the `dplug:canvas`package,
+- Or the `canvasity` package ([code](https://github.com/AuburnSounds/canvasity)).
 
 You will probably end-up using both, depending on the situation.
 
