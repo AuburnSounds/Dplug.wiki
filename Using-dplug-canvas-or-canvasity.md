@@ -74,7 +74,7 @@ In your `dub.json`/`dub.sdl`, add either `dplug:canvas` or `canvasity` as depend
    }
    ```
 
-Now it the best part: both can be used at once on the same buffer.
+Now is the best part: both can be used at once on the same buffer.
 
 ## 5. Features
 
