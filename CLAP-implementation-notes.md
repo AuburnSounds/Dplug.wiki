@@ -1,0 +1,9 @@
+- appreciate all the help gotten on the Discord
+
+- exporting a global instead of a function is a bit odd and I fear for portability and linker issues, since this is new.
+
+- the semantics of returning channel count for ports is not clear if you have ports that have variables number of channels, but the host doesn't implement port-config. In reality, it seems you need to declare the maximum possible number of channels.
+
+- it's not clear if you have (or can) overwrite `audio_outputs` in process call
+
+- I feel like plugins should have to declare if they can take MIDI2, instead of having note event + MIDI + MIDI2 by default
