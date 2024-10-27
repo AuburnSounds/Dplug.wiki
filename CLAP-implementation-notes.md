@@ -6,10 +6,13 @@ _Was asked to do a report while implementing_
 
 - the semantics of returning channel count for ports is not clear if you have ports that have variables number of channels, but the host doesn't implement port-config. In reality, it seems you need to declare the maximum possible number of channels.
 
-- it's not clear if you have (or can) overwrite `audio_outputs` in process call
-
-- it's not clear what to return for `channel_count` in an `clap_audio_port_info_t`. Is this the default port preset to pick when created an untyped track?
+- it's not clear if you have (or can) overwrite `audio_outputs` in process call.
 
 - I feel like plugins should have to declare if they can take MIDI2, instead of having note event + MIDI + MIDI2 by default
 
 - `aspect_ratio_width`/ `aspect_ratio_height` are only used if `preserve_aspect_ratio` is true, but this isn't written in the comments, making it ambiguous.
+
+- In `clap_audio_port_info_t`, the purpose of `port_type` is obscure. No explanation is given to WHY it exists. What happens if that field contradicts `channel_count`?
+
+- Parameter `min_value` and `max_value` cannot be infinities. 
+  Parameters extremal values must be isFinite, but this isn't specified.
