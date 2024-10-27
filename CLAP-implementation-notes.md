@@ -9,3 +9,5 @@ _Was asked to do a report while implementing_
 - it's not clear if you have (or can) overwrite `audio_outputs` in process call
 
 - I feel like plugins should have to declare if they can take MIDI2, instead of having note event + MIDI + MIDI2 by default
+
+- it's too late but the use of unsigned int everywhere is a mistake. It's all `int` in JUCE https://docs.juce.com/master/classAudioProcessor_1_1Bus.html for good reason.
