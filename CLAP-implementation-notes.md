@@ -12,6 +12,4 @@ _Was asked to do a report while implementing_
 
 - I feel like plugins should have to declare if they can take MIDI2, instead of having note event + MIDI + MIDI2 by default
 
-- it's too late but the use of unsigned int is unfortunate. It's all `int` in JUCE https://docs.juce.com/master/classAudioProcessor_1_1Bus.html for good reason.
-
 - `aspect_ratio_width`/ `aspect_ratio_height` are only used if `preserve_aspect_ratio` is true, but this isn't written in the comments, making it ambiguous.
