@@ -1,3 +1,5 @@
+_Was asked to do a report while implementing_
+
 - appreciate all the help gotten on the Discord
 
 - exporting a global instead of a function is a bit odd and I fear for portability and linker issues, since this is new.
