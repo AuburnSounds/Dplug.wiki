@@ -2,6 +2,8 @@ _Was asked to do a report while implementing_
 
 - appreciate all the help gotten on the Discord!
 
+- UI size restore is fantastic, not sure why other formats don't do it.
+
 - exporting a global instead of a function is a bit odd and I fear for portability and linker issues, since this is new.
 
 - the semantics of returning channel count for ports is not clear if you have ports that have variables number of channels, but the host doesn't implement port-config. In reality, it seems you need to declare the maximum possible number of channels.
