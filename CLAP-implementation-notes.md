@@ -16,3 +16,6 @@ _Was asked to do a report while implementing_
 
 - Parameter `min_value` and `max_value` cannot be infinities. 
   Parameters extremal values must be isFinite, but this isn't specified.
+
+- On event `try_push`, what I understand is that the event *event is copied, so our queue can be cleared.
+  The lifetime of the sysex buffer is unspecified, who owns that? What happens on push. Who is responsible for making the sysex buffer live.
