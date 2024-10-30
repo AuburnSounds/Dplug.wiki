@@ -23,3 +23,5 @@ _Was asked to do a report while implementing_
   The lifetime of the sysex buffer is unspecified, who owns that? What happens on push. Who is responsible for making the sysex buffer live.
 
 - `clap-validator` handles neither `TODO: Handle 'clap_host_params::rescan()'` nor ` TODO: Handle 'clap_host_params::request_flush()'` making some tests a puzzle.
+
+- in `clap_preset_discovery_provider_descriptor_t` it's not clear if the .id returned should be truly unique. Are those identifers namespaced by the plugin itself? My understanding is that yes they should be globally unique like plugin IDs.
