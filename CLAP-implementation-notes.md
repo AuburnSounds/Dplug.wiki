@@ -21,3 +21,5 @@ _Was asked to do a report while implementing_
 
 - On event `try_push`, what I understand is that the event *event is copied, so our queue can be cleared.
   The lifetime of the sysex buffer is unspecified, who owns that? What happens on push. Who is responsible for making the sysex buffer live.
+
+- `clap-validator` handles neither `TODO: Handle 'clap_host_params::rescan()'` nor ` TODO: Handle 'clap_host_params::request_flush()'` making some tests a puzzle.
