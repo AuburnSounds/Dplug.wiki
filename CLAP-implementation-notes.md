@@ -24,4 +24,4 @@ _Was asked to do a report while implementing_
 
 - `clap-validator` handles neither `TODO: Handle 'clap_host_params::rescan()'` nor ` TODO: Handle 'clap_host_params::request_flush()'` making some tests a puzzle.
 
-- in `clap_preset_discovery_provider_descriptor_t` it's not clear if the .id returned should be truly unique. Are those identifers namespaced by the plugin itself? My understanding is that yes they should be globally unique like plugin IDs.
+- in `clap_preset_discovery_provider_descriptor_t` it's not clear if the .id returned should be truly unique. Are those identifers namespaced by the plugin itself? My understanding is that yes they should be globally unique like plugin IDs.  Could it be the same as the CLAP plug-in ID?
