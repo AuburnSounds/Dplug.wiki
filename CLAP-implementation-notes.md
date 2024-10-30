@@ -27,3 +27,5 @@ _Was asked to do a report while implementing_
 - in `clap_preset_discovery_provider_descriptor_t` it's not clear if the .id returned should be truly unique. Are those identifers namespaced by the plugin itself? My understanding is that yes they should be globally unique like plugin IDs.  Could it be the same as the CLAP plug-in ID?
 
 - for categories, I'd suggest to change "pitch correction" to "pitch", as the effects are often quite related
+
+- honestly have no idea what exactly `CLAP_PROCESS_CONTINUE_IF_NOT_QUIET`, `CLAP_PROCESS_TAIL` and `CLAP_PROCESS_SLEEP` imply, they look extra dangerous to use and hosts will probably mess it up with so few documentation.
