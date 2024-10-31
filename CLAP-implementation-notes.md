@@ -30,7 +30,7 @@ _Was asked to do a report while implementing_
 
 - honestly have no idea what exactly `CLAP_PROCESS_CONTINUE_IF_NOT_QUIET`, `CLAP_PROCESS_TAIL` and `CLAP_PROCESS_SLEEP` imply, they look extra dangerous to use and hosts will probably mess it up with so few documentation.
 
-- Should I declare 1 location for N factory presets (inside plugin binary) or N location of each 1 preset? I assume, the former.
+- Should I declare 1 location for N factory presets (inside plugin binary) or N location of each 1 preset? I assume, the former. Wasted a bit of time on that.
 
 - no host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from clap-validator
 - preset `location` if file should be an `/absolute-path` (clap-validator will error if not) but this isn't written in spec.
