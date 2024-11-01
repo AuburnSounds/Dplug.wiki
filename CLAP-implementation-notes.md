@@ -42,4 +42,5 @@ _Was asked to do a report while implementing_
 
 - In `audio-ports-config` extension 
   >  // Once applied the host should scan again the audio ports.  
+
   I guess "with all flags CLAP_AUDIO_PORTS_RESCAN_xxx" is implied here.
