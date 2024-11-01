@@ -35,3 +35,5 @@ _Was asked to do a report while implementing_
 - no host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from clap-validator. For us that means getting more emails and selling less plug-ins.
 
 - preset `location` if file should be an `/absolute-path` (clap-validator will error if not) but this isn't written in spec.
+
+- `clap-validator` pass presets tests even if no filetype is declared.
