@@ -32,5 +32,6 @@ _Was asked to do a report while implementing_
 
 - Should I declare 1 location for N factory presets (inside plugin binary) or N location of each 1 preset? I assume, the former. Wasted a bit of time on that.
 
-- no host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from clap-validator
+- no host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from clap-validator. For us that means getting more emails and selling less plug-ins.
+
 - preset `location` if file should be an `/absolute-path` (clap-validator will error if not) but this isn't written in spec.
