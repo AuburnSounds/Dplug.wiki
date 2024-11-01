@@ -37,3 +37,5 @@ _Was asked to do a report while implementing_
 - preset `location` if file should be an `/absolute-path` (clap-validator will error if not) but this isn't written in spec.
 
 - `clap-validator` pass presets tests even if no filetype is declared.
+
+- MultiTrackStudio comes back with a non-null location in `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` mode.
