@@ -6,7 +6,7 @@ _Was asked to do a report while implementing_
 
 - the semantics of returning channel count for ports is not clear if you have ports that have variables number of channels, but the host doesn't implement port-config. In reality, it seems you need to declare the maximum possible number of channels.
 
-- it's not clear if you have to (or even can) overwrite `audio_outputs` in process call.
+- it's not clear if you have to (or even can) overwrite `audio_outputs` in process call. With a bit more time spent with the format, it is understood to be unlikely, but at first one really wonders where to get actual number of channel used for example.
 
 - I feel like plugins should have to declare if they can take MIDI2, instead of having note event + MIDI + MIDI2 by default
 
@@ -17,7 +17,7 @@ _Was asked to do a report while implementing_
 - Parameter `min_value` and `max_value` cannot be infinities. 
   Parameters extremal values must be isFinite, but this isn't specified.
 
-- should mention that "floating" windows isn't really expected and the minority case.
+- Should mention that "floating" windows isn't really expected and the minority case.
 
 - On event `try_push`, what I understand is that the event *event is copied, so our queue can be cleared.
   The lifetime of the sysex buffer is unspecified, who owns that? What happens on push. Who is responsible for making the sysex buffer live. Specify that custom events should be self-contained / copyable, and interior pointers are thus disallowed (NOT TRIVIAL).
