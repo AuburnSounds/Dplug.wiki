@@ -4,7 +4,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - Appreciate all the help gotten on the Discord! Thanks to everyone who endured my inquiries.
 
-- Obviously a well-done format, that emphasize and discover very nice patterns of communication for plugin <-> host that will be useful to anyone searching common semantics.
+- Obviously a well-done format, that emphasize and discover very nice patterns of communication for plugin <-> host that will be useful to anyone searching common semantics. In almost all cases the semantics are exactly what I would expect or better.
 
 
 ## Specifics
