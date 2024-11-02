@@ -9,7 +9,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 ## Top 2 concerns
 
-- There is no mention I've seen of compatibility, can something ABI-breaking happen outside a major version? I would hope for none.
+- There is no mention I've seen of compatibility, can something ABI-breaking happen outside a major version? I would hope for none. I probably have missed that.
 
 - No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and well selling less plug-ins in practice.
 
