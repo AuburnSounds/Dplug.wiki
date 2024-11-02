@@ -31,3 +31,4 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and selling less plug-ins in practice.
 
+- There is no mention I've seen of compatibility, can something ABI-breaking happen outside a major version? I would hope for none.
