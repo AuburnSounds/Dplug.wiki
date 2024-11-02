@@ -10,7 +10,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - "floating" windows have little support, and aren't really expected to implement for a plug-in. But I wondered if I MUST support that.
 
-- Specify that custom CLAP events should be self-contained / copyable, and interior pointers are thus disallowed (should be stored as relative offsets). This part is basically oral lore.
+- Specify that custom CLAP events should be self-contained / copyable, and interior pointers are thus disallowed (should be stored as relative offsets). This part is basically oral lore, but I feel an important detail to maintain.
 
 - `clap-validator` handles neither `TODO: Handle 'clap_host_params::rescan()'` nor ` TODO: Handle 'clap_host_params::request_flush()'`, it seems to me it makes some of our tests not pass.
 
