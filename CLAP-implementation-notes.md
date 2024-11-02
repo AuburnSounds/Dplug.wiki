@@ -1,6 +1,13 @@
 _Was asked to do a report while implementing a CLAP client for a plug-in framework._
 
+## General
+
 - Appreciate all the help gotten on the Discord! Thanks to everyone who endured my inquiries.
+
+- Obviously a well-done format, that emphasize and discover very nice patterns of communication for plugin <-> host that will be useful to anyone searching common semantics.
+
+
+## Specifics
 
 - In `clap_audio_port_info_t`, the purpose of `port_type` is obscure. No explanation is given to why it exists. What happens if that field contradicts `channel_count`?
 
