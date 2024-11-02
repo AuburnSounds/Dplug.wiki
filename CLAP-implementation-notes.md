@@ -7,6 +7,13 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 - Obviously a well-done format, that emphasize and discover very nice patterns of communication for plugin <-> host that will be useful to anyone searching common semantics. In almost all cases the semantics are exactly what I would expect or better.
 
 
+## Top 2 concerns
+
+- There is no mention I've seen of compatibility, can something ABI-breaking happen outside a major version? I would hope for none.
+
+- No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and well selling less plug-ins in practice.
+
+
 ## Specifics
 
 - In `clap_audio_port_info_t`, the purpose of `port_type` is obscure. No explanation is given to why it exists. What happens if that field contradicts `channel_count`?
@@ -18,7 +25,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 - "floating" windows have little support, and aren't really expected to implement for a plug-in. But I wondered if I MUST support that.
 
 - Specify that custom CLAP events should be self-contained / copyable, and interior pointers are thus disallowed (should be stored as relative offsets). This part is basically oral lore, but I feel an important detail to maintain.
-
+ 
 - `clap-validator` handles neither `TODO: Handle 'clap_host_params::rescan()'` nor ` TODO: Handle 'clap_host_params::request_flush()'`, it seems to me it makes some of our tests not pass.
 
 - In `clap_preset_discovery_provider_descriptor_t` it's not immediately clear that the `.id` returned should be globally unique. Are those identifers namespaced by the plugin? My understanding is that no, they should be globally unique like plugin IDs. We use `com.company.Plugname.factory`.
@@ -29,6 +36,4 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - Should I declare 1 location for N factory presets (inside plugin binary) or N location of each 1 preset? I assume, the former. Wasted a bit of time on that.
 
-- No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and selling less plug-ins in practice.
 
-- There is no mention I've seen of compatibility, can something ABI-breaking happen outside a major version? I would hope for none.
