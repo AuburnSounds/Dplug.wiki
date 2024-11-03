@@ -7,13 +7,13 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 - Obviously a well-done format, that emphasize and discover very nice patterns of communication for plugin <-> host that will be useful to anyone searching common semantics. In almost all cases the semantics are exactly what I would expect or better. In many cases I want to steal the semantics for Dplug.
 
 
-## Top 2 concerns
+## Top concerns
 
 - There is no mention I've seen of binary compatibility, can something ABI-breaking happen outside a major version? I would hope for none. I probably have missed that. This seems like an evolving format but I tend to do format once and forget about it, it better not be a project (EDIT: so I've seen it in one header file, very nice, I feel it should be a bit more obvious).
 
 - No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and well selling less plug-ins in practice.
 
-- I was told to implement `audio-ports-config` but apparently it is getting replaced by `configurable-audio-ports`. This is a bit messy. Extensions should point to their replacement.
+- I was told to implement `audio-ports-config` but apparently it is getting replaced by `configurable-audio-ports`. This is a bit messy. Extensions should point to their replacement. A missing comment can save days of work.
 
 
 ## Specifics
