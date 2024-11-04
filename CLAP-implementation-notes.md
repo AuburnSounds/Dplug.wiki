@@ -42,5 +42,5 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - `clap-validator` needs a new release, and haven't seen too much action in the last 2 years.
 
-- Sometimes for an unexplainable reason, `clap-validator` has zero output.
+- Sometimes for an unexplainable reason, `clap-validator` and `clap-info` has zero output.
 
