@@ -40,4 +40,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - `clap-validator` and `clap-info` do not test `audio-ports-config` properly, and send bad pointers to adress 0x1. DAW name probing allows to support them...
 
+- `clap-validator` needs a new release, and haven't seen too much action in the last 2 years.
+
+- Sometimes for an unexplainable reason, `clap-validator` has zero output.
 
