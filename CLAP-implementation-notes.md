@@ -38,4 +38,6 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - Should I declare 1 location for N factory presets (inside plugin binary) or N location of each 1 preset? I assume, the former. Wasted a bit of time on that.
 
+- `clap-validator` and `clap-info` do not test `audio-ports-config` properly, and send bad pointers to adress 0x1. DAW name probing allows to support them...
+
 
