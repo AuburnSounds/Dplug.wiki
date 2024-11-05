@@ -42,5 +42,5 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - `clap-validator` needs a new release, and haven't seen too much action in the last 2 years.
 
-- Sometimes for an unexplainable reason, `clap-validator` and `clap-info` has zero output.
+- Sometimes for an unexplainable reason, `clap-validator` and `clap-info` has zero output. To reproduce, return very long strings without terminal zero for your plugin descriptors. This will crash something in clap tools and make them have no output, _while still performing tests_.
 
