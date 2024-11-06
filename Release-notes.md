@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v14.6 (6th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
+    - **NEW** CLAP support with `dplug:clap`.
+
 - Dplug v14.5 (15th Oct 2024) _Supported LDC >= 1.28 and <= 1.36_
     - **NEW** Package `canvasity` provides a new canvas option in addition to `dplug:canvas`. See [Issue 860](https://github.com/AuburnSounds/Dplug/issues/860) for development details. 
       - `distort` example updated to show usage of either `dplug:canvas` or `canvasity`.
