@@ -18,7 +18,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 ## Specifics
 
-- In `clap_audio_port_info_t`, the purpose of `port_type` is obscure. No explanation is given to why it exists. What happens if that field contradicts `channel_count`?
+- In `clap_audio_port_info_t`, the purpose of `port_type` is obscure. No explanation is given to why it exists. What happens if that field contradicts `channel_count`? Only reading `configurable-audio-ports.h` extension seems to enlighten.
 
 - Parameter `min_value` and `max_value` must be `isfinite()`, but this isn't strictly specified.
 
