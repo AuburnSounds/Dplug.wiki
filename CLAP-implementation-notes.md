@@ -13,7 +13,7 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - No host seems to implement `CLAP_PRESET_DISCOVERY_LOCATION_PLUGIN` apart from MultiTrackStudio and `clap-validator`. For us that means getting more emails and well selling less plug-ins in practice.
 
-- I was told to implement `audio-ports-config` but apparently it is getting replaced by `configurable-audio-ports`. This is a bit messy. Extensions should point to their replacement.
+- I was told to implement `audio-ports-config` but apparently it is getting replaced by `configurable-audio-ports`. This is a bit messy. Extensions should point to their replacement. `audio-ports-config` makes a lot of hosts crash in practice.
 
 
 ## Specifics
