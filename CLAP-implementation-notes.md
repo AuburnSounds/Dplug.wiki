@@ -42,3 +42,4 @@ _Was asked to do a report while implementing a CLAP client for a plug-in framewo
 
 - Sometimes for an unexplainable reason, `clap-validator` and `clap-info` has zero output. To reproduce, return very long strings without terminal zero for your plugin descriptors. This will crash something in clap tools and make them have no output, _while still performing tests_.
 
+ - There are two ways to pass transport events in `process`, and one of them is redundant.
