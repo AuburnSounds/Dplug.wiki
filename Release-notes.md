@@ -1,5 +1,8 @@
 ### Release notes
 
+- Dplug v14.7 (15th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
+    - Speed-up all image resize with `stb_image_resize2-d` package. No visual changes.
+
 - Dplug v14.6 (6th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
     - **NEW** CLAP support with `dplug:clap`.
 
