@@ -10,6 +10,9 @@ _Basically our weakness is lack of extensive support for higher channel count an
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
+
+## Maintenance
+- [ ] Adressing this year compat complains
 - [x] Remaining macOS crashes. I think this needs to be "Dplug-winter"-breaking since this can be heavily disrupting to the bottom-line.
 
 ## Future features
