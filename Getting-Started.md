@@ -11,9 +11,6 @@ _In this tutorial, we'll see:_
 
 ### Step 1: Install a D language environment
 
-
-![Dplug logo](https://dplug.org/d.png)
-
 Install a D language compiler.  
 
 > **Specific instructions for Windows.**  
