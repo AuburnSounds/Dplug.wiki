@@ -143,14 +143,16 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 
 **Build the example** with the `dplug-build` command-line:
 ```shell
-dplug-build -c VST3                    # build a VST3 plug-in with the default bitness
-dplug-build -c AU                      # build an AU plug-in with the default bitness (64-bit on macOS)
-dplug-build -c LV2                     # build a LV2 plug-in with the default bitness
-dplug-build -c VST3 -a x86             # build a 32-bit VST3 plug-in
-dplug-build -c VST3 -a x86_64          # build a 64-bit VST3 plug-in
-dplug-build -c VST3 -a x86_64 --final  # build an optimized 64-bit VST3 plug-in
-dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
+dplug-build -c CLAP                 # build a CLAP plug-in
+dplug-build -c VST3                 # build a VST3 plug-in
+dplug-build -c AU                   # build an AU plug-in (macOS only)
+dplug-build -a x86_64               # Specify the x86_64 architecture
+dplug-build --final                 # build an optimized plug-in
+dplug-build -c CLAP -c VST3         # build several formats at once
+dplug-build --help                  # get help for dplug-build
 ```
+
+See the `--help` output of `dplug-build` for an explanation for each flag.
 
 
 ***
