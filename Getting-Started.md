@@ -1,8 +1,8 @@
 _In this tutorial, we'll see:_
-- _how to install a D environment,_
-- _how to build a D program,_
-- _how to build the `dplug-build` tool and its purpose,_
-- _how to build the Dplug examples. We'll build a VST3, Audio Unit and/or LV2 plug-in._
+- _How to install a D environment,_
+- _How to build a D program,_
+- _How to build the `dplug-build` tool and its purpose,_
+- _How to build the Dplug examples. We'll build a CLAP, VST3, and Audio Unit._
 
 
 ***
