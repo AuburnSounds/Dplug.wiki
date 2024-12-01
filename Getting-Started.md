@@ -27,15 +27,15 @@ For other OSes:
 At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
 
 ```shell
-$ dub --version    # the DUB D language package manager
-$ ldc2 --version   # the LDC compiler
+dub --version    # the DUB D language package manager
+ldc2 --version   # the LDC compiler
 ```
 LDC is the recommended compiler for all final builds.
 
 
 A large majority of D programs can be built simply using:
 ```shell
-$ dub
+dub
 ```
 
 That's it! Welcome to D.
@@ -62,8 +62,8 @@ That's it! Welcome to D.
 
 First, make a local copy of the `Dplug` repository:
 ```shell
-$ git clone https://github.com/AuburnSounds/Dplug.git Dplug
-$ cd Dplug
+git clone https://github.com/AuburnSounds/Dplug.git Dplug
+cd Dplug
 ```
 
 - Link: [Dplug Github](https://github.com/AuburnSounds/Dplug)
@@ -76,22 +76,22 @@ $ cd Dplug
 
 Build the `dplug-build` tool, which is necessary to bundle plug-ins into the correct structure.
 ```shell
-$ cd Dplug/tools/dplug-build
+cd Dplug/tools/dplug-build
 ```
 
 From there you can simply build it using:
 ```shell
-$ dub
+dub
 ```
 
 On Linux it is recommended to build `dplug-build` with the LDC compiler.
 ```shell
-$ dub --compiler ldc2
+dub --compiler ldc2
 ```
 
 Once `dplug-build` is built, you can examinate the available possibilities with:
 ```shell
-$ dplug-build --help
+dplug-build --help
 ```
 
 **Put it in your PATH.**
@@ -122,13 +122,13 @@ Go to the ClipIt or the Distort example directory from the fictional company Wit
 
 ```shell
 # a clipper distortion using the `dplug:flat-widgets` set of widgets
-$ cd Dplug/examples/clipit
+cd Dplug/examples/clipit
 
 # a tanh distortion using the `dplug:pbr-widgets` set of widgets
-$ cd Dplug/examples/distort    
+cd Dplug/examples/distort    
 
 # a plug-in that does absolutely nothing
-$ cd Dplug/examples/template
+cd Dplug/examples/template
 ```
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
@@ -143,13 +143,13 @@ Inside the folder, you'll find several directories and files. Below is a breakdo
 
 **Build the example** with the `dplug-build` command-line:
 ```shell
-$ dplug-build -c VST3                    # build a VST3 plug-in with the default bitness
-$ dplug-build -c AU                      # build an AU plug-in with the default bitness (64-bit on macOS)
-$ dplug-build -c LV2                     # build a LV2 plug-in with the default bitness
-$ dplug-build -c VST3 -a x86             # build a 32-bit VST3 plug-in
-$ dplug-build -c VST3 -a x86_64          # build a 64-bit VST3 plug-in
-$ dplug-build -c VST3 -a x86_64 --final  # build an optimized 64-bit VST3 plug-in
-$ dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
+dplug-build -c VST3                    # build a VST3 plug-in with the default bitness
+dplug-build -c AU                      # build an AU plug-in with the default bitness (64-bit on macOS)
+dplug-build -c LV2                     # build a LV2 plug-in with the default bitness
+dplug-build -c VST3 -a x86             # build a 32-bit VST3 plug-in
+dplug-build -c VST3 -a x86_64          # build a 64-bit VST3 plug-in
+dplug-build -c VST3 -a x86_64 --final  # build an optimized 64-bit VST3 plug-in
+dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
 ```
 
 
@@ -192,7 +192,7 @@ _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK
 
 You can build just the plug-in binary with a `dub` command, without using `dplug-build`.
 ```shell
-$ dub -c VST    # choose the "VST" configuration with -c or --config
+dub -c VST    # choose the "VST" configuration with -c or --config
 ```
 It can be useful if your DAW supports plug-ins in a single file.
 
