@@ -24,7 +24,7 @@ For other OSes:
 At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
 
 ```shell
-dub --version    # the DUB D language package manager
+dub  --version   # the DUB D language package manager
 ldc2 --version   # the LDC compiler
 ```
 LDC is the recommended compiler for all final builds.
