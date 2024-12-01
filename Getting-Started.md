@@ -126,6 +126,9 @@ $ cd Dplug/examples/clipit
 
 # a tanh distortion using the `dplug:pbr-widgets` set of widgets
 $ cd Dplug/examples/distort    
+
+# a plug-in that does absolutely nothing
+$ cd Dplug/examples/template
 ```
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
