@@ -161,6 +161,7 @@ $ dplug-build -c VST3 -c LV2 -c AU       # build several formats at once
 From there, you just have to mimick the structure of existing Dplug example to create your own plug-ins.
 Be sure to edit the content of `plugin.json` to avoid unique ID conflicts!
 
+
 ### Individual guides for all formats
 
 Making plug-ins is inextricably tied with the legal requirements of signing SDK licences and agreements. **Do not skip that step. We warmly recommend that you comply with your local laws.**
@@ -187,42 +188,25 @@ _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK
 **If you were to distribute VST2 plug-ins, be aware that you need an agreement with Steinberg.**
 
 
-## Building without `dplug-build` for ease of development
+## Building without `dplug-build`
 
-Use the following command to build a VST 2.4 without `dplug-build`:
+You can build just the plug-in binary with a `dub` command, without using `dplug-build`.
 ```shell
 $ dub -c VST    # choose the "VST" configuration with -c or --config
 ```
-
-**Limitations:**
-- Note that on macOS, a barebones VST2 plug-in will not be usable by hosts except REAPER.
-- A barebones VST3 plug-in is not usable in VST3 hosts and has to be renamed to `.vst3` first, and eventually put into the right system VST3 directory.
-- A barebones LV2, AU or AAX plug-in is not usable in hosts.
-
-If the build is successful, it will generate a new file in the current directory (as opposed to the `builds/` directory that `dplug-build` would use.
+It can be useful if your DAW supports plug-ins in a single file.
 
 
 ## Troubleshooting
 
-### "I get a link error in Windows"
+### "I get a link error in Windows, using LDC"
 
+Most probably the right MSVC runtime, or Windows SDK, is missing.
 Reinstall Dlang following those [steps](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows). 
 
 ### "I get no completion in VSCode"
 
 Look at `code-d`'s debug log.
-
-### "I don't manage to install D!"
-
-In case you encounter an issue while installing D language, post your questions on the D.learn forum:
-https://forum.dlang.org/group/learn
-
-
-### "I don't manage to build arm64 plug-ins" (Mac)
-
- * Use LDC 1.24 or superior: https://github.com/ldc-developers/ldc/releases/
- * Use XCode 12.2 or superior, or a SDK from there.
- * _(for LDC 1.24 only)_ You may have to adapt the SDK path in `etc/ldc2.conf` for target `-mtriple=arm64-apple-macos`.
 
 
 ### "What can I put in `plugin.json`?"
@@ -231,28 +215,3 @@ https://forum.dlang.org/group/learn
 - Most people copy/paste from an example and work from there.
 
 See `plugin.json` schema [here](https://github.com/AuburnSounds/Dplug/blob/master/plugin-schema.json) for all allowed keys.
-
-### "I don't manage to build with LDC" (Windows)
-
-Use any of the following methods:
-* Update to a newer LDC.
-* Run LDC in a 'VS Native/Cross Tools Command Prompt' (LDC checks whether the
-  VSINSTALLDIR environment variable is set).
-  LDC assumes the environment variables are all set up appropriately.
-* Set the LDC_VSDIR environment variable to some Visual Studio/Visual C++ Build
-  Tools installation directory, e.g.,
-  'C:\Program Files (x86)\Microsoft Visual Studio\2017\Community'.
-  LDC will invoke a batch file provided by VS to set up the environment
-  variables for the selected 32/64-bit target platform, which adds an overhead
-  of about 1 second for each linking operation.
-  **You can also set LDC_VSDIR to some non-existing dummy path; LDC will try to
-  auto-detect your latest Visual C++ installation in that case.**
-* Set up the `etc\ldc2.conf` config file and specify the directories containing
-  the MS libs (appending them to the 'lib-dirs' array; check out the LIB
-  environment variable in a VS tools command prompt) as well as the C runtime
-  flavor (e.g., appending '-mscrtlib=libcmt' to the 'switches' array).
-  In case you prefer the MS linker over LLD, add the switch
-'-linker=<path\to\link.exe>'.
-
-The dummy path method is recommended, as it's the most painless.
-Set an envvar `LDC_VSDIR` to some `non-existing path`.
