@@ -17,11 +17,10 @@ _In this tutorial, we'll see:_
 Install a D language compiler.  
 
 > **Specific instructions for Windows.**  
-> Installing D on Windows can be painful if you want to have everything: VisualD, DMD, LDC, debuggers, and support for all architectures.  
+> Installing D on Windows can be painful if you want to have everything: VisualD, LDC, debuggers, and support for all architectures.  
 > Therefore, it is highly recommended to refer to the [Installing Dlang on Windows](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows) article.
 
 For other OSes:
-- [Get DMD  separately](https://dlang.org/)
 - [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
 
 
@@ -29,11 +28,9 @@ At the end of this process, you should have the `dub` tool and a D compiler (LDC
 
 ```shell
 $ dub --version    # the DUB D language package manager
-$ dmd --version    # the DMD compiler
 $ ldc2 --version   # the LDC compiler
 ```
 LDC is the recommended compiler for all final builds.
-DMD _can_ be used in development on Windows to get faster build times.
 
 
 A large majority of D programs can be built simply using:
@@ -203,6 +200,10 @@ If the build is successful, it will generate a new file in the current directory
 
 
 ## Troubleshooting
+
+### "I get a link error in Windows"
+
+Reinstall Dlang following those [steps](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows). 
 
 ### "I get no completion in VSCode"
 
