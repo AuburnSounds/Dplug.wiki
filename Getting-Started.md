@@ -203,23 +203,30 @@ dub -c VST    # choose the "VST" configuration with -c or --config
 It can be useful if your DAW supports plug-ins in a single file.
 
 
+***
+
+
 ## Troubleshooting
 
 _Be sure to check our new page: https://dplug.org/tutorials for any question you may have._
 
-### "I get a link error in Windows, using LDC"
+### ⚠️ "I get a link error in Windows, using LDC"
 
 Most probably the right MSVC runtime, or Windows SDK, is missing.
 Reinstall Dlang following those [steps](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows). 
 
-### "I get no completion in VSCode"
+### ⚠️ "I get no completion in VSCode"
 
 Look at `code-d`'s debug log.
 
 
-### "What can I put in `plugin.json`?"
+### ⚠️ "What can I put in `plugin.json`?"
 
 - It is possible to start a project without a `plugin.json` and work from there using `dplug-build` errors.
 - Most people copy/paste from an example and work from there.
 
 See `plugin.json` schema [here](https://github.com/AuburnSounds/Dplug/blob/master/plugin-schema.json) for all allowed keys.
+
+### ⚠️ "I have another question"
+
+See: https://dplug.org/tutorials
