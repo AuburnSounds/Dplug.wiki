@@ -11,7 +11,9 @@ _In this tutorial, we'll see:_
 
 ### 💠 Step 1: Install a D language environment
 
-Install the LDC language compiler.  
+![](https://upload.wikimedia.org/wikipedia/commons/2/24/D_Programming_Language_logo.svg)
+
+Install the LDC language compiler. LDC is the recommended compiler for Dplug use.
 
 > **Specific instructions for Windows.**  
 > Installing D on Windows can be painful if you want to have everything: VisualD, LDC, debuggers, and support for all architectures.  
@@ -27,7 +29,6 @@ At the end of this process, you should have the `dub` and `ldc2` commands workin
 dub  --version   # the DUB D language package manager
 ldc2 --version   # the LDC compiler
 ```
-LDC is indeed the recommended compiler for all final builds.
 
 
 A large majority of D programs can be built simply using:
@@ -35,7 +36,7 @@ A large majority of D programs can be built simply using:
 dub
 ```
 
-That's it! Welcome to D.
+That's it! Welcome to the D programming language.
 
 > **Specific instructions for macOS Big Sur and M1**  
 > If you are running on Apple Silicon, be sure to use the **Universal** LDC package  _(for LDC version >= 1.30)_.  
@@ -94,13 +95,13 @@ It is recommended to put `dplug-build` in your `PATH`.
   ```
 
 > **Why another build tool?**
->  - `dplug-build` will give to your plug-ins the required structure, necessary for most combinations of plugin format and OS.
->  - `dplug-build` can build plug-ins in different _DUB configurations_ and bitness in the command-line run, and bundle them together in an installer.
->  - `dplug-build` manages code signing and notarization, which is now mandatory for software distribution.
->  - `dplug-build` will fake the `VST2_SDK` environment variable if you don't have a VST2 SDK, so that you can build other formats without compilation errors.
+>  - `dplug-build` give your plug-ins the required file structure.
+>  - `dplug-build` can build plug-ins in different _DUB configurations_ and architectures in a single command-line run, then make an installer.
+>  - `dplug-build` manages code signing and notarization, necessary for wide software distribution.
+>  - `dplug-build` will fake the `VST2_SDK` envvarif you don't have a VST2 SDK, to build other formats without errors.
 
-> **Specific instructions for macOS Big Sur and M1**  
-> `dplug-build` must be built as a x86_64 executable (`dub -a x86_64`)
+> **Specific instructions for macOS Big Sur and superior**  
+> `dplug-build` should be built as a x86_64 executable (`dub -a x86_64`)
 
 
 ***
@@ -111,14 +112,14 @@ It is recommended to put `dplug-build` in your `PATH`.
 Go to the ClipIt or the Distort example directory from the fictional company Witty Audio.
 
 ```shell
+# a simple plug-in that does absolutely nothing
+cd Dplug/examples/template
+
 # a clipper distortion using the `dplug:flat-widgets` set of widgets
 cd Dplug/examples/clipit
 
 # a tanh distortion using the `dplug:pbr-widgets` set of widgets
 cd Dplug/examples/distort    
-
-# a plug-in that does absolutely nothing
-cd Dplug/examples/template
 ```
 
 Inside the folder, you'll find several directories and files. Below is a breakdown of important items and what they are used for.
