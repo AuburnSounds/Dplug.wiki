@@ -9,9 +9,9 @@ _In this tutorial, we'll see:_
 
 ## The basics
 
-### Step 1: Install a D language environment
+### 💠 Step 1: Install a D language environment
 
-Install a D language compiler.  
+Install the LDC language compiler.  
 
 > **Specific instructions for Windows.**  
 > Installing D on Windows can be painful if you want to have everything: VisualD, LDC, debuggers, and support for all architectures.  
@@ -21,13 +21,13 @@ For other OSes:
 - [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
 
 
-At the end of this process, you should have the `dub` tool and a D compiler (LDC and/or DMD).
+At the end of this process, you should have the `dub` and `ldc2` commands working.
 
 ```shell
 dub  --version   # the DUB D language package manager
 ldc2 --version   # the LDC compiler
 ```
-LDC is the recommended compiler for all final builds.
+LDC is indeed the recommended compiler for all final builds.
 
 
 A large majority of D programs can be built simply using:
@@ -42,18 +42,16 @@ That's it! Welcome to D.
 > If the "Universal" build is not available, use the **x86_64** LDC package instead. _(for LDC version < 1.30)_.  
 > Those builds are cross-compilers, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
 > Make sure you are using the `dub` executable from those builds.
-> Please install Xcode 12.2+ too.
 
 > **Specific instruction for Linux**  
-> You might have to install a package to get the X11 development libraries.  
-> **Redhat, Fedora,** etc. => `sudo yum install libX11-dev`  
-> **Ubuntu,** etc. => `sudo apt-get install libX11-dev`  
-> (Reference: https://askubuntu.com/questions/526848/cmake-cant-find-X11)
+> Install the X11 development libraries.  
+>  * Redhat, Fedora => `sudo yum install libX11-dev`  
+>  * Ubuntu => `sudo apt-get install libX11-dev` [AskUbuntu](https://askubuntu.com/questions/526848/cmake-cant-find-X11)
 
 ***
 
 
-### Step 2: Clone the Dplug repository
+### 💠 Step 2: Clone the Dplug repository
 
 ![](https://dplug.org/logo.png)
 
@@ -63,13 +61,13 @@ git clone https://github.com/AuburnSounds/Dplug.git Dplug
 cd Dplug
 ```
 
-- Link: [Dplug Github](https://github.com/AuburnSounds/Dplug)
+- [Dplug Github](https://github.com/AuburnSounds/Dplug)
 
 
 ***
 
 
-### Step 3: Build the `dplug-build` tool
+### 💠 Step 3: Build the `dplug-build` tool
 
 Build the `dplug-build` tool, which is necessary to bundle plug-ins into the correct structure.
 ```shell
@@ -79,11 +77,6 @@ cd Dplug/tools/dplug-build
 From there you can simply build it using:
 ```shell
 dub
-```
-
-On Linux it is recommended to build `dplug-build` with the LDC compiler.
-```shell
-dub --compiler ldc2
 ```
 
 Once `dplug-build` is built, you can examinate the available possibilities with:
@@ -113,7 +106,7 @@ It is recommended to put `dplug-build` in your `PATH`.
 ***
 
 
-### Step 4: Examine and build an example plug-in
+### 💠 Step 4: Examine and build an example plug-in
 
 Go to the ClipIt or the Distort example directory from the fictional company Witty Audio.
 
@@ -155,13 +148,26 @@ See the `--help` output of `dplug-build` for an explanation for each flag.
 ***
 
 
+### 💠 Step 5: Make your own plug-in 🚀
+
+ - Copy one fo the example in your repositery.
+ - Open `dub.json`:
+      * Change "name" to any name
+      * Change dependencies specifications from `"path"`-based to "~>MAJOR.0" like in the Template example. **That way your plug-in can be located anywhere**.
+      * Adjust the `"configurations"` to support the formats you really want.
+ - Open `plugin.json`:
+      * Change the vendor name, the unique ID, etc.
+ - Type `dplug-build` to build with the first configuration.
+
+***
+
+
 ## Going further
 
-From there, you just have to mimick the structure of existing Dplug example to create your own plug-ins.
-Be sure to edit the content of `plugin.json` to avoid unique ID conflicts!
+### 💡Inline documentation
+- Doc comments generated documentation: https://dplug.dpldocs.info/dplug.html 
 
-
-### Individual guides for all formats
+### 💡Individual guides for all formats
 
 Making plug-ins is inextricably tied with the legal requirements of signing SDK licences and agreements. **Do not skip that step. We warmly recommend that you comply with your local laws.**
 
@@ -173,7 +179,7 @@ Making plug-ins is inextricably tied with the legal requirements of signing SDK 
 
 
 
-### Building VST 2.4 plug-ins
+### 💡Building VST 2.4 plug-ins
 
 In order to build VST2 plug-ins with Dplug, you need to setup the VST2 SDK on your machine.
 https://www.steinberg.net/en/company/developers.html
@@ -187,7 +193,7 @@ _Example:_ `export VST2_SDK=/Users/MyName/vstsdk3610_11_06_2018_build_37/VST_SDK
 **If you were to distribute VST2 plug-ins, be aware that you need an agreement with Steinberg.**
 
 
-## Building without `dplug-build`
+### 💡Building without `dplug-build`
 
 You can build just the plug-in binary with a `dub` command, without using `dplug-build`.
 ```shell
@@ -197,6 +203,8 @@ It can be useful if your DAW supports plug-ins in a single file.
 
 
 ## Troubleshooting
+
+_Be sure to check our new page: https://dplug.org/tutorials for any question you may have._
 
 ### "I get a link error in Windows, using LDC"
 
