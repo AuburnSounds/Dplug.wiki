@@ -42,8 +42,8 @@ That's it! Welcome to the D programming language.
 > If you are running on Apple Silicon, be sure to use the **Universal** LDC package  _(for LDC version >= 1.30)_.  
 > If the "Universal" build is not available, use the **x86_64** LDC package instead. _(for LDC version < 1.30)_.  
 > Those builds are cross-compilers, able to target both x86_64 and arm64, with flags `-a x86_64` and `-a arm64-apple-macos` respectively.
-> Make sure you are using the `dub` executable from those builds.
-> **Since macOS 10.15 Sequoia** running a D compiler got harder. First try to run `ldc2` and `dub` binary, then unblock them from System Settings > Privacy and Security and click "run anyway".
+> Make sure you are using the `dub` executable from those builds.  
+> **Since macOS 10.15 Sequoia**: Running a D compiler got harder. First try to run `ldc2` and `dub` binary, then unblock them from System Settings > Privacy and Security and click "run anyway".
 
 > **Specific instruction for Linux**  
 > Install the X11 development libraries.  
