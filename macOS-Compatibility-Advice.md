@@ -23,6 +23,11 @@ _This page gathers all you need to know to properly support the widest array of 
 
 _These are the individual constraints per macOS version. The intersection of which gives the above recommendations. This only lists the known constraints, and some of them were forgotten along the years._
 
+- **macOS 15 Sequoia** _(released 16 September 2024)_
+  * **As a target:** Xcode >= 13.
+  * **As a target:** LDC >= 1.28.
+  * **As a build platform:** WARNING Running a D compiler got harder. First try to run them, them unblock them from `System Settings > Privacy and Security` and click "run anyway".
+
 - **macOS 14 Sonoma** _(released 26 September 2023)_
   * **As a target:** Xcode >= 13.
   * **As a target:** LDC >= 1.28.
