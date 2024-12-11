@@ -6,7 +6,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2024
 
-_Basically our weakness is lack of extensive support for higher channel count and buses and sidechain. But also that it's not really easy to make complicated UI with the existing layout system, which is not compositional._
+_Basically our weakness is lack of extensive support for higher channel count and buses and sidechain. But also that it's not really easy to make complicated UI with the existing layout system, which is not compositional. Website was redone, and very nice features added in 2024._
 
 ## Finishing features (Medium priority)
 - [ ] MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)
@@ -19,7 +19,7 @@ _Basically our weakness is lack of extensive support for higher channel count an
 - [x] ability to use redub in dplug-build
 - [x] Easier Faust integration. dplug-build support .dsp, parameter updates, perhaps UI
 - [x] Port of canvas_ity, for another canvas API that can do more but more slowly
-- [x] CLAP, since it will be in JUCE and FLStudio it changes everything => ok, done
+- [x] CLAP format, since it will be in JUCE and FLStudio it changes everything => ok, done
 - ~~[ ] Need to improve compat: AUv3 and/or Windows arm64~~ => well, arm64 doesn't seem ready at all for anyone, POSTPONED
 - ~~[ ] Buses, channel layouts and sidechain. Can we have a transition path for a better dplug:client?~~ POSTPONED
 - ~~[ ] I'd like to adopt the layout model of Flutter. `reflow` semantics would be a bit different. This needs not to break anything.~~ POSTPONED
