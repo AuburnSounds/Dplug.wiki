@@ -17,7 +17,7 @@ _Basically our weakness is lack of extensive support for higher channel count an
 
 ## Future features
 - [x] ability to use redub in dplug-build
-- [ ] Easier Faust integration. dplug-build support .dsp, parameter updates, perhaps UI
+- [x] Easier Faust integration. dplug-build support .dsp, parameter updates, perhaps UI
 - [x] Port of canvas_ity, for another canvas API tat can do more but more slowly
 - [x] CLAP, since it will be in JUCE and FLStudio it changes everything => ok, done
 - ~~[ ] Need to improve compat: AUv3 and/or Windows arm64~~ => well, arm64 doesn't seem ready at all for anyone, POSTPONED
