@@ -69,6 +69,9 @@ In particular:
  - the larger potential highlights might need a larger value for `setUpdateMargin`.
 As such, it is heavily recommended to check the new look with a large display.
 
+# Accepted Dplug's Options
+
+_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
 
 
 ## `VST3MIDICC`
@@ -88,14 +91,6 @@ As such, it is heavily recommended to check the new look with a large display.
   So this is considered **BREAKING** for user sessions, for lack of extensive testing.
 
 **Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
-
-
-
-
-
-# Accepted Dplug's Options
-
-_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
 
 
 ## `BinState`
