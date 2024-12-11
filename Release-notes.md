@@ -1,5 +1,7 @@
 ### Release notes
 
+- Dplug v15.0 (unreleased WIP) _Supported LDC >= 1.28 and <= 1.40_
+
 - Dplug v14.7 (15th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
     - Speed-up all image resize by 2.2x with `stb_image_resize2-d` package. No visual changes.
       Resizing a plug-in window is now visibly faster. See Issue 848 for details.
