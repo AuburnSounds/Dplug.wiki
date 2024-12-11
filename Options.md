@@ -90,6 +90,14 @@ As such, it is heavily recommended to check the new look with a large display.
 **Take-away**: Enable this for new plug-ins not yet in the wild, that needs MIDI input. If a plugin doesn't have MIDI input, whereas or not this is enabled is indifferent.
 
 
+
+
+
+# Accepted Dplug's Options
+
+_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
+
+
 ## `BinState`
 
 **Name:** `futureBinState` or `legacyBinState`
@@ -131,12 +139,6 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
 **Moreover, using this option breaks option `legacyMouseOver`.**
 
 **Take-away**: **Check your UIs (drag everything)** when upgrading to this option, or use `legacyMouseDrag`. Especially the more complex widgets are at risk of breaking. **WARNING: this is quite tricky to test for, you should also try multiple instances and avoid `futureMouseDrag` until you get time for testing.**
-
-
-
-# Accepted Dplug's Options
-
-_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
 
 
 ## `VST2Chunks`
