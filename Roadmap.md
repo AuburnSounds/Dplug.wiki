@@ -75,7 +75,7 @@ _Retrospective: We didn't finish all items at all, but the early year had very s
 **Long-term strategy**
 Dplug would need:
 - a WebASM compatible runtime
-- a good color abstraction
+- ~~a good color abstraction~~ => `colors`
 - a good font abstraction
 - a good audio buffers abstraction 
 - a good abstraction for VFS
