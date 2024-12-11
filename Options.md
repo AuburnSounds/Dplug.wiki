@@ -102,11 +102,11 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
 
 **Introduced in:** Dplug v14
 
-**Made default in:** Not default yet.
+**Made default in:** Dplug v15
 
 **What is breaking?**
   Plug-in with and without `BinState` are supposed to be incompatible.
-  Normally going with `BinState` should not break sessions made with a plugin without `BinState`, but this hasn't been tested very much. Once you begin to save extra chunks of data, you can't opt out of `BinState`.
+  Going with `BinState` should not break sessions made with a plugin without `BinState`. Once you begin to save extra chunks of data, you can't opt out of `BinState`. However `BinState` is incompatible with VST2 plug-ins without chunks. If you were using `legacyVST2Chunks`, then start using `legacyBinState`.
 
 **Take-away**: Read the documentation of `Client.saveState` and `Client.loadState` in [`client.d`](https://github.com/AuburnSounds/Dplug/blob/master/client/dplug/client/client.d) and be wary of concurrency. This is a treacherous API right now. Also look at the `examples/distort` to see how to use the new callbacks.
 
@@ -119,7 +119,7 @@ Those two callbacks respectively emit or parse an extra chunk of arbitrary binar
 
 **Introduced in:** Dplug v12
 
-**Made default in:** Not default yet.
+**Made default in:** Dplug v15
 
 **What is breaking?**
   
