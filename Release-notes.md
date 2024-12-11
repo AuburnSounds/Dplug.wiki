@@ -1,7 +1,8 @@
 ### Release notes
 
 - Dplug v15.0 (unreleased WIP) _Supported LDC >= 1.28 and <= 1.40_
-  - **BREAKING** Option `futureBinState` is now default. Use `legacyBinState` version identifier to revert to the old behaviour. Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.  
+  - **BREAKING** Option `futureMouseDrag` is now default. Use `legacyMouseDrag` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
+  - **BREAKING** Option `futureBinState` is now default. Use `legacyBinState` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**  
     **tl;dr** This is safe and doesn't break user sessions. **Except** `futureBinState` is incompatible with `legacyVST2Chunks`. If you were using VST2 with `legacyVST2Chunks`, keep using it and use `legacyBinState`.
 
 - Dplug v14.7 (15th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
