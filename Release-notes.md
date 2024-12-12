@@ -1,6 +1,7 @@
 ### Release notes
 
 - Dplug v15.0 (unreleased WIP) _Supported LDC >= 1.28 and <= 1.40_
+  - **BREAKING** Can't do 32-bit x86 plugins with Dplug anymore.
   - **BREAKING** Option `futureMouseDrag` is now default. Use `legacyMouseDrag` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
   - **BREAKING** Option `futureVST3MIDICC` is now default. Use `legacyVST3MIDICC` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
   - **BREAKING** Option `futureBinState` is now default. Use `legacyBinState` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**  
