@@ -82,7 +82,7 @@ _These options are now the default. But you can define the `legacyXXX` version i
 
 **Introduced in:** Dplug v14
 
-**Made default in:** Not default yet.
+**Made default in:** Dplug v15
 
 **What is breaking?**
   Plug-in will expose 2080 fake parameters to the host, in order to support VST3 MIDI CC in the traditional way.
