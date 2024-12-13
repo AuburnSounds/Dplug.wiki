@@ -5,7 +5,7 @@
   - **BREAKING** Option `futureMouseDrag` is now default. Use `legacyMouseDrag` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
   - **BREAKING** Option `futureVST3MIDICC` is now default. Use `legacyVST3MIDICC` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
   - **BREAKING** Option `futureBinState` is now default. Use `legacyBinState` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**  
-    **tl;dr** This is safe and doesn't break user sessions. **Except** `futureBinState` is incompatible with `legacyVST2Chunks`. If you were using VST2 with `legacyVST2Chunks`, keep using it and use `legacyBinState`.
+    **tl;dr** `futureBinState` is safe and doesn't break user sessions, **except** `futureBinState` is incompatible with `legacyVST2Chunks`. If you were using VST2 with `legacyVST2Chunks`, keep using it and use `legacyBinState`, because that one breaks user sessions.
 
 - Dplug v14.7 (15th Nov 2024) _Supported LDC >= 1.28 and <= 1.36_
     - Speed-up all image resize by 2.2x with `stb_image_resize2-d` package. No visual changes.
