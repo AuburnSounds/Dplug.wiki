@@ -35,7 +35,10 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   ```
   This JSON file can be open in [https://ui.perfetto.dev/](https://ui.perfetto.dev/) or `chrome://tracing/` to explore visually the UI CPU consumption.
 
-
+## `version(Dplug_RightClickMoveWidgets)`
+- **Goal:** Move widgets with right-click, resize with SHIFT + right-click.
+- **Usage:** 
+  In your `dub.json` add `"Dplug_RightClickMoveWidgets"` to the list of version identifiers.
 
 ## `version(Dplug_MouseWheelOutsideWindow)`
 
