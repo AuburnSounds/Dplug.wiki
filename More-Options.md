@@ -13,7 +13,7 @@ They are implemented as `version` identifiers, like the other Dplug Options.
 
 ## `version(Dplug_ProfileUI)`
 
-- **Goal:** Produce a flame graph to benchmark your UI.
+- **Goal:** Produce a flame graph to benchmark your UI. Development purpose.
 
 - **Usage:** 
   In your `dub.json` add `"Dplug_ProfileUI"` to the list of version identifiers.
@@ -36,12 +36,12 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   This JSON file can be open in [https://ui.perfetto.dev/](https://ui.perfetto.dev/) or `chrome://tracing/` to explore visually the UI CPU consumption.
 
 ## `version(Dplug_RightClickMoveWidgets)`
-- **Goal:** Move widgets with right-click, resize with SHIFT + right-click.
+- **Goal:** Move widgets with right-click, resize with SHIFT + right-click. Development purpose.
 - **Usage:** 
   In your `dub.json` add `"Dplug_RightClickMoveWidgets"` to the list of version identifiers.
 
 ## `version(Dplug_EnterReloadBackgrounds)`
-- **Goal:** Fast edit/reload workflow for background images.
+- **Goal:** Fast edit/reload workflow for background images. Not for production release. Development purpose.
 - **Usage:** 
   In your `dub.json` add `"Dplug_EnterReloadBackgrounds"` to the list of version identifiers.
   Tweak your pathes in `FlatBackgroundGUI` and `PBRBackgroundGUI` instantiations.
