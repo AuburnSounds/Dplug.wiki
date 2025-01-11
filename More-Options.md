@@ -40,6 +40,14 @@ They are implemented as `version` identifiers, like the other Dplug Options.
 - **Usage:** 
   In your `dub.json` add `"Dplug_RightClickMoveWidgets"` to the list of version identifiers.
 
+## `version(Dplug_EnterReloadBackgrounds)`
+- **Goal:** Fast edit/reload workflow for background images.
+- **Usage:** 
+  In your `dub.json` add `"Dplug_EnterReloadBackgrounds"` to the list of version identifiers.
+  Tweak your pathes in `FlatBackgroundGUI` and `PBRBackgroundGUI` instantiations.
+  Press ENTER to reload background from image files.
+
+
 ## `version(Dplug_MouseWheelOutsideWindow)`
 
 - **Goal:** (Windows only) Hook the mouse callback so that you can **use mouse wheel while dragging outside of the plugin window boundaries**. This is most useful for eg. EQ plugins where you would want to use mouse wheel while dragging a point out of the plugin window.  
