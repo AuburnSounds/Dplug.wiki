@@ -19,7 +19,8 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one!  
       _Caution, as it is very easy to grossly underestimate this value._
 - [ ] Have you checked reported latency with the `latency-check` tool?
-- [ ] Does your plug-in work in mono? It's nice for being listed in Logic. 
+- [ ] Does your plug-in work in mono? It's nice for being listed in Logic.   
+
       Protocol to instantiate mono plug-in in Orion:
        - build a plugin that does only 1-1, disable 2-2
        - instantiate mono synth (or mono sample in supposedly newer DAW)
