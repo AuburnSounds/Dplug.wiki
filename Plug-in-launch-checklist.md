@@ -19,6 +19,11 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Did you implement a `tailSizeInSeconds` override yet? Don't leave the default one!  
       _Caution, as it is very easy to grossly underestimate this value._
 - [ ] Have you checked reported latency with the `latency-check` tool?
+- [ ] Does your plug-in work in mono? It's nice for being listed in Logic. 
+      Protocol to instantiate mono plug-in in Orion:
+       - build a plugin that does only 1-1, disable 2-2
+       - instantiate mono synth (or mono sample in supposedly newer DAW)
+       - insert as insert
 - [ ] Does your plug-in work in a sampling-rate as low as 11050 Hz? This is important for `auvaltool` validation.
 - [ ] If you were using live-reload, have you disable Wren live-reload (with filesystem path) for release?
 - [ ] (for an effect plug-in) Does your plugin support 1-1 or 1-2? Else Logic users may have trouble finding it to instantiate.
