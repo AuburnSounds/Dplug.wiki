@@ -2,7 +2,7 @@
 
 Dplug supports the creation of VST2 plugins based on *VST Plug-In Interface Technology by Steinberg Media Technologies GmbH*.
 
-**Note: as a new entrant in the plugin market, in no way, shape or form, should you release VST2 plug-ins. It won't bring you any advantage.
+**Note: as a new entrant in the plugin market, in no way, shape or form, should you release VST2 plug-ins in the public. It won't bring you any advantage.
 It actually prevents Dplug from evolving and has been abandoned by almost all players. However it can be useful for your tooling since hosting VST2 is super simple.**
 
 ## Step 1. Setting up your environment to support VST2
