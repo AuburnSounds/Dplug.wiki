@@ -9,8 +9,7 @@ Dplug supports the creation of VST2 plugins based on *VST Plug-In Interface Tech
 The plugin interfaces (required!) are missing.
 > See: https://www.steinberg.net/en/newsandevents/news/newsdetail/article/vst-2-coming-to-an-end-4727.html
 
-> **VST SDK v3.6.10** is the latest version suitable.
-> <br/>Starting with *VST SDK v3.6.11* those VST2 plugin interfaces are removed.
+> It is impossible for a new player to distribute VST2 anymore, however for Dplug it's useful since we don't have any other way to host plugins yet.
 
 For legal reasons Dplug cannot ship with the proprietary *VST2_SDK*. Instead the said SDK must be provided by Dplug users.
 
