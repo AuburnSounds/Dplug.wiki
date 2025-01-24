@@ -2,6 +2,8 @@
 
 Dplug supports the creation of VST2 plugins based on *VST Plug-In Interface Technology by Steinberg Media Technologies GmbH*.
 
+**Note: as a new entrant in the plugin market, in no way, shape or form, should you release VST2 plug-ins. It won't bring you any advantage.
+It actually prevents Dplug from evolving and has been abandoned by almost all players. However it can be useful for your tooling since hosting VST2 is super simple.**
 
 ## Step 1. Setting up your environment to support VST2
 
@@ -47,34 +49,20 @@ reboot
 
 ## Step 2. Modifying `dub.json`
 
-_(Dplug v11)_ Add a `dplug:vst2` dependency in your plugin's `dub.json`
+_(Dplug v15)_ Add a `dplug:vst2` dependency in your plugin's `dub.json`
 
 ```json
 "dependencies":
 {
-    "dplug:vst2": "~>11.0"
+    "dplug:vst2": "~>15.0"
 }
 ```
-
-_(Dplug v10)_ Add a `dplug:vst` dependency in your plugin's `dub.json`
-
-eg:
-```json
-"dependencies":
-{
-    "dplug:vst": "~>10.0"
-}
-```
-
 
 ## Step 3. VST2 Configuration
 
-> Initially, Dplug didn't have VST3 support. That's why *VST2* was usually referred to as *VST* (no version number) in Dplug.
-> Since Dplug v11, all names have been mentioning either VST2 or VST3 explicitly.
+Add a configuration with a name starting with `VST2` in your plugin project.
 
-Add a configuration with a name starting with `VST2` in your plugin project (or just `VST` for DPlug <= v10)
-
-Dplug v11:
+Dplug v15:
 ```json
 "configurations": [
     {
@@ -83,19 +71,6 @@ Dplug v11:
         "targetType": "dynamicLibrary",
         "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst2.lst", "-dead_strip" ],
         "lflags-linux-ldc": [ "--version-script=module-vst2.ver" ]
-    }
-]
-```
-
-Dplug v10:
-```json
-"configurations": [
-    {
-        "name": "VST-PLATINUM-EDITION",
-        "versions": ["VST"],
-        "targetType": "dynamicLibrary",
-        "lflags-osx-ldc": [ "-exported_symbols_list", "module-vst.lst", "-dead_strip" ],
-        "lflags-linux-ldc": [ "--version-script=module-vst.ver" ]
     }
 ]
 ```
