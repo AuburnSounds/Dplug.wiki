@@ -2,8 +2,8 @@ Making a Windows or Mac installer is supported by calling `dplug-build` with the
 
 > Example:
 > ```sh
-> # Build all those formats, in 64-bit and 32-bit, bundles in an installer.
-> dplug-build -a all --final -c VST2-FULL -c VST3-FULL --installer
+> # Build CLAP and VST3, in all available architectures, bundles in an installer.
+> dplug-build -a all --final -c CLAP -c VST3 --installer
 > ```
 
 - **macOS:** This creates a `.pkg` file on macOS with all selected artifacts.  
@@ -11,7 +11,7 @@ _For Mac you will need to [notarize](./Notarization-Guide) that installer next, 
 
 - **Windows:** This creates a `.exe` NSIS installer on Windows. 
 
-- **Linux:** No `--installer` support.
+- **Linux:** No `--installer` support. You're on your own here!
 
 
 # Windows installer
@@ -19,15 +19,16 @@ _For Mac you will need to [notarize](./Notarization-Guide) that installer next, 
 ## What `dplug-build --installer` does
 
 Using the `--installer` flag in `dplug-build` performs the following actions:
-- Generates a NSIS script, then execute it
-- Uses `signtool` from the Windows SDK to sign the resulting `.exe`
+- Generates a NSIS script, then execute it to create an installer.
+- Uses `signtool` from the Windows SDK to sign the resulting `.exe`.  
+  _For example put this in your PATH: `C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64\`_
 
 
 ## Requirements
 
 - You'll need a `dplug-build` built from the Dplug version you use in your plug-in.
 - Everything is signed with timestamps, so you can optionally sign your installer (recommended).
- - Windows 10 SDK must be installed
+- Windows 10 SDK must be installed, typically with the VS installer (advice: on arm64, still )
 - Must append path to `signtool.exe` to `PATH` variable
 - NSIS must be installed (download it here => https://nsis.sourceforge.io/Main_Page)
 - Must append path to `makensis.exe` to `PATH` variable
