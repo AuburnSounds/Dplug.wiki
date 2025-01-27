@@ -13,7 +13,7 @@ _This page gathers all you need to know to properly support the widest array of 
    * LDC 1.28 to 1.40 for `arm64` for macOS 12.0+ support.
    * LDC 1.28/1.29 for `x86_64` for macOS 10.15 or earlier.
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
-   * Build with Xcode 13 to Xcode 16., Xcode 16 tested to target Catalina 10.15, unknown for lower.
+   * Build with Xcode 13 to Xcode 16, Xcode 16 tested to target Catalina 10.15, unknown for lower.
    * Use Dplug **v14.3** or later to have the `--compiler-x86_64` flag and various macOS fixes. Else, build all with LDC 1.28/1.29.
    * Use Monterey to Sonoma as build platform.
    * Do not enable AVX instructions or later instructions. Going above SSE3 is dangerous.
@@ -46,24 +46,24 @@ _These are the individual constraints per macOS version. The intersection of whi
   * **As a target:** LDC >= 1.28.
 
 - **macOS 10.15 Catalina** _(released October 7, 2019)_
-  * **As a target:** Xcode >= 13, Xcode <= 14.
+  * **As a target:** Xcode >= 13, Xcode <= 16.
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
   * **As a target:** Starting with Catalina, software should be notarized to avoid a warning. And since Nov 2023, **notarization with `notarytool` requires Xcode 13.0+ (Monterey).**
   * **As a build platform:** This is the lowest macOS that can target `arm64` (Catalina can run XCode 12), but cannot notarize anymore other than copying the `notarytool` executable.
 
 - **macOS 10.14 Mojave** _(released September 24, 2018)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
-  * **As a target:** Xcode <= 14.
+  * **As a target:** Xcode <= 14, possibly <= 16?
   * **As a target:** Starting with Mojave, software should be codesigned to avoid a warning. 
   * **As a build platform:** Don't use anything <= 10.14 to release macOS software, else you can't have `arm64` support.
 
 - **macOS 10.13 High Sierra** _(released September 25, 2017)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
-  * **As a target:** Xcode <= 14.
+  * **As a target:** Xcode <= 14, possibly <= 16?
 
 - **macOS 10.12 Sierra** _(released September 20, 2016)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
-  * **As a target:** Xcode <= 14.
+  * **As a target:** Xcode <= 14, possibly <= 16?
 
 - **macOS 10.11 El Capitan** _(released September 30, 2015)_
   * **As a target:** LDC >= 1.28, LDC <= 1.29.
