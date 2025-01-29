@@ -43,7 +43,7 @@ When everything fails, you can use the `OutputDebugMessageA` Win32 API as a sort
 
 ### Break this glass if you can't debug on macOS
 
-**tl;dr Use** `dplug.core.nogc.debugLog` **for printf-debugging**.
+**tl;dr Use** `dplug.core.nogc.debugLog(f)` **for printf-debugging**.
 
 LLDB usually saves the day.
 `lldb -- /Applications/MyHost.app` will launch a LLDB session from the command-line.
