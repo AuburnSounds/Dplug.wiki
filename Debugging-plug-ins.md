@@ -8,6 +8,7 @@ Launch a host program from there. You are now attached.
 
 - Get Visual Studio here: https://visualstudio.microsoft.com/
 - Get VisualD here: http://rainers.github.io/visuald/visuald/StartPage.html or with the D installer.
+- **For Windows arm64**, see the tutorial here: https://github.com/dlang/visuald/issues/290#issuecomment-2621878147
 
 ### With Visual Studio Code on macOS
 
