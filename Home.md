@@ -26,7 +26,7 @@ Welcome to the Dplug Wiki!
 
 ## Documentation
 
-- [dplug.dpldocs.info](http://dplug.dpldocs.info/dplug.html) _Inline documentation_
+- [dplug.dpldocs.info](https://dplug.dpldocs.dlang.org/dplug.html) _Inline documentation_
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
