@@ -12,6 +12,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 _Basically our weakness is lack of extensive support for higher channel count and buses and sidechain. But also that it's not really easy to make complicated UI with the existing layout system, which is not compositional. Website was redone, and very nice features added in 2024._
 
 ## Finishing features (Medium priority)
+- [x] Resize was finally fixed for many hosts!
 - [x] ~~MIDI output for AUv2 (if/when SMAOLAB decides to do a drum machine)~~ not done
 
 ## Maintenance
