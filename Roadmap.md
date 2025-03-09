@@ -3,6 +3,9 @@ This is the current state of Dplug's priorities as seen by Dplug contributors.
 
 Note that product roadmap sometimes takes priority for Dplug contributors. There is no firm guarantee every listed item will get worked on. It is open source, you can work on it too.
 
+# 2025
+
+- [ ] Need to adopt `nurt`. libc and druntime size are constantly growing and this is a problem for CO2 and server costs. We need to cut the disease at the root.
 
 # 2024
 
