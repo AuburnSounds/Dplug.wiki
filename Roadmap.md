@@ -6,6 +6,7 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 # 2025
 
 - [ ] Need to adopt `nurt`. libc and druntime size are constantly growing and this is a problem for CO2 and server costs. We need to cut the disease at the root.
+- [ ] Fix the mouse cursors mess
 
 # 2024
 
