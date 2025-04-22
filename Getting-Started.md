@@ -139,6 +139,7 @@ dplug-build -c CLAP                 # build a CLAP plug-in
 dplug-build -c VST3                 # build a VST3 plug-in
 dplug-build -c AU                   # build an AU plug-in (macOS only)
 dplug-build -a x86_64               # Specify the x86_64 architecture
+dplug-build -a arm64-apple-macos    # Specify the Apple Silicon architecture
 dplug-build --final                 # build an optimized plug-in
 dplug-build -c CLAP -c VST3         # build several formats at once
 dplug-build --help                  # get help for dplug-build
