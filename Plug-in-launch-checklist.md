@@ -34,7 +34,6 @@ There are many things to do before releasing a brand new plug-in. Here is an exa
 - [ ] Typical failure point: Not launching on Linux
 - [ ] Typical failure point: Not launching on Rosetta
 - [ ] Typical failure point: Not launching on arm64
-- [ ] Typical failure point: Not launching on Windows 32-bit (if needed)
 
 ## Performance
 - [ ] Have you profiled and optimized your plug-in DSP? 
