@@ -10,7 +10,7 @@ _This page gathers all you need to know to properly support the widest array of 
 ## Aggregated Advice for maximum coverage
 
 - **Currently recommended for Linux:** _Last Update: 30th Aug 2025_
-   * LDC 1.28 to 1.40 for Linux x86_64, building on Ubuntu 22.04.
+   * LDC 1.28 to 1.40 for Linux `x86_64`, building on Ubuntu 22.04.
 
 - **Currently recommended for Mac:** _Last Update: 5th Dec 2023_ 
    * LDC 1.28 to 1.40 for `arm64` for macOS 12.0+ support.
