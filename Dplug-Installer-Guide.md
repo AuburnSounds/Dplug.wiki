@@ -73,8 +73,11 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 ```json
 --- plugin.json ---
 "developerIdentity-windows": "name of certificate", 
+"certThumbprint-windows": "<thumb-print of certificate in certmgr.msc>"
 ```
 This is the name of the certificate in your `certmgr.msc`. When present, this overrides `"keyFile-windows"` which is then unused.
+
+> **Recommended:** Use `"certThumbprint-windows"` and fill it with the "digital thumbprint" in the certificate's Details menu.
 
 ## Timestamp server
 
