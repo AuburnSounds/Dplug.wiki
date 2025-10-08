@@ -68,7 +68,7 @@ Password for PFX/.p12 keyfile. **Use an $ENVVAR here. Can be the special value**
 "keyPassword-windows": "$MY_CERT_PASSWORD", 
 ```
 
-## Choice B: Code-signing with a cloud signing method (eg: Certum)
+## Choice B: Code-signing with a cloud signing method (eg: Certum, RECOMMENDED)
 
 ```json
 --- plugin.json ---
