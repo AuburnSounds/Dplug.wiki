@@ -5,7 +5,7 @@
     - `dplug:au`, 
     - `dplug:clap`, 
     - `dplug:lv2`, 
-    - `dplug:flp` got merged into a new sub-package: `dplug:formats`.
+    - `dplug:flp` got merged into a new sub-package: `dplug:formats`.  
     Update your `dub.json` to depend on `dplug:formats` if one of those formats is needed.
     DUB configurations don't change.
   - **BREAKING** Option `futurePBREmissive` is now default. Use `legacyPBREmissive` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
