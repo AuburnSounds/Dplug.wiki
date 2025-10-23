@@ -11,7 +11,7 @@
   - **BREAKING** Option `futurePBREmissive` is now default. Use `legacyPBREmissive` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
   - **BREAKING** 
      - `sensivity` removed from FlatKnob and FlatSlider constructors.
-     - Sensitivity is now a `@ScriptProperty`, correctly named `sensitivity`. It's a regular member variables, not setter/getter.
+     - Sensitivity is now a `@ScriptProperty`, correctly named `sensitivity`. It's a regular member variable, not setter/getter.
      - `defaultSensivity` is gone.
 
 - Dplug v15.0 (12th Dec 2024) _Supported LDC >= 1.28 and <= 1.40_
