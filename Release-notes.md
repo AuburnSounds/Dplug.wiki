@@ -1,5 +1,19 @@
 ### Release notes
 
+- Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.28 and <= 1.41_
+  - **BREAKING** For reducing the number of sub-packages:
+    - `dplug:au`, 
+    - `dplug:clap`, 
+    - `dplug:lv2`, 
+    - `dplug:flp` got merged into a new sub-package: `dplug:formats`.
+    Update your `dub.json` to depend on `dplug:formats` if one of those formats is needed.
+    DUB configurations don't change.
+  - **BREAKING** Option `futurePBREmissive` is now default. Use `legacyPBREmissive` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
+  - **BREAKING** 
+     - `sensivity` removed from FlatKnob and FlatSlider constructors.
+     - Sensitivity is now a `@ScriptProperty`, correctly named `sensitivity`. It's a regular member variables, not setter/getter.
+     - `defaultSensivity` is gone.
+
 - Dplug v15.0 (12th Dec 2024) _Supported LDC >= 1.28 and <= 1.40_
   - **BREAKING** Can't do 32-bit x86 plugins with Dplug anymore.
   - **BREAKING** Option `futureMouseDrag` is now default. Use `legacyMouseDrag` version identifier to revert to the old behaviour. **Please read [Options](https://github.com/AuburnSounds/Dplug/wiki/Options) for details.**
