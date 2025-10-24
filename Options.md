@@ -46,6 +46,11 @@ These options will be the default in the future. You can define the `futureXXX` 
                Update your dub recipe, and **rebuild `dplug-build` on Windows** to use `futureVST3FolderWindows`.
 
 
+# Accepted Dplug's Options
+
+_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
+
+
 ## `PBREmissive`
 
 **Name:** `futurePBREmissive` or `legacyPBREmissive`
@@ -54,7 +59,7 @@ These options will be the default in the future. You can define the `futureXXX` 
 
 **Introduced in:** Dplug v14.1.6
 
-**Made default in:** Not default yet.
+**Made default in:** Dplug v16
 
 **What is breaking?**
   - **Linear Space Emissive:** The Emissive pass will use blue noise and linear RGB samples to draw prettier glowing things. This is an improvement in visual quality in all cases.  
@@ -68,10 +73,6 @@ In particular:
  - the main issue is that your UI may be more saturated than it was, and look toyish.
  - the larger potential highlights might need a larger value for `setUpdateMargin`.
 As such, it is heavily recommended to check the new look with a large display.
-
-# Accepted Dplug's Options
-
-_These options are now the default. But you can define the `legacyXXX` version identifier to get the previous behaviour._
 
 
 ## `VST3MIDICC`
