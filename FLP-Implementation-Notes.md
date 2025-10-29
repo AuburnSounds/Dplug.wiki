@@ -1,6 +1,6 @@
 # FruityPlug Implementation Notes
 
-- As of 23th Nov 2023, the FruityPlug SDK has no licence, so it's not clear if Image-Line would approve our endeavour to better integrate with their host, and it probably depends upon the quality of our implementation? **Do not release FLP yet.** 
+- As of 23th Nov 2023, the FruityPlug SDK has no licence, so it's not clear if Image-Line would approve our endeavour to better integrate with their host, and it probably depends upon the quality of our implementation? **(EDIT: Image-Line did answer and allowed that, but guarantee no binary compatibility).** 
 
 - The engineering at Image-Line is extremely impressive - very far from the early reputation of FLStudio - as evidenced by Vocodex and Harmor plug-ins, or the fact the public SDK still work 10 years later.
 
@@ -14,4 +14,4 @@
 
 - Built-in 32-bit plugins were removed from FLStudio in version 21. The bridge still work, but the builtin effects ship in 64-bit only. That's why we don't support 32-bit FLP in Dplug.
 
-- Because FruityPlug isn't that popular a format, Image-Line has limited time to document and update the SDK, and the new changes aren't reflected in the public SDK.
+- Because FruityPlug isn't that popular a format, Image-Line has limited time to document and update the SDK, and the new changes aren't reflected in the public SDK. They did CLAP a short time after.
