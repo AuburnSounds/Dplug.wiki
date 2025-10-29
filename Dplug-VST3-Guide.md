@@ -5,7 +5,7 @@ _This write-up describes the steps required to build a VST3 plug-in using Dplug.
 
 ## Step 1. Modifying `dub.json`
 
-Add a `dplug:vst3` dependency in your plugin's `dub.json`
+Add a `dplug:formats` dependency in your plugin's `dub.json`
 
 eg:
 ```json
