@@ -4,13 +4,13 @@ _These steps outline how to build an LV2 plugin using Dplug.  LV2 is licensed un
 
 ## Step 1. Modifying `dub.json`
 
-Add a dependency on `dplug:lv2` to `dub.json`
+Add a dependency on `dplug:formats` to `dub.json`
 
 eg:
 ```json
     "dependencies":
     {
-        "dplug:lv2": "~>9.0"
+        "dplug:formats": "~>16.0"
     }
 ```
 
