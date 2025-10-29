@@ -11,7 +11,7 @@ eg:
 ```json
     "dependencies":
     {
-        "dplug:vst3": "~>8.0"
+        "dplug:formats": "~>16.0"
     }
 ```
 
