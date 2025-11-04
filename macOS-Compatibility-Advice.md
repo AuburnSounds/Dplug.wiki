@@ -9,11 +9,12 @@ _This page gathers all you need to know to properly support the widest array of 
 
 ## Aggregated Advice for maximum coverage
 
-- **Currently recommended for Linux:** _Last Update: 30th Aug 2025_
-   * LDC 1.28 to 1.40 for Linux `x86_64`, building on Ubuntu 22.04.
+- **Currently recommended for Linux:** _Last Update: 4th Nov 2025_
+   * LDC 1.41 for Linux `x86_64`, building on Ubuntu 22.04.
+      * for very old Linux compat, LDC 1.28 may work but isn't supported anymore.
 
 - **Currently recommended for Mac:** _Last Update: 5th Dec 2023_ 
-   * LDC 1.28 to 1.40 for `arm64` for macOS 12.0+ support.
+   * LDC 1.28 to 1.40 for `arm64` for macOS 11.0+ support.
    * LDC 1.28/1.29 for `x86_64` for macOS 10.15 or earlier.
    * Using the `dplug-build --compiler-x86_64` flag to use two different compilers and stitch them in an Universal Binary.
    * Build with Xcode 13 to Xcode 16, Xcode 16 tested to target Catalina 10.15, unknown for lower.
