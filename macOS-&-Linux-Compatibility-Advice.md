@@ -12,6 +12,7 @@ _This page gathers all you need to know to properly support the widest array of 
 - **Currently recommended for Linux:** _Last Update: 4th Nov 2025_
    * LDC 1.41 for Linux `x86_64`, building on Ubuntu 22.04.
       * for very old Linux compat, LDC 1.28 may work but isn't supported anymore.
+   * **DO NOT** in any circumstances use LDC >= 1.30 <= 1.39 as you will meet a [distro-dependent issue](https://github.com/ldc-developers/ldc/pull/4742) of not loading.
 
 - **Currently recommended for Mac:** _Last Update: 5th Dec 2023_ 
    * LDC 1.28 to 1.40 for `arm64` for macOS 11.0+ support.
