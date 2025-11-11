@@ -7,12 +7,12 @@ Dplug-powered plug-ins are known to work in the following Desktop hosts:
 - Ardour 5, 6
 - Audacity 3.3
 - Avid Protools 11, 12, 2018, 2022
-- Bitwig Studio 1, 3
+- Bitwig Studio 1, 3, 5
 - Cakewalk
 - Carla 1.9.7
 - Cockos REAPER 4, 5, 6
 - GigPerformer
-- Image-Line FL Studio 12, 20, 21
+- Image-Line FL Studio 12, 20, 21, 2024
 - MOTU Digital Performer 9.5
 - Magix Music Maker 27
 - Mixbus32c 6
