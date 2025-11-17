@@ -4,7 +4,8 @@
   - **BREAKING** For reducing the number of sub-packages:
     - `dplug:au`, 
     - `dplug:clap`, 
-    - `dplug:lv2`, 
+    - `dplug:lv2`,
+    - `dplug:vst3`, 
     - `dplug:flp` got merged into a new sub-package: `dplug:formats`.  
     Update your `dub.json` to depend on `dplug:formats` if one of those formats is needed.
     DUB configurations don't change.
