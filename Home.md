@@ -28,7 +28,7 @@ Welcome to the Dplug Wiki!
 
 - [dplug.dpldocs.info](https://dplug.dpldocs.dlang.org/dplug.html) _Inline documentation_
 
-- [nurt / numem / nulib Transition Guide](nurt / numem / nulib Transition Guide) _The future is here_
+- [nurt / numem / nulib Transition Guide](nurt---numem---nulib-Transition-Guide) _The future is here_
 
 - [Working in a @nogc environment](Working-in-a-@nogc-environment) _Get comfortable using D without its runtime_
 
