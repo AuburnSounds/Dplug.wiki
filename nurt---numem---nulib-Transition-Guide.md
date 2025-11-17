@@ -1,3 +1,16 @@
+### Why?
+
+- A Dplug plug-in links with the official D runtime (druntime + Phobos) yet can only use a small part of it.
+- The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. It is about the only D projects that necessitate a disabled D runtime to function.
+- `nurt` would yield smaller executable, at least 200kb less each.
+- `nurt`/`nulib`/`numem` is created by people that truly care about D software **for consumers on consumer machines.** Mainline D mostly care about server software because of current revenue streams.
+- `nurt` makes for more easily portable software by having a smaller runtime. Lowering that runtime bug-surface is the only way to one day get WebASM support and avoid cursed Phobos things.
+- `nurt`, hopefully, will avoid catastrophic bugs like the macOS 15.4 upgrade crash.
+- `nurt` guarantees no accidental GC usage can happen, while this is a silent crash for Dplug v16.
+- `numem` and `nulib` are better designed than adhoc `dplug:core`.
+- Phobos is being remade (v3) and a GC incompatible with Dplug is being added (takeover of pthread_create). `nurt` is a hedge against future bug.
+
+
 ### How do I throw/catch exceptions?
 
 In general: **you don't** in Dplug audio plug-ins.
