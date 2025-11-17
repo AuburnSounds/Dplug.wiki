@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.28 and <= 1.41_
+- Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.28 and <= 1.41 (Recommended = 1.41)_
   - **BREAKING** For reducing the number of sub-packages:
     - `dplug:au`, 
     - `dplug:clap`, 
