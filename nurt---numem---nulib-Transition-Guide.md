@@ -1,5 +1,6 @@
 ### Why?
 
+- **Once ported to `numem`, code is compatible with virtually any D runtime, in a way that makes your code reusable whatever the destination.**
 - A Dplug plug-in links with the official D runtime (druntime + Phobos) yet can only use a small part of it.
 - The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. Dplug is perhaps only D project that necessitate a D runtime, but disabled, to function. Making our situation uncomfortable and incompatible.
 - `nurt` would yield smaller executable, at least 200kb less each.
@@ -57,3 +58,11 @@ In general: **you don't** in Dplug audio plug-ins.
   slice = slice.nu_resize(12);
   nu_freea(slice); // or nu_resize(0);
   ```
+
+
+### Why do some `std.math` functions still work?
+
+Because they don't generate code, so you don't have to link with it.
+
+**Known `std.math` working with `nurt`:** cos, sin, floor, ceil, round, sqrt
+**Known `std.math` NOT working with `nurt`:** tan, exp, pow, log, ldexp, exp2, log10
