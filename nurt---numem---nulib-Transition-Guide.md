@@ -66,3 +66,4 @@ Because they don't generate code, so you don't have to link with it.
 
 - **Known `std.math` working with `nurt`:** cos, sin, floor, ceil, round, sqrt
 - **Known `std.math` NOT working with `nurt`:** tan, exp, pow, log, ldexp, exp2, log10
+  In general for those you should use instead: `core.stdc.math` however be aware the results might be slightly different from Phobos, and this needs careful analysis.
