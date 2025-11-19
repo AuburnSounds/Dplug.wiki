@@ -18,17 +18,17 @@ In general: **you don't** in Dplug audio plug-ins.
 ### How do I allocate and deallocate objects?
 - With regular D: 
   ```d
-  auto obj = new MyObject(); 
+  auto obj = new MyObject(); // not allowed in a Dplug plug-in
   destroy(obj);
   ```
 - With `dplug:core`: 
   ```d
-  auto obj = mallocNew!MyObject(); 
+  auto obj = mallocNew!MyObject(); // Deprecated, but still work.
   destroyFree(obj);
   ```
 - With `numem`: 
   ```d
-  auto obj = nogc_new!MyObject(); 
+  auto obj = nogc_new!MyObject(); // Future way Dplug >= v16 
   nogc_delete(obj);
   ```
 
