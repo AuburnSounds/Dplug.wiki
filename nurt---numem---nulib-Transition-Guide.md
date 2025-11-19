@@ -7,8 +7,9 @@
 - `nurt` makes for more easily portable software by having a smaller runtime. Lowering that runtime bug-surface is the only way to one day get WebASM support and avoid cursed Phobos things.
 - `nurt`, hopefully, will avoid catastrophic bugs like the macOS 15.4 upgrade crash.
 - `nurt` guarantees no accidental GC usage can happen, while this is a silent crash for Dplug v16.
+- `nurt` still allow to use some safe parts of Druntime. 
 - `numem` and `nulib` are better designed than adhoc `dplug:core`.
-- Phobos is being remade (v3) and a GC incompatible with Dplug is being added (takeover of pthread_create). `nurt` is a hedge against future bug.
+- Phobos is being remade (v3) and a GC incompatible with Dplug is being added (takeover of pthread_create). `nurt` is a hedge against future likely bugs.
 
 
 ### How do I throw/catch exceptions?
