@@ -64,5 +64,5 @@ In general: **you don't** in Dplug audio plug-ins.
 
 Because they don't generate code, so you don't have to link with it.
 
-**Known `std.math` working with `nurt`:** cos, sin, floor, ceil, round, sqrt
-**Known `std.math` NOT working with `nurt`:** tan, exp, pow, log, ldexp, exp2, log10
+- **Known `std.math` working with `nurt`:** cos, sin, floor, ceil, round, sqrt
+- **Known `std.math` NOT working with `nurt`:** tan, exp, pow, log, ldexp, exp2, log10
