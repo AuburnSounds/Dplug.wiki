@@ -1,7 +1,7 @@
 ### Why?
 
 - A Dplug plug-in links with the official D runtime (druntime + Phobos) yet can only use a small part of it.
-- The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. Dplug is perhapsonly D project that necessitate a D runtime, but disabled, to function. Making our situation uncomfortable and incompatible.
+- The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. Dplug is perhaps only D project that necessitate a D runtime, but disabled, to function. Making our situation uncomfortable and incompatible.
 - `nurt` would yield smaller executable, at least 200kb less each.
 - `nurt`/`nulib`/`numem` is created by people that truly care about D software **for consumers on consumer machines.** Mainline D mostly care about server software because of current revenue streams.
 - `nurt` makes for more easily portable software by having a smaller runtime. Lowering that runtime bug-surface is the only way to one day get WebASM support and avoid cursed Phobos things.
