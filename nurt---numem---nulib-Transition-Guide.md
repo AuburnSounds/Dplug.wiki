@@ -28,7 +28,7 @@ In general: **you don't** in Dplug audio plug-ins.
   ```
 - With `numem`: 
   ```d
-  auto obj = nogc_new!MyObject(); // Future way Dplug >= v16 
+  auto obj = nogc_new!MyObject(); // Future way Dplug >= v17 
   nogc_delete(obj);
   ```
 
