@@ -1,7 +1,7 @@
 ### Why?
 
 - **Once ported to `numem`, code is compatible with virtually any D runtime, in a way that makes your code reusable whatever the destination.**
-- A Dplug plug-in links with the official D runtime (druntime + Phobos) yet can only use a small part of it.
+- Currently, a Dplug plug-in will link with the official D runtime (druntime + Phobos) but can only use a small part of it.
 - The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. Dplug is perhaps only D project that necessitate a D runtime, but disabled, to function. Making our situation uncomfortable and incompatible.
 - `nurt` would yield smaller executable, at least 200kb less each.
 - `nurt`/`nulib`/`numem` is created by people that truly care about D software **for consumers on consumer machines.** Mainline D mostly care about server software because of current revenue streams.
