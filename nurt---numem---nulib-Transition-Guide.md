@@ -5,7 +5,6 @@
 - The parts that works (`std.math`, `std.traits`, some of `core.xxx`)... are not all tested and work accidentally. Dplug is perhaps only D project that necessitates a D runtime, but disabled, to function. Making our situation uncomfortable and incompatible.
 - `nurt` would yield smaller executables, at least 200kb less each.
 - `nurt`/`nulib`/`numem` is created by people that truly care about D software **for consumers on consumer machines.** Mainline D mostly care about server software because of current revenue streams.
-- `nurt` makes for more easily portable software by having a smaller runtime. Lowering that runtime bug-surface is the only way to one day get WebASM support and avoid cursed Phobos things.
 - `nurt`, hopefully, will avoid catastrophic bugs like the macOS 15.4 upgrade crash.
 - `nurt` guarantees no accidental GC usage can happen, while this is a silent crash for Dplug v16.
 - `nurt` still allow to use some safe parts of Druntime. 
@@ -58,6 +57,11 @@ In general: **you don't** in Dplug audio plug-ins.
   slice = slice.nu_resize(12);
   nu_freea(slice); // or nu_resize(0);
   ```
+
+### What does using `numem` implies?
+- `numem` has no dependencies and seem to work with any D compiler.
+- TO CHECK numem work in a plugin right now
+- TO CHECK numem needs redub for Linux build order
 
 
 ### Why do some `std.math` functions still work?
