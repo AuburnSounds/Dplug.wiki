@@ -48,7 +48,7 @@ That's it! Welcome to the D programming language.
 > **Specific instruction for Linux**  
 > Install the X11 development libraries.  
 >  * Redhat, Fedora => `sudo yum install libX11-dev`  
->  * Ubuntu => `sudo apt-get install libX11-dev` [AskUbuntu](https://askubuntu.com/questions/526848/cmake-cant-find-X11)
+>  * Ubuntu-based => `sudo apt install libx11-dev` (or `libX11-dev`)
 
 ***
 
