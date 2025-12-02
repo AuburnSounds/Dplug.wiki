@@ -1,6 +1,6 @@
 ### Release notes
 
-- Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.40 and <= 1.41 (Recommended = 1.41)_
+- Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
   - **NEW** A single LDC compiler can target macOS 10.15 to macOS 26 with a changed `-mtriple`. Recompile `dplug-build` to get that change.
      No need for several compilers anymore (see [Issue 923](https://github.com/AuburnSounds/Dplug/issues/923)). Only tested with LDC 1.41, which can do it all and is recommended.
   - **BREAKING** For reducing the number of sub-packages:
