@@ -5,6 +5,7 @@
      No need for several compilers anymore (see [Issue 923](https://github.com/AuburnSounds/Dplug/issues/923)). Only tested with LDC 1.41, which can do it all and is recommended.
   - Improved `redub` compatibility.
   - Dplug now depends on package `numem` from Inochi2D.
+  - **BREAKING** You can only `mallocNew` and `destroyFree` objects that have `@nogc` ctor/dtor.
   - **BREAKING** For reducing the number of sub-packages:
     - `dplug:au`, 
     - `dplug:clap`, 
