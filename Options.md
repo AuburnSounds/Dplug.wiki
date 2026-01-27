@@ -38,17 +38,16 @@ These options will be the default in the future. You can define the `futureXXX` 
 **Made default in:** Not default yet.
 
 **What is breaking?**
-  - All descendants of:
-    - `dplug.pbrwidgets.slider.UISlider`
-    - `dplug.pbrwidgets.knob.UIKnob`
-    - `dplug.flatwidgets.UIFilmstripKnob`
-    - `dplug.flatwidgets.UIFilmstripSlider`
+  - All subclasses of `UISlider`, `UIKnob`, `UIFilmstripKnob`, and `UIFilmstripSlider`
     now reacts to the mouse wheel, inside and outside a dragging event.
-    Their mouse wheel override implement a default change by 1/30th.
-      * That number of wheel **steps** can be set with their `.steps` property.
+    Their mouse wheel override implement a default change by 1/30th.      
   - This has no known adverse effects, being more fanciful for the user.
     However for consistency of UX you probably want to adopt this behaviour for most
     custom widgets.
+  - That number of wheel **steps** can be set with their `.steps` property, and this is
+    recommended for best UX.
+       * this `steps` property is ignored in case of `IntegerParameter` where for 
+         least surprise it is always the number of values in the integer parameter.  
 
 ## `VST3FolderWindows`
 
