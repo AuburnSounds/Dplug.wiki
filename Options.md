@@ -27,6 +27,29 @@ If the project is using a very old Dplug, consider going through each Dplug majo
 
 These options will be the default in the future. You can define the `futureXXX` version identifier to get the future behaviour in advance.
 
+## `WidgetWheel`
+
+**Name:** `futureWidgetWheel` or `legacyWidgetWheel`
+
+**Goal:** When the user uses the mouse wheel on a knob/slider, the knob/slider changes.
+
+**Introduced in:** Dplug v16.3.0
+
+**Made default in:** Not default yet.
+
+**What is breaking?**
+  - All descendants of:
+    - `dplug.pbrwidgets.slider.UISlider`
+    - `dplug.pbrwidgets.knob.UIKnob`
+    - `dplug.flatwidgets.UIFilmstripKnob`
+    - `dplug.flatwidgets.UIFilmstripSlider`
+    now reacts to the mouse wheel, inside and outside a dragging event.
+    Their mouse wheel override implement a default change by 1/30th.
+      * That number of wheel **steps** can be set with their `.steps` property.
+  - This has no known adverse effects, being more fanciful for the user.
+    However for consistency of UX you probably want to adopt this behaviour for most
+    custom widgets.
+
 ## `VST3FolderWindows`
 
 **Name:** `futureVST3FolderWindows` or `legacyVST3FolderWindows`
