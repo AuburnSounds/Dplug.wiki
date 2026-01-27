@@ -5,8 +5,8 @@ Note that product roadmap sometimes takes priority for Dplug contributors. There
 
 # 2025
 
-- [ ] Need to adopt `nurt`. libc and druntime size are constantly growing and this is a problem for CO2 and server costs. We need to cut the disease at the root. It will insulate from the following things in D that will certainly increase uncertainty: PhobosV3 and Symmetry's GC.
-- [ ] Fix the mouse cursors mess
+- [x] Need to adopt `nurt`. libc and druntime size are constantly growing and this is a problem for CO2 and server costs. We need to cut the disease at the root. It will insulate from the following things in D that will certainly increase uncertainty: PhobosV3 and Symmetry's GC.
+- [ ] Fix the mouse cursors mess => not done
 - [x] Dplug v16 => https://github.com/AuburnSounds/Dplug/issues/916
 
 # 2024
