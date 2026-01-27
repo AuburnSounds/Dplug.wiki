@@ -1,5 +1,9 @@
 ### Release notes
 
+- Dplug v16.3 (27th Jan 2026) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
+  - **NEW** Option `futureWidgetWheel` ([documentation](https://github.com/AuburnSounds/Dplug/wiki/Options)) is introduced.
+    It makes knobs and sliders react to mouse wheel by default, provided you derive from `UIKnob`, `UISlider`, `UIFilmstripKnob` or `UIFilmstripSlider`.
+
 - Dplug v16.0 (23th Oct 2025) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
   - **NEW** A single LDC compiler can target macOS 10.15 to macOS 26 with a changed `-mtriple`. Recompile `dplug-build` to get that change.
      No need for several compilers anymore (see [Issue 923](https://github.com/AuburnSounds/Dplug/issues/923)). Only tested with LDC 1.41, which can do it all and is recommended.
