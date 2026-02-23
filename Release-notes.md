@@ -1,5 +1,10 @@
 ### Release notes
 
+- Dplug v16.4 (23th Feb 2026) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
+  - **NEW** [Ivantsov filter design](https://ivantsovy.com/) processor in `dplug.dsp.iir.IvantsovIIR`.   
+    This allows to have an easy-to-use, **decramped**, and reasonably fast EQ that sounds as good as the pro equalizers  
+    **without oversampling.** It can also be modulated arbitrarily fast without exploding.
+
 - Dplug v16.3 (27th Jan 2026) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
   - **NEW** Option `futureWidgetWheel` ([documentation](https://github.com/AuburnSounds/Dplug/wiki/Options)) is introduced.
     It makes knobs and sliders react to mouse wheel by default, provided you derive from `UIKnob`, `UISlider`, `UIFilmstripKnob` or `UIFilmstripSlider`.
