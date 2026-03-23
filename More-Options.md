@@ -46,6 +46,7 @@ They are implemented as `version` identifiers, like the other Dplug Options.
   In your `dub.json` add `"Dplug_EnterReloadBackgrounds"` to the list of version identifiers.
   Tweak your pathes in `FlatBackgroundGUI` and `PBRBackgroundGUI` instantiations.
   Press ENTER to reload background from image files.
+  _Troubleshooting: Keep in mind keyboard events do not work anymore in REAPER + VST2._
 
 
 ## `version(Dplug_MouseWheelOutsideWindow)`
