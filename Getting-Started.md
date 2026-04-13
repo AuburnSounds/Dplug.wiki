@@ -20,7 +20,8 @@ Install the LDC language compiler. LDC is the recommended compiler for Dplug use
 > Therefore, it is highly recommended to refer to the [Installing Dlang on Windows](https://p0nce.github.io/d-idioms/#Installing-Dlang-on-Windows) article.
 
 For other OSes:
-- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)
+- [Get LDC  separately](https://github.com/ldc-developers/ldc/releases)  
+  _On macOS it is highly recommended that you pick an "universal" release._
 
 
 At the end of this process, you should have the `dub` and `ldc2` commands working.
@@ -99,7 +100,7 @@ It is recommended to put `dplug-build` in your `PATH`.
 >  - `dplug-build` give your plug-ins the required file structure.
 >  - `dplug-build` can build plug-ins in different _DUB configurations_ and architectures in a single command-line run, then make an installer.
 >  - `dplug-build` manages code signing and notarization, necessary for wide software distribution.
->  - `dplug-build` will fake the `VST2_SDK` envvarif you don't have a VST2 SDK, to build other formats without errors.
+>  - `dplug-build` will fake the `VST2_SDK` envvar if you don't have a VST2 SDK, to build other formats without errors.
 
 > **Specific instructions for macOS Big Sur and superior**  
 > `dplug-build` should be built as a x86_64 executable (`dub -a x86_64`)
