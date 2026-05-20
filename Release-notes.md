@@ -1,5 +1,12 @@
 ### Release notes
 
+- Dplug v16.5 (20th May 2026) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
+  - **NEW** Introducing a fast non-uniform partitioned convolver in `dplug.fft.convolver.Convolver` ([source and benchmarks](https://github.com/AuburnSounds/Dplug/blob/master/fft/dplug/fft/convolver.d)).  
+    This was co-authored by Auburn Sounds and Jules Torres, and for a 100000 samples IR supports up to:
+      * 116x stereo convolution in 32-bit floating point, 
+      * 64x stereo convolution in 64-bit floating point. 
+    _(measurements: SnapDragon X Plus, arm64, 2026)_
+
 - Dplug v16.4 (23th Feb 2026) _Supported LDC >= 1.40 and <= 1.41 (**Recommended** = 1.41)_
   - **NEW** [Ivantsov filter design](https://ivantsovy.com/) processor in `dplug.dsp.iir.IvantsovIIR`.   
     This allows to have an easy-to-use, **decramped**, and reasonably fast EQ that sounds as good as the pro equalizers  
