@@ -27,11 +27,14 @@ In general: **you don't** in Dplug audio plug-ins.
   auto obj = mallocNew!MyObject(); // Deprecated, but still work.
   destroyFree(obj);
   ```
+  **Still the preferred method in audio plug-ins.**
+
 - With `numem`: 
   ```d
   auto obj = nogc_new!MyObject(); // Future way Dplug >= v17 
   nogc_delete(obj);
   ```
+  But because `nogc_new` and `nogc_delete` might throw, for DPlug plug-ins it is still recommended to keep using `mallocNew` and `destroyFree` unchanged. They just use `numem` under the hood.
 
 ### How do I allocate, reallocate, and free slices?
 
@@ -59,14 +62,13 @@ In general: **you don't** in Dplug audio plug-ins.
   ```
 
 ### What does using `numem` implies?
-- `numem` has no dependencies and seem to work with any D compiler.
-- TO CHECK numem work in a plugin right now
-- TO CHECK numem needs redub for Linux build order
+- `numem` has no dependencies and seem to work with any D compiler. Same for `nulib`.
+- Then, if `nurt` is optionally used, then a lot of Phobos is unavailable.
 
 
 ### Why do some `std.math` functions still work?
 
-Because they don't generate code, so you don't have to link with it.
+Because they don't generate code in the object file, so you don't have to link with it.
 
 - **Known `std.math` working with `nurt`:** cos, sin, floor, ceil, round, sqrt
 - **Known `std.math` NOT working with `nurt`:** tan, exp, pow, log, ldexp, exp2, log10
