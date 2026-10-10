@@ -10,9 +10,20 @@ See the [Dplug Installer Guide](Dplug-Installer-Guide) for how to codesign plug-
 
 **Step 2**
 
-Create app-specific passwords for `altool` and `stapler`. Add these passwords to your keychain. 
+Create app-specific passwords for `altool`. Add these passwords to your keychain. 
 
-Follow this tutorial below:
+  1. Connect to https://appleid.apple.com/
+  2. Once log on, click on `Sign-In and Security` > `App-Specific Passwords` > `Generate an app-specific password`
+  3. Fill the pop-up with "ALTOOL"
+  4. The system will generate a password : xxxx-xxxx-xxxx-xxxx
+  5. Copy it into a text editor and don't loose it !
+  6. Open a terminal and edit your ".bash_profile" file
+  7. Add the following line : export ALTOOL_SPECIFIC_PASSWORD="xxxx-xxxx-xxxx-xxxx"
+  8. Replace the xxxx-xxxx-xxxx-xxxx by the password generated in step 4.
+  9. Save your file and reload the terminal to force the system to load the changes.
+  10. That's it, you should be able to notarize your plugin. A world of opportunity awaits.
+
+Alternatively, follow this tutorial below:
 - [SD notary: Notarizing Made easy](https://latenightsw.com/sd-notary-notarizing-made-easy/) **(see section "App-specific password")**
 
 
